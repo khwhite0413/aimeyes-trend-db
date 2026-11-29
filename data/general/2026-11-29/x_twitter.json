@@ -1,1369 +1,1277 @@
 {
   "platform": "x_twitter",
-  "mode": "fashion",
+  "mode": "general",
   "countries": {
     "korea": {
-      "fashion_related": [],
       "all_trending": [
         {
           "rank": 1,
-          "topic": "#ForeverWithWonyoung",
+          "topic": "#운학이_청춘에_영원할_낭만",
           "volume": ""
         },
         {
           "rank": 2,
-          "topic": "꼬들 1703",
+          "topic": "#OurLuckyDay",
           "volume": ""
         },
         {
           "rank": 3,
-          "topic": "#인탁이생일_축하할사람_손들어봐빨리",
+          "topic": "오하욘사",
           "volume": ""
         },
         {
           "rank": 4,
-          "topic": "미쿠 생일",
+          "topic": "꼬들 1793",
           "volume": ""
         },
         {
           "rank": 5,
-          "topic": "#HealingGratis",
+          "topic": "탐라 포지션",
           "volume": ""
         },
         {
           "rank": 6,
-          "topic": "STAY LUCKY STAY VICKY",
+          "topic": "발사이즈",
           "volume": ""
         },
         {
           "rank": 7,
-          "topic": "바이오 보고",
+          "topic": "스코시즘",
           "volume": ""
         },
         {
           "rank": 8,
-          "topic": "투바투 노래",
+          "topic": "이도 맛점",
           "volume": ""
         },
         {
           "rank": 9,
-          "topic": "입덕 이유",
-          "volume": ""
+          "topic": "#GMMTVStarlympics2026",
+          "volume": "14M"
         },
         {
           "rank": 10,
-          "topic": "로봇토 스듀",
+          "topic": "당신의 운명",
           "volume": ""
         },
         {
           "rank": 11,
-          "topic": "입덕 멤버",
-          "volume": ""
-        },
-        {
-          "rank": 12,
-          "topic": "짜짜로니",
-          "volume": ""
-        },
-        {
-          "rank": 13,
-          "topic": "#도시국가다프넨",
-          "volume": ""
-        },
-        {
-          "rank": 14,
-          "topic": "#일페후기",
-          "volume": ""
-        },
-        {
-          "rank": 15,
-          "topic": "관극 정산",
-          "volume": ""
-        },
-        {
-          "rank": 16,
-          "topic": "돼지토끼",
-          "volume": ""
-        },
-        {
-          "rank": 17,
-          "topic": "법무부장관",
-          "volume": ""
-        },
-        {
-          "rank": 18,
-          "topic": "하이바라",
-          "volume": ""
-        },
-        {
-          "rank": 19,
-          "topic": "트친소 플로우",
-          "volume": ""
-        },
-        {
-          "rank": 20,
-          "topic": "서로 트친",
-          "volume": ""
-        },
-        {
-          "rank": 21,
-          "topic": "순수체급 이트친",
-          "volume": ""
-        },
-        {
-          "rank": 22,
-          "topic": "이트친과 영혼",
-          "volume": ""
-        },
-        {
-          "rank": 23,
-          "topic": "플로우 탑승",
-          "volume": ""
-        },
-        {
-          "rank": 24,
-          "topic": "스케줄표",
-          "volume": ""
-        },
-        {
-          "rank": 25,
-          "topic": "실태 고발",
-          "volume": ""
-        },
-        {
-          "rank": 26,
-          "topic": "이상은 침묵",
-          "volume": ""
-        },
-        {
-          "rank": 27,
-          "topic": "예수님의 보혈",
-          "volume": ""
-        },
-        {
-          "rank": 28,
-          "topic": "컬러렌즈",
-          "volume": ""
-        },
-        {
-          "rank": 29,
-          "topic": "투쿨포스쿨",
-          "volume": ""
-        },
-        {
-          "rank": 30,
-          "topic": "보츠와나",
-          "volume": ""
-        },
-        {
-          "rank": 31,
-          "topic": "네버랜드",
-          "volume": ""
-        },
-        {
-          "rank": 32,
-          "topic": "포핸즈 2화",
-          "volume": ""
-        },
-        {
-          "rank": 33,
-          "topic": "파가니니",
-          "volume": ""
-        },
-        {
-          "rank": 34,
-          "topic": "흔적 주시",
-          "volume": ""
-        },
-        {
-          "rank": 35,
-          "topic": "가오장례식",
-          "volume": ""
-        },
-        {
-          "rank": 36,
-          "topic": "세베리노",
-          "volume": ""
-        },
-        {
-          "rank": 37,
           "topic": "TMI 릴레이",
           "volume": ""
         },
         {
-          "rank": 38,
-          "topic": "한화이글스",
-          "volume": ""
-        },
-        {
-          "rank": 39,
-          "topic": "스타 페스",
-          "volume": ""
-        },
-        {
-          "rank": 40,
-          "topic": "#위즈니트친소",
-          "volume": ""
-        },
-        {
-          "rank": 41,
-          "topic": "#보완수사권_폐지_반대",
-          "volume": ""
-        },
-        {
-          "rank": 42,
-          "topic": "#TAEMINisback",
-          "volume": ""
-        },
-        {
-          "rank": 43,
-          "topic": "#검찰수사_돌려내라",
-          "volume": ""
-        },
-        {
-          "rank": 44,
-          "topic": "#코스어_X친소",
-          "volume": ""
-        },
-        {
-          "rank": 45,
-          "topic": "#장원영",
-          "volume": ""
-        },
-        {
-          "rank": 46,
-          "topic": "#hebi",
-          "volume": ""
-        },
-        {
-          "rank": 47,
-          "topic": "#자다가_누가_깨웠을_때_자캐_반응",
-          "volume": ""
-        },
-        {
-          "rank": 48,
-          "topic": "#올영세일",
-          "volume": ""
-        },
-        {
-          "rank": 49,
-          "topic": "#ONEW",
-          "volume": ""
-        }
-      ],
-      "fashion_hashtags": [
-        {
-          "hashtag": "#패션",
-          "status": "not_trending",
-          "volume": ""
-        },
-        {
-          "hashtag": "#OOTD",
-          "status": "not_trending",
-          "volume": ""
-        },
-        {
-          "hashtag": "#데일리룩",
-          "status": "not_trending",
-          "volume": ""
-        },
-        {
-          "hashtag": "#코디",
-          "status": "not_trending",
-          "volume": ""
-        },
-        {
-          "hashtag": "#스트릿패션",
-          "status": "not_trending",
-          "volume": ""
-        },
-        {
-          "hashtag": "#무신사",
-          "status": "found",
-          "volume": "",
-          "rank": 6
-        }
-      ]
-    },
-    "united-states": {
-      "fashion_related": [],
-      "all_trending": [
-        {
-          "rank": 1,
-          "topic": "#AEWAllIn",
-          "volume": ""
-        },
-        {
-          "rank": 2,
-          "topic": "The New Level",
-          "volume": ""
-        },
-        {
-          "rank": 3,
-          "topic": "Kofi",
-          "volume": ""
-        },
-        {
-          "rank": 4,
-          "topic": "Britt Baker",
-          "volume": ""
-        },
-        {
-          "rank": 5,
-          "topic": "Luke Shaw",
-          "volume": ""
-        },
-        {
-          "rank": 6,
-          "topic": "Goodwill",
-          "volume": ""
-        },
-        {
-          "rank": 7,
-          "topic": "Rashford",
-          "volume": ""
-        },
-        {
-          "rank": 8,
-          "topic": "Ipswich",
-          "volume": ""
-        },
-        {
-          "rank": 9,
-          "topic": "Mainoo",
-          "volume": ""
-        },
-        {
-          "rank": 10,
-          "topic": "Maguire",
-          "volume": ""
-        },
-        {
-          "rank": 11,
-          "topic": "Persephone",
-          "volume": ""
-        },
-        {
           "rank": 12,
-          "topic": "McCord",
+          "topic": "미나미 생일",
           "volume": ""
         },
         {
           "rank": 13,
-          "topic": "Roddy",
-          "volume": ""
+          "topic": "#RIIZEatMacysParade",
+          "volume": "48K"
         },
         {
           "rank": 14,
-          "topic": "#AAAOlaDeCalor",
-          "volume": ""
+          "topic": "#DieBotschaftGottes",
+          "volume": "25K"
         },
         {
           "rank": 15,
-          "topic": "Google Maps",
-          "volume": ""
+          "topic": "산타 카리나",
+          "volume": "11K"
         },
         {
           "rank": 16,
-          "topic": "New Day",
+          "topic": "리제 오하",
           "volume": ""
         },
         {
           "rank": 17,
-          "topic": "Bruno Fernandes",
+          "topic": "포케스트",
           "volume": ""
         },
         {
           "rank": 18,
-          "topic": "#MUFC",
+          "topic": "주야장천 하시는 분이심",
           "volume": ""
         },
         {
           "rank": 19,
-          "topic": "Maya World",
+          "topic": "조영화 하일러",
           "volume": ""
         },
         {
           "rank": 20,
-          "topic": "Carrick",
+          "topic": "올영세일",
           "volume": ""
         },
         {
           "rank": 21,
-          "topic": "Chelsea",
+          "topic": "워들 3546",
           "volume": ""
         },
         {
           "rank": 22,
-          "topic": "#MUNIPS",
+          "topic": "크림 랩핑",
           "volume": ""
         },
         {
           "rank": 23,
-          "topic": "Dexter",
+          "topic": "무작위 캐릭터",
           "volume": ""
         },
         {
           "rank": 24,
-          "topic": "#ForeverWithWonyoung",
+          "topic": "스타림픽",
           "volume": ""
         },
         {
           "rank": 25,
-          "topic": "Thekla",
+          "topic": "추측 횟수",
           "volume": ""
         },
         {
           "rank": 26,
-          "topic": "STAY LUCKY STAY VICKY",
+          "topic": "콜라보 캐릭터",
           "volume": ""
         },
         {
           "rank": 27,
-          "topic": "Good Sunday",
+          "topic": "최대 유사",
           "volume": ""
         },
         {
           "rank": 28,
-          "topic": "Cunha",
+          "topic": "프랭크버거",
           "volume": ""
         },
         {
           "rank": 29,
-          "topic": "Clyburn",
+          "topic": "스타레일 캐릭터",
           "volume": ""
         },
         {
           "rank": 30,
-          "topic": "Dalot",
+          "topic": "소요 시간",
           "volume": ""
         },
         {
           "rank": 31,
-          "topic": "Mbeumo",
+          "topic": "보고 2026년",
           "volume": ""
         },
         {
           "rank": 32,
-          "topic": "Malaga",
+          "topic": "징크스 외전",
           "volume": ""
         },
         {
           "rank": 33,
-          "topic": "Bryan Danielson",
+          "topic": "특정 트친",
           "volume": ""
         },
         {
           "rank": 34,
-          "topic": "Brighton",
+          "topic": "노릇노릇 바삭",
           "volume": ""
         },
         {
           "rank": 35,
-          "topic": "Tielemans",
+          "topic": "당신 최애의 요구사항",
           "volume": ""
         },
         {
           "rank": 36,
-          "topic": "Kristen Welker",
+          "topic": "노란 메추리알",
           "volume": ""
         },
         {
           "rank": 37,
-          "topic": "Gabe Kidd",
+          "topic": "질문 자판기",
           "volume": ""
         },
         {
           "rank": 38,
-          "topic": "Manchester United",
+          "topic": "사회 실험",
           "volume": ""
         },
         {
           "rank": 39,
-          "topic": "WE HURT PEOPLE",
+          "topic": "분명 전부",
           "volume": ""
         },
         {
           "rank": 40,
-          "topic": "Tashan Jade",
+          "topic": "계속 하시는 분이심",
           "volume": ""
         },
         {
           "rank": 41,
-          "topic": "Lammens",
+          "topic": "귤개 얼른",
           "volume": ""
         },
         {
           "rank": 42,
-          "topic": "Mbuemo",
+          "topic": "도리토스",
           "volume": ""
         },
         {
           "rank": 43,
-          "topic": "Sunday Funday",
+          "topic": "따비 오하",
           "volume": ""
         },
         {
           "rank": 44,
-          "topic": "Apple Maps",
+          "topic": "것들 얘기",
           "volume": ""
         },
         {
           "rank": 45,
-          "topic": "Gasper",
+          "topic": "김유정 연기",
           "volume": ""
         },
         {
           "rank": 46,
-          "topic": "Caicedo",
+          "topic": "메이시스",
           "volume": ""
         },
         {
           "rank": 47,
-          "topic": "Man United",
+          "topic": "스트라토",
           "volume": ""
         },
         {
           "rank": 48,
-          "topic": "Gabriel Jesus",
+          "topic": "마리포사",
           "volume": ""
         },
         {
           "rank": 49,
-          "topic": "Iceland",
+          "topic": "대한독립만세",
           "volume": ""
         },
         {
           "rank": 50,
-          "topic": "Marina",
+          "topic": "보검 매직컬2",
           "volume": ""
         }
-      ],
-      "fashion_hashtags": [
+      ]
+    },
+    "united-states": {
+      "all_trending": [
         {
-          "hashtag": "#fashion",
-          "status": "not_trending",
+          "rank": 1,
+          "topic": "Bama",
+          "volume": "36K"
+        },
+        {
+          "rank": 2,
+          "topic": "Auburn",
+          "volume": "47K"
+        },
+        {
+          "rank": 3,
+          "topic": "Indiana",
+          "volume": "35K"
+        },
+        {
+          "rank": 4,
+          "topic": "#SurvivorSeries",
+          "volume": "134K"
+        },
+        {
+          "rank": 5,
+          "topic": "Washington",
+          "volume": "80K"
+        },
+        {
+          "rank": 6,
+          "topic": "DeBoer",
           "volume": ""
         },
         {
-          "hashtag": "#OOTD",
-          "status": "not_trending",
+          "rank": 7,
+          "topic": "Grubb",
+          "volume": "11K"
+        },
+        {
+          "rank": 8,
+          "topic": "Alex Golesh",
           "volume": ""
         },
         {
-          "hashtag": "#streetwear",
-          "status": "not_trending",
+          "rank": 9,
+          "topic": "War Eagle",
           "volume": ""
         },
         {
-          "hashtag": "#thrifthaul",
-          "status": "not_trending",
+          "rank": 10,
+          "topic": "War Damn Eagle",
           "volume": ""
         },
         {
-          "hashtag": "#outfitinspo",
-          "status": "not_trending",
+          "rank": 11,
+          "topic": "Mike Love",
           "volume": ""
         },
         {
-          "hashtag": "#quietluxury",
-          "status": "not_trending",
+          "rank": 12,
+          "topic": "Raiola",
+          "volume": ""
+        },
+        {
+          "rank": 13,
+          "topic": "Dan Lanning",
+          "volume": ""
+        },
+        {
+          "rank": 14,
+          "topic": "Byrum Brown",
+          "volume": ""
+        },
+        {
+          "rank": 15,
+          "topic": "#iufb",
+          "volume": ""
+        },
+        {
+          "rank": 16,
+          "topic": "Iron Bowl",
+          "volume": "14K"
+        },
+        {
+          "rank": 17,
+          "topic": "The Rock",
+          "volume": "76K"
+        },
+        {
+          "rank": 18,
+          "topic": "Tuscaloosa",
+          "volume": ""
+        },
+        {
+          "rank": 19,
+          "topic": "Ducks",
+          "volume": "11K"
+        },
+        {
+          "rank": 20,
+          "topic": "Huskies",
+          "volume": ""
+        },
+        {
+          "rank": 21,
+          "topic": "Rey Mysterio",
+          "volume": "17K"
+        },
+        {
+          "rank": 22,
+          "topic": "Big Ten",
+          "volume": "18K"
+        },
+        {
+          "rank": 23,
+          "topic": "Beach Boys",
+          "volume": ""
+        },
+        {
+          "rank": 24,
+          "topic": "Roman",
+          "volume": "78K"
+        },
+        {
+          "rank": 25,
+          "topic": "Demond Williams",
+          "volume": ""
+        },
+        {
+          "rank": 26,
+          "topic": "#RollTide",
+          "volume": ""
+        },
+        {
+          "rank": 27,
+          "topic": "Eugene",
+          "volume": "22K"
+        },
+        {
+          "rank": 28,
+          "topic": "Bloodline",
+          "volume": "20K"
+        },
+        {
+          "rank": 29,
+          "topic": "Hoosiers",
+          "volume": ""
+        },
+        {
+          "rank": 30,
+          "topic": "Penta",
+          "volume": "36K"
+        },
+        {
+          "rank": 31,
+          "topic": "Utah",
+          "volume": "30K"
+        },
+        {
+          "rank": 32,
+          "topic": "Committee",
+          "volume": "32K"
+        },
+        {
+          "rank": 33,
+          "topic": "Jedd Fisch",
+          "volume": ""
+        },
+        {
+          "rank": 34,
+          "topic": "Keelon Russell",
+          "volume": ""
+        },
+        {
+          "rank": 35,
+          "topic": "Meek",
+          "volume": "24K"
+        },
+        {
+          "rank": 36,
+          "topic": "Kickers",
+          "volume": ""
+        },
+        {
+          "rank": 37,
+          "topic": "Koi Perich",
+          "volume": ""
+        },
+        {
+          "rank": 38,
+          "topic": "Brian Keefe",
+          "volume": ""
+        },
+        {
+          "rank": 39,
+          "topic": "Naomi",
+          "volume": "35K"
+        },
+        {
+          "rank": 40,
+          "topic": "Dostal",
+          "volume": ""
+        },
+        {
+          "rank": 41,
+          "topic": "Saban",
+          "volume": ""
+        },
+        {
+          "rank": 42,
+          "topic": "Royce",
+          "volume": "14K"
+        },
+        {
+          "rank": 43,
+          "topic": "#WarGames",
+          "volume": ""
+        },
+        {
+          "rank": 44,
+          "topic": "Almada",
+          "volume": ""
+        },
+        {
+          "rank": 45,
+          "topic": "Purdue",
+          "volume": ""
+        },
+        {
+          "rank": 46,
+          "topic": "Vandy",
+          "volume": ""
+        },
+        {
+          "rank": 47,
+          "topic": "Charlie Becker",
+          "volume": ""
+        },
+        {
+          "rank": 48,
+          "topic": "College Football Playoff",
+          "volume": ""
+        },
+        {
+          "rank": 49,
+          "topic": "Brock Nelson",
+          "volume": ""
+        },
+        {
+          "rank": 50,
+          "topic": "Jay Johnson",
           "volume": ""
         }
       ]
     },
     "canada": {
-      "fashion_related": [
-        {
-          "rank": 26,
-          "topic": "Nike",
-          "volume": ""
-        }
-      ],
       "all_trending": [
         {
           "rank": 1,
-          "topic": "#AEWAllIn",
+          "topic": "Hiller",
           "volume": ""
         },
         {
           "rank": 2,
-          "topic": "Google",
-          "volume": ""
+          "topic": "#SurvivorSeries",
+          "volume": "135K"
         },
         {
           "rank": 3,
-          "topic": "Mainoo",
-          "volume": ""
+          "topic": "McKenna",
+          "volume": "37K"
         },
         {
           "rank": 4,
-          "topic": "Rashford",
-          "volume": ""
+          "topic": "Quebec",
+          "volume": "26K"
         },
         {
           "rank": 5,
-          "topic": "Luke Shaw",
+          "topic": "Tavares",
           "volume": ""
         },
         {
           "rank": 6,
-          "topic": "Bruno Fernandes",
+          "topic": "Wab Kinew",
           "volume": ""
         },
         {
           "rank": 7,
-          "topic": "Ipswich",
+          "topic": "#Leafs",
           "volume": ""
         },
         {
           "rank": 8,
-          "topic": "Lake Ontario",
-          "volume": ""
+          "topic": "Thanksgiving",
+          "volume": "462K"
         },
         {
           "rank": 9,
-          "topic": "New Level",
-          "volume": ""
+          "topic": "Mike Love",
+          "volume": "10K"
         },
         {
           "rank": 10,
-          "topic": "Kofi",
+          "topic": "Manitoba",
           "volume": ""
         },
         {
           "rank": 11,
-          "topic": "#MUFC",
+          "topic": "Michkov",
           "volume": ""
         },
         {
           "rank": 12,
-          "topic": "Maguire",
-          "volume": ""
+          "topic": "Alabama",
+          "volume": "57K"
         },
         {
           "rank": 13,
-          "topic": "Carrick",
+          "topic": "#LetsGoOilers",
           "volume": ""
         },
         {
           "rank": 14,
-          "topic": "Mbeumo",
-          "volume": ""
+          "topic": "Auburn",
+          "volume": "48K"
         },
         {
           "rank": 15,
-          "topic": "#MUNIPS",
-          "volume": ""
+          "topic": "Bronson Reed",
+          "volume": "119K"
         },
         {
           "rank": 16,
-          "topic": "Chelsea",
-          "volume": ""
+          "topic": "Black Friday",
+          "volume": "372K"
         },
         {
           "rank": 17,
-          "topic": "Tielemans",
-          "volume": ""
+          "topic": "Yankees",
+          "volume": "16K"
         },
         {
           "rank": 18,
-          "topic": "Manchester United",
-          "volume": ""
+          "topic": "The Rock",
+          "volume": "77K"
         },
         {
           "rank": 19,
-          "topic": "Cunha",
-          "volume": ""
+          "topic": "Afghanistan",
+          "volume": "184K"
         },
         {
           "rank": 20,
-          "topic": "Sesko",
+          "topic": "Charter",
           "volume": ""
         },
         {
           "rank": 21,
-          "topic": "Brighton",
-          "volume": ""
+          "topic": "Oregon",
+          "volume": "38K"
         },
         {
           "rank": 22,
-          "topic": "Dalot",
+          "topic": "Ersson",
           "volume": ""
         },
         {
           "rank": 23,
-          "topic": "Martinez",
-          "volume": ""
+          "topic": "Morejon",
+          "volume": "13K"
         },
         {
           "rank": 24,
-          "topic": "Dorgu",
+          "topic": "Bobrovsky",
           "volume": ""
         },
         {
           "rank": 25,
-          "topic": "Iceland",
-          "volume": ""
+          "topic": "#GMMTVStarlympics2026",
+          "volume": "14M"
         },
         {
           "rank": 26,
-          "topic": "Nike",
-          "volume": ""
+          "topic": "Rey Mysterio",
+          "volume": "18K"
         },
         {
           "rank": 27,
-          "topic": "Gabriel Jesus",
-          "volume": ""
+          "topic": "Christian",
+          "volume": "188K"
         },
         {
           "rank": 28,
-          "topic": "Only in the US",
+          "topic": "Berube",
           "volume": ""
         },
         {
           "rank": 29,
-          "topic": "Apple Maps",
+          "topic": "Chayka",
           "volume": ""
         },
         {
           "rank": 30,
-          "topic": "Palmer",
-          "volume": ""
+          "topic": "Jays",
+          "volume": "14K"
         },
         {
           "rank": 31,
-          "topic": "Only in America",
-          "volume": ""
+          "topic": "Roman",
+          "volume": "79K"
         },
         {
           "rank": 32,
-          "topic": "Caicedo",
-          "volume": ""
+          "topic": "Brentford",
+          "volume": "140K"
         },
         {
           "rank": 33,
-          "topic": "Waze",
-          "volume": ""
+          "topic": "Jazz",
+          "volume": "29K"
         },
         {
           "rank": 34,
-          "topic": "Alonso",
+          "topic": "Rielly",
           "volume": ""
         },
         {
           "rank": 35,
-          "topic": "Man Utd",
+          "topic": "Formenton",
           "volume": ""
         },
         {
           "rank": 36,
-          "topic": "Not in Canada",
-          "volume": ""
+          "topic": "USAID",
+          "volume": "482K"
         },
         {
           "rank": 37,
-          "topic": "Joao Pedro",
+          "topic": "Raddysh",
           "volume": ""
         },
         {
           "rank": 38,
-          "topic": "Trent",
-          "volume": ""
+          "topic": "Islam",
+          "volume": "198K"
         },
         {
           "rank": 39,
-          "topic": "Martinelli",
+          "topic": "Frederic",
           "volume": ""
         },
         {
           "rank": 40,
-          "topic": "Mapquest",
+          "topic": "Halliday",
           "volume": ""
         },
         {
           "rank": 41,
-          "topic": "Gulf of Mexico",
-          "volume": ""
-        }
-      ],
-      "fashion_hashtags": [
+          "topic": "Taliban",
+          "volume": "75K"
+        },
         {
-          "hashtag": "#fashion",
-          "status": "not_trending",
+          "rank": 42,
+          "topic": "Supreme Court",
+          "volume": "61K"
+        },
+        {
+          "rank": 43,
+          "topic": "Penta",
+          "volume": "36K"
+        },
+        {
+          "rank": 44,
+          "topic": "Bloodline",
+          "volume": "20K"
+        },
+        {
+          "rank": 45,
+          "topic": "Royce",
+          "volume": "14K"
+        },
+        {
+          "rank": 46,
+          "topic": "Tupac",
+          "volume": "55K"
+        },
+        {
+          "rank": 47,
+          "topic": "Nylander",
           "volume": ""
         },
         {
-          "hashtag": "#OOTD",
-          "status": "not_trending",
+          "rank": 48,
+          "topic": "Varland",
           "volume": ""
         },
         {
-          "hashtag": "#thriftflip",
-          "status": "not_trending",
+          "rank": 49,
+          "topic": "Sundin",
           "volume": ""
         },
         {
-          "hashtag": "#canadianfashion",
-          "status": "not_trending",
+          "rank": 50,
+          "topic": "Beach Boys",
           "volume": ""
         }
       ]
     },
     "japan": {
-      "fashion_related": [],
       "all_trending": [
         {
           "rank": 1,
-          "topic": "WEST",
-          "volume": ""
+          "topic": "ジャパンカップ",
+          "volume": "111K"
         },
         {
           "rank": 2,
-          "topic": "#VIVANT",
-          "volume": ""
+          "topic": "レジューノワール",
+          "volume": "11K"
         },
         {
           "rank": 3,
-          "topic": "#日向坂で会いましょう",
+          "topic": "#星の海パフポスト",
           "volume": ""
         },
         {
           "rank": 4,
-          "topic": "#初音ミク生誕祭2026",
+          "topic": "パフメール",
           "volume": ""
         },
         {
           "rank": 5,
-          "topic": "#乃木坂工事中",
-          "volume": ""
+          "topic": "🌱12",
+          "volume": "13K"
         },
         {
           "rank": 6,
-          "topic": "カミガタ",
+          "topic": "#プチプラネット",
           "volume": ""
         },
         {
           "rank": 7,
-          "topic": "ブルーノ",
+          "topic": "#贅沢な時間をお届け",
           "volume": ""
         },
         {
           "rank": 8,
-          "topic": "メイヌー",
+          "topic": "#向井康二のぼちぼちアフタヌーン",
           "volume": ""
         },
         {
           "rank": 9,
-          "topic": "エンベウモ",
+          "topic": "のど自慢",
           "volume": ""
         },
         {
           "rank": 10,
-          "topic": "ターニングポイント4",
-          "volume": ""
+          "topic": "#いい肉の日",
+          "volume": "45K"
         },
         {
           "rank": 11,
-          "topic": "ベリンガム",
+          "topic": "グラスラリー",
           "volume": ""
         },
         {
           "rank": 12,
-          "topic": "#そこ曲がったら櫻坂",
+          "topic": "ウィンターブリーズ",
           "volume": ""
         },
         {
           "rank": 13,
-          "topic": "マグワイア",
+          "topic": "競走除外",
           "volume": ""
         },
         {
           "rank": 14,
-          "topic": "ŹOOĻ記念日",
+          "topic": "性格一致スコア",
           "volume": ""
         },
         {
           "rank": 15,
-          "topic": "藤井流星",
-          "volume": ""
+          "topic": "カランダガン",
+          "volume": "22K"
         },
         {
           "rank": 16,
-          "topic": "イプスウィッチ",
+          "topic": "そくほー",
           "volume": ""
         },
         {
           "rank": 17,
-          "topic": "ギュレル",
+          "topic": "ゲート入り",
           "volume": ""
         },
         {
           "rank": 18,
-          "topic": "ツインタワー",
+          "topic": "ささきいさおさん",
           "volume": ""
         },
         {
           "rank": 19,
-          "topic": "シェシュコ",
-          "volume": ""
+          "topic": "ダノンデサイル",
+          "volume": "18K"
         },
         {
           "rank": 20,
-          "topic": "ウラのレポート",
+          "topic": "ノシェリー",
           "volume": ""
         },
         {
           "rank": 21,
-          "topic": "流星くん",
+          "topic": "カトレアS",
           "volume": ""
         },
         {
           "rank": 22,
-          "topic": "カマヴィンガ",
+          "topic": "コススペ",
           "volume": ""
         },
         {
           "rank": 23,
-          "topic": "おしゃれクリップ",
+          "topic": "ラヴェニュー",
           "volume": ""
         },
         {
           "rank": 24,
-          "topic": "野崎さん",
+          "topic": "撤収作業",
           "volume": ""
         },
         {
           "rank": 25,
-          "topic": "ジェズス",
-          "volume": ""
+          "topic": "真剣乱舞祭",
+          "volume": "12K"
         },
         {
           "rank": 26,
-          "topic": "チェルシー",
-          "volume": ""
+          "topic": "設営完了",
+          "volume": "16K"
         },
         {
           "rank": 27,
-          "topic": "ツイン脱退",
-          "volume": ""
+          "topic": "マスカレードボール",
+          "volume": "11K"
         },
         {
           "rank": 28,
-          "topic": "ミクちゃん",
+          "topic": "らぶフェス",
           "volume": ""
         },
         {
           "rank": 29,
-          "topic": "キルケーの魔女",
-          "volume": ""
+          "topic": "オンブズマン",
+          "volume": "16K"
         },
         {
           "rank": 30,
-          "topic": "KAMIGATA",
+          "topic": "ミュージカル刀剣乱舞",
           "volume": ""
         },
         {
           "rank": 31,
-          "topic": "オウンゴール",
+          "topic": "京極ちゃん",
           "volume": ""
         },
         {
           "rank": 32,
-          "topic": "小瀧くん",
+          "topic": "萌音ちゃん",
           "volume": ""
         },
         {
           "rank": 33,
-          "topic": "リュウミンシェン",
+          "topic": "マーヴィカ",
           "volume": ""
         },
         {
           "rank": 34,
-          "topic": "照史くん",
+          "topic": "東京9R",
           "volume": ""
         },
         {
           "rank": 35,
-          "topic": "ビビビ祭",
+          "topic": "宇宙戦艦ヤマト",
           "volume": ""
         },
         {
           "rank": 36,
-          "topic": "ディオマンデ",
+          "topic": "クロワデュノール",
           "volume": ""
         },
         {
           "rank": 37,
-          "topic": "ジャンボリ",
+          "topic": "コマンドー",
           "volume": ""
         },
         {
           "rank": 38,
-          "topic": "クーニャ",
+          "topic": "カトレアステークス",
           "volume": ""
         },
         {
           "rank": 39,
-          "topic": "アキちゃん優勝",
+          "topic": "平泉の夢",
           "volume": ""
         },
         {
           "rank": 40,
-          "topic": "ラッシュフォード",
+          "topic": "競争除外",
           "volume": ""
         },
         {
           "rank": 41,
-          "topic": "ティーレマンス",
+          "topic": "ゼヴィウス",
           "volume": ""
         },
         {
           "rank": 42,
-          "topic": "結婚発表",
+          "topic": "撤収準備",
           "volume": ""
         },
         {
           "rank": 43,
-          "topic": "本当の愛",
-          "volume": ""
+          "topic": "東京競馬場",
+          "volume": "15K"
         },
         {
           "rank": 44,
-          "topic": "堺雅人さん",
+          "topic": "サトノヘラクレス",
           "volume": ""
         },
         {
           "rank": 45,
-          "topic": "ブライトン",
+          "topic": "アプローズ賞",
           "volume": ""
         },
         {
           "rank": 46,
-          "topic": "方向性の違い",
+          "topic": "イケンノカイ",
           "volume": ""
         },
         {
           "rank": 47,
-          "topic": "エンバペ",
-          "volume": ""
+          "topic": "ジャパンC",
+          "volume": "29K"
         },
         {
           "rank": 48,
-          "topic": "パーマー",
+          "topic": "ランダムカード",
           "volume": ""
         },
         {
           "rank": 49,
-          "topic": "ヨコヒナ",
+          "topic": "チキ半額",
           "volume": ""
         },
         {
           "rank": 50,
-          "topic": "マネブロ",
-          "volume": ""
-        }
-      ],
-      "fashion_hashtags": [
-        {
-          "hashtag": "#ファッション",
-          "status": "not_trending",
-          "volume": ""
-        },
-        {
-          "hashtag": "#コーデ",
-          "status": "not_trending",
-          "volume": ""
-        },
-        {
-          "hashtag": "#古着",
-          "status": "not_trending",
-          "volume": ""
-        },
-        {
-          "hashtag": "#韓国ファッション",
-          "status": "not_trending",
-          "volume": ""
-        },
-        {
-          "hashtag": "#プチプラ",
-          "status": "not_trending",
+          "topic": "ナナロル",
           "volume": ""
         }
       ]
     },
     "global": {
-      "fashion_related": [],
       "all_trending": [
         {
           "rank": 1,
-          "topic": "Luke Shaw",
-          "volume": ""
+          "topic": "Bama",
+          "volume": "36K"
         },
         {
           "rank": 2,
-          "topic": "#AEWAllIn",
-          "volume": ""
+          "topic": "Auburn",
+          "volume": "45K"
         },
         {
           "rank": 3,
-          "topic": "Maguire",
-          "volume": ""
+          "topic": "Oregon",
+          "volume": "37K"
         },
         {
           "rank": 4,
-          "topic": "#MUNIPS",
-          "volume": ""
+          "topic": "#SurvivorSeries",
+          "volume": "134K"
         },
         {
           "rank": 5,
-          "topic": "Rashford",
-          "volume": ""
+          "topic": "#PEBACAFamConcert",
+          "volume": "11K"
         },
         {
           "rank": 6,
-          "topic": "Ipswich",
-          "volume": ""
+          "topic": "Indiana",
+          "volume": "35K"
         },
         {
           "rank": 7,
-          "topic": "Mainoo",
-          "volume": ""
+          "topic": "UCLA",
+          "volume": "30K"
         },
         {
           "rank": 8,
-          "topic": "Chelsea",
-          "volume": ""
+          "topic": "レジューノワール",
+          "volume": "11K"
         },
         {
           "rank": 9,
-          "topic": "Bruno Fernandes",
-          "volume": ""
+          "topic": "Washington",
+          "volume": "80K"
         },
         {
           "rank": 10,
-          "topic": "WEST",
+          "topic": "Almada",
           "volume": ""
         },
         {
           "rank": 11,
-          "topic": "#VIVANT",
-          "volume": ""
+          "topic": "Iowa",
+          "volume": "50K"
         },
         {
           "rank": 12,
-          "topic": "Brighton",
-          "volume": ""
+          "topic": "ジャパンカップ",
+          "volume": "110K"
         },
         {
           "rank": 13,
-          "topic": "The New Level",
+          "topic": "DeBoer",
           "volume": ""
         },
         {
           "rank": 14,
-          "topic": "#ที่สามของเธอEP6",
-          "volume": ""
+          "topic": "Grubb",
+          "volume": "11K"
         },
         {
           "rank": 15,
-          "topic": "#MarriedAtFirstSightMzansi",
+          "topic": "#ยัวร์ทูบเบอร์Q12",
           "volume": ""
         },
         {
           "rank": 16,
-          "topic": "YOUR THIRD SERIES EP6",
+          "topic": "YOURTUBER Q12",
           "volume": ""
         },
         {
           "rank": 17,
-          "topic": "Gabriel Jesus",
-          "volume": ""
+          "topic": "#PinoyBigBoycottDay8",
+          "volume": "18K"
         },
         {
           "rank": 18,
-          "topic": "Mbeumo",
+          "topic": "#星の海パフポスト",
           "volume": ""
         },
         {
           "rank": 19,
-          "topic": "Kofi",
+          "topic": "Cerrillo",
           "volume": ""
         },
         {
           "rank": 20,
-          "topic": "برونو",
+          "topic": "パフメール",
           "volume": ""
         },
         {
           "rank": 21,
-          "topic": "Cunha",
+          "topic": "Mike Love",
           "volume": ""
         },
         {
           "rank": 22,
-          "topic": "Dalot",
-          "volume": ""
+          "topic": "🌱12",
+          "volume": "13K"
         },
         {
           "rank": 23,
-          "topic": "Bellingham",
-          "volume": ""
+          "topic": "PROVE YOUR INTEGRITY GMA",
+          "volume": "19K"
         },
         {
           "rank": 24,
-          "topic": "Málaga",
-          "volume": ""
+          "topic": "River",
+          "volume": "122K"
         },
         {
           "rank": 25,
-          "topic": "カミガタ",
+          "topic": "War Eagle",
           "volume": ""
         },
         {
           "rank": 26,
-          "topic": "Bruno hattrick",
+          "topic": "Alex Golesh",
           "volume": ""
         },
         {
           "rank": 27,
-          "topic": "Caicedo",
+          "topic": "のど自慢",
           "volume": ""
         },
         {
           "rank": 28,
-          "topic": "Britt Baker",
-          "volume": ""
+          "topic": "The Rock",
+          "volume": "76K"
         },
         {
           "rank": 29,
-          "topic": "Joao Pedro",
+          "topic": "War Damn Eagle",
           "volume": ""
         },
         {
           "rank": 30,
-          "topic": "Sesko",
+          "topic": "Raiola",
           "volume": ""
         },
         {
           "rank": 31,
-          "topic": "Trent",
-          "volume": ""
+          "topic": "Rey Mysterio",
+          "volume": "17K"
         },
         {
           "rank": 32,
-          "topic": "Lammens",
+          "topic": "Dan Lanning",
           "volume": ""
         },
         {
           "rank": 33,
-          "topic": "Camavinga",
+          "topic": "グラスラリー",
           "volume": ""
         },
         {
           "rank": 34,
-          "topic": "ブルーノ",
-          "volume": ""
+          "topic": "REBECCA RUNAWAY CONCERT 2026",
+          "volume": "48K"
         },
         {
           "rank": 35,
-          "topic": "Old Trafford",
+          "topic": "Rayados",
           "volume": ""
         },
         {
           "rank": 36,
-          "topic": "Alonso",
+          "topic": "Byrum Brown",
           "volume": ""
         },
         {
           "rank": 37,
-          "topic": "メイヌー",
-          "volume": ""
+          "topic": "Iron Bowl",
+          "volume": "14K"
         },
         {
           "rank": 38,
-          "topic": "SERVING MATCH POINT 6TH EP",
+          "topic": "ウィンターブリーズ",
           "volume": ""
         },
         {
           "rank": 39,
-          "topic": "Enciso",
+          "topic": "競走除外",
           "volume": ""
         },
         {
           "rank": 40,
-          "topic": "راشفورد",
-          "volume": ""
+          "topic": "América",
+          "volume": "397K"
         },
         {
           "rank": 41,
-          "topic": "ベリンガム",
+          "topic": "Tuscaloosa",
           "volume": ""
         },
         {
           "rank": 42,
-          "topic": "ターニングポイント4",
+          "topic": "Monterrey",
           "volume": ""
         },
         {
           "rank": 43,
-          "topic": "Fatawu",
+          "topic": "性格一致スコア",
           "volume": ""
         },
         {
           "rank": 44,
-          "topic": "STAY LUCKY STAY VICKY",
-          "volume": ""
+          "topic": "Montiel",
+          "volume": "12K"
         },
         {
           "rank": 45,
-          "topic": "Martinez",
-          "volume": ""
+          "topic": "Botafogo",
+          "volume": "25K"
         },
         {
           "rank": 46,
-          "topic": "マグワイア",
-          "volume": ""
+          "topic": "カランダガン",
+          "volume": "21K"
         },
         {
           "rank": 47,
-          "topic": "Mbuemo",
-          "volume": ""
+          "topic": "Ducks",
+          "volume": "11K"
         },
         {
           "rank": 48,
-          "topic": "ŹOOĻ記念日",
+          "topic": "Huskies",
           "volume": ""
         },
         {
           "rank": 49,
-          "topic": "Freitas",
-          "volume": ""
+          "topic": "Penta",
+          "volume": "36K"
         },
         {
           "rank": 50,
-          "topic": "Hlulani",
-          "volume": ""
-        }
-      ],
-      "fashion_hashtags": [
-        {
-          "hashtag": "#fashion",
-          "status": "not_trending",
-          "volume": ""
-        },
-        {
-          "hashtag": "#OOTD",
-          "status": "not_trending",
-          "volume": ""
-        },
-        {
-          "hashtag": "#streetstyle",
-          "status": "not_trending",
+          "topic": "ささきいさおさん",
           "volume": ""
         }
       ]
     }
   },
-  "collected_at": "2026-08-30T17:59:51.197788+00:00"
+  "collected_at": "2026-11-29T06:05:32.661404+00:00"
 }

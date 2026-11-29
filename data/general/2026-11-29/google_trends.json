@@ -1,0 +1,353 @@
+{
+  "platform": "google_trends",
+  "mode": "general",
+  "countries": {
+    "KR": {
+      "all_trending": [
+        {
+          "rank": 1,
+          "keyword": "수원fc 대 충북청주",
+          "traffic": "",
+          "related_news": []
+        },
+        {
+          "rank": 2,
+          "keyword": "박성웅",
+          "traffic": "",
+          "related_news": []
+        },
+        {
+          "rank": 3,
+          "keyword": "오윤아",
+          "traffic": "",
+          "related_news": []
+        },
+        {
+          "rank": 4,
+          "keyword": "김용범",
+          "traffic": "",
+          "related_news": []
+        },
+        {
+          "rank": 5,
+          "keyword": "박치국",
+          "traffic": "",
+          "related_news": []
+        },
+        {
+          "rank": 6,
+          "keyword": "hardik pandya",
+          "traffic": "",
+          "related_news": []
+        },
+        {
+          "rank": 7,
+          "keyword": "대치동 아파트 화재",
+          "traffic": "",
+          "related_news": []
+        },
+        {
+          "rank": 8,
+          "keyword": "울산 대 전북",
+          "traffic": "",
+          "related_news": []
+        },
+        {
+          "rank": 9,
+          "keyword": "노로바이러스",
+          "traffic": "",
+          "related_news": []
+        },
+        {
+          "rank": 10,
+          "keyword": "키움 히어로즈",
+          "traffic": "",
+          "related_news": []
+        }
+      ],
+      "keyword_interest": [
+        {
+          "keyword": "밈 트렌드",
+          "interest_avg": 0,
+          "interest_max": 0,
+          "interest_latest": 0,
+          "rank": 1
+        },
+        {
+          "keyword": "틱톡 챌린지",
+          "interest_avg": 0,
+          "interest_max": 40,
+          "interest_latest": 0,
+          "rank": 2
+        },
+        {
+          "keyword": "생활꿀팁",
+          "interest_avg": 0,
+          "interest_max": 38,
+          "interest_latest": 0,
+          "rank": 3
+        },
+        {
+          "keyword": "인테리어DIY",
+          "interest_avg": 0,
+          "interest_max": 0,
+          "interest_latest": 0,
+          "rank": 4
+        },
+        {
+          "keyword": "먹방레시피",
+          "interest_avg": 0,
+          "interest_max": 100,
+          "interest_latest": 0,
+          "rank": 5
+        },
+        {
+          "keyword": "자기계발",
+          "interest_avg": 0,
+          "interest_max": 0,
+          "interest_latest": 0,
+          "error": "The request failed: Google returned a response with code 429",
+          "rank": 6
+        }
+      ],
+      "monitoring_keywords": [
+        "밈 트렌드",
+        "틱톡 챌린지",
+        "생활꿀팁",
+        "인테리어DIY",
+        "먹방레시피",
+        "자기계발"
+      ]
+    },
+    "US": {
+      "all_trending": [
+        {
+          "rank": 1,
+          "keyword": "hill",
+          "traffic": "",
+          "related_news": []
+        },
+        {
+          "rank": 2,
+          "keyword": "linda cardellini",
+          "traffic": "",
+          "related_news": []
+        },
+        {
+          "rank": 3,
+          "keyword": "sherrod brown",
+          "traffic": "",
+          "related_news": []
+        },
+        {
+          "rank": 4,
+          "keyword": "emma stone",
+          "traffic": "",
+          "related_news": []
+        },
+        {
+          "rank": 5,
+          "keyword": "john wick",
+          "traffic": "",
+          "related_news": []
+        },
+        {
+          "rank": 6,
+          "keyword": "winter storm warning",
+          "traffic": "",
+          "related_news": []
+        },
+        {
+          "rank": 7,
+          "keyword": "kraken",
+          "traffic": "",
+          "related_news": []
+        },
+        {
+          "rank": 8,
+          "keyword": "druski",
+          "traffic": "",
+          "related_news": []
+        },
+        {
+          "rank": 9,
+          "keyword": "club america",
+          "traffic": "",
+          "related_news": []
+        },
+        {
+          "rank": 10,
+          "keyword": "college football standings oregon",
+          "traffic": "",
+          "related_news": []
+        }
+      ],
+      "keyword_interest": [
+        {
+          "keyword": "self care",
+          "interest_avg": 39,
+          "interest_max": 100,
+          "interest_latest": 100,
+          "rank": 1
+        },
+        {
+          "keyword": "TikTok trends",
+          "interest_avg": 0,
+          "interest_max": 0,
+          "interest_latest": 0,
+          "error": "The request failed: Google returned a response with code 429",
+          "rank": 2
+        },
+        {
+          "keyword": "viral memes",
+          "interest_avg": 0,
+          "interest_max": 0,
+          "interest_latest": 0,
+          "error": "The request failed: Google returned a response with code 429",
+          "rank": 3
+        },
+        {
+          "keyword": "life hacks",
+          "interest_avg": 0,
+          "interest_max": 0,
+          "interest_latest": 0,
+          "error": "The request failed: Google returned a response with code 429",
+          "rank": 4
+        },
+        {
+          "keyword": "home DIY",
+          "interest_avg": 0,
+          "interest_max": 0,
+          "interest_latest": 0,
+          "error": "The request failed: Google returned a response with code 429",
+          "rank": 5
+        },
+        {
+          "keyword": "food trends",
+          "interest_avg": 0,
+          "interest_max": 0,
+          "interest_latest": 0,
+          "error": "The request failed: Google returned a response with code 429",
+          "rank": 6
+        }
+      ],
+      "monitoring_keywords": [
+        "TikTok trends",
+        "viral memes",
+        "life hacks",
+        "home DIY",
+        "food trends",
+        "self care"
+      ]
+    },
+    "JP": {
+      "all_trending": [
+        {
+          "rank": 1,
+          "keyword": "ベガルタ仙台",
+          "traffic": "",
+          "related_news": []
+        },
+        {
+          "rank": 2,
+          "keyword": "j2",
+          "traffic": "",
+          "related_news": []
+        },
+        {
+          "rank": 3,
+          "keyword": "大分トリニータ",
+          "traffic": "",
+          "related_news": []
+        },
+        {
+          "rank": 4,
+          "keyword": "j2 試合",
+          "traffic": "",
+          "related_news": []
+        },
+        {
+          "rank": 5,
+          "keyword": "arc raiders",
+          "traffic": "",
+          "related_news": []
+        },
+        {
+          "rank": 6,
+          "keyword": "カターレ富山",
+          "traffic": "",
+          "related_news": []
+        },
+        {
+          "rank": 7,
+          "keyword": "北川ひかる",
+          "traffic": "",
+          "related_news": []
+        },
+        {
+          "rank": 8,
+          "keyword": "川崎f 対 g大阪",
+          "traffic": "",
+          "related_news": []
+        },
+        {
+          "rank": 9,
+          "keyword": "シェイクユアハート",
+          "traffic": "",
+          "related_news": []
+        },
+        {
+          "rank": 10,
+          "keyword": "ドラマ",
+          "traffic": "",
+          "related_news": []
+        }
+      ],
+      "keyword_interest": [
+        {
+          "keyword": "ライフハック",
+          "interest_avg": 14,
+          "interest_max": 100,
+          "interest_latest": 0,
+          "rank": 1
+        },
+        {
+          "keyword": "バズった",
+          "interest_avg": 6,
+          "interest_max": 22,
+          "interest_latest": 0,
+          "rank": 2
+        },
+        {
+          "keyword": "TikTokトレンド",
+          "interest_avg": 0,
+          "interest_max": 3,
+          "interest_latest": 0,
+          "rank": 3
+        },
+        {
+          "keyword": "100均DIY",
+          "interest_avg": 0,
+          "interest_max": 8,
+          "interest_latest": 0,
+          "rank": 4
+        },
+        {
+          "keyword": "バズレシピ",
+          "interest_avg": 0,
+          "interest_max": 15,
+          "interest_latest": 0,
+          "rank": 5
+        }
+      ],
+      "monitoring_keywords": [
+        "バズった",
+        "TikTokトレンド",
+        "ライフハック",
+        "100均DIY",
+        "バズレシピ"
+      ]
+    }
+  },
+  "collected_at": "2026-11-29T06:05:32.661404+00:00"
+}
