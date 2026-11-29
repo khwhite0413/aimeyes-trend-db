@@ -2,11 +2,33 @@
   "date": "2026-11-29",
   "mode": "general",
   "compared_to": "2026-11-28",
-  "total_keywords_today": 426,
+  "total_keywords_today": 417,
   "total_keywords_yesterday": 430,
-  "data_days_available": 92,
+  "data_days_available": 91,
   "overall_confidence": "high",
   "rising": [
+    {
+      "keyword": "#shorts",
+      "change": "+6%",
+      "today_count": 18,
+      "yesterday_count": 17,
+      "confidence": "high",
+      "platforms": [
+        "youtube"
+      ],
+      "sample_note": "오늘 18건, 어제 17건 기준"
+    },
+    {
+      "keyword": "trend",
+      "change": "+6%",
+      "today_count": 17,
+      "yesterday_count": 16,
+      "confidence": "high",
+      "platforms": [
+        "youtube"
+      ],
+      "sample_note": "오늘 17건, 어제 16건 기준"
+    },
     {
       "keyword": "여성패딩",
       "change": "+10%",
@@ -63,6 +85,28 @@
       "sample_note": "오늘 5건, 어제 3건 기준"
     },
     {
+      "keyword": "comedy",
+      "change": "+25%",
+      "today_count": 5,
+      "yesterday_count": 4,
+      "confidence": "medium",
+      "platforms": [
+        "youtube"
+      ],
+      "sample_note": "오늘 5건, 어제 4건 기준"
+    },
+    {
+      "keyword": "recipe",
+      "change": "+25%",
+      "today_count": 5,
+      "yesterday_count": 4,
+      "confidence": "medium",
+      "platforms": [
+        "youtube"
+      ],
+      "sample_note": "오늘 5건, 어제 4건 기준"
+    },
+    {
       "keyword": "#outdoors",
       "change": "+33%",
       "today_count": 4,
@@ -75,6 +119,17 @@
     },
     {
       "keyword": "outdoors",
+      "change": "+33%",
+      "today_count": 4,
+      "yesterday_count": 3,
+      "confidence": "low",
+      "platforms": [
+        "youtube"
+      ],
+      "sample_note": "오늘 4건, 어제 3건 기준"
+    },
+    {
+      "keyword": "#comedy",
       "change": "+33%",
       "today_count": 4,
       "yesterday_count": 3,
@@ -162,18 +217,7 @@
       "sample_note": "오늘 4건, 어제 3건 기준"
     },
     {
-      "keyword": "#tiktok",
-      "change": "+200%",
-      "today_count": 3,
-      "yesterday_count": 1,
-      "confidence": "low",
-      "platforms": [
-        "youtube"
-      ],
-      "sample_note": "오늘 3건, 어제 1건 기준"
-    },
-    {
-      "keyword": "life",
+      "keyword": "makeup",
       "change": "+50%",
       "today_count": 3,
       "yesterday_count": 2,
@@ -182,60 +226,9 @@
         "youtube"
       ],
       "sample_note": "오늘 3건, 어제 2건 기준"
-    },
-    {
-      "keyword": "#camping",
-      "change": "+50%",
-      "today_count": 3,
-      "yesterday_count": 2,
-      "confidence": "low",
-      "platforms": [
-        "youtube"
-      ],
-      "sample_note": "오늘 3건, 어제 2건 기준"
-    },
-    {
-      "keyword": "hack",
-      "change": "+50%",
-      "today_count": 3,
-      "yesterday_count": 2,
-      "confidence": "low",
-      "platforms": [
-        "youtube"
-      ],
-      "sample_note": "오늘 3건, 어제 2건 기준"
-    },
-    {
-      "keyword": "camping",
-      "change": "+50%",
-      "today_count": 3,
-      "yesterday_count": 2,
-      "confidence": "low",
-      "platforms": [
-        "youtube"
-      ],
-      "sample_note": "오늘 3건, 어제 2건 기준"
-    },
-    {
-      "keyword": "꿀팁",
-      "change": "+100%",
-      "today_count": 2,
-      "yesterday_count": 1,
-      "confidence": "low",
-      "platforms": [
-        "youtube"
-      ],
-      "sample_note": "오늘 2건, 어제 1건 기준"
     }
   ],
   "declining": [
-    {
-      "keyword": "#shorts",
-      "change": "-6%",
-      "today_count": 16,
-      "yesterday_count": 17,
-      "confidence": "high"
-    },
     {
       "keyword": "#viral",
       "change": "-18%",
@@ -244,18 +237,11 @@
       "confidence": "high"
     },
     {
-      "keyword": "trend",
-      "change": "-12%",
-      "today_count": 14,
-      "yesterday_count": 16,
-      "confidence": "high"
-    },
-    {
       "keyword": "dance",
-      "change": "-42%",
-      "today_count": 7,
+      "change": "-17%",
+      "today_count": 10,
       "yesterday_count": 12,
-      "confidence": "medium"
+      "confidence": "high"
     },
     {
       "keyword": "패딩조끼",
@@ -263,6 +249,13 @@
       "today_count": 10,
       "yesterday_count": 11,
       "confidence": "high"
+    },
+    {
+      "keyword": "#trending",
+      "change": "-11%",
+      "today_count": 8,
+      "yesterday_count": 9,
+      "confidence": "medium"
     },
     {
       "keyword": "후리스",
@@ -286,14 +279,21 @@
       "confidence": "medium"
     },
     {
-      "keyword": "#trend",
+      "keyword": "#dance",
       "change": "-25%",
       "today_count": 3,
       "yesterday_count": 4,
       "confidence": "low"
     },
     {
-      "keyword": "comedy",
+      "keyword": "#recipe",
+      "change": "-25%",
+      "today_count": 3,
+      "yesterday_count": 4,
+      "confidence": "low"
+    },
+    {
+      "keyword": "#food",
       "change": "-25%",
       "today_count": 3,
       "yesterday_count": 4,
