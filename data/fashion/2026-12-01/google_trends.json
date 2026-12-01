@@ -1,0 +1,934 @@
+{
+  "platform": "google_trends",
+  "mode": "fashion",
+  "countries": {
+    "KR": {
+      "trending_fashion": [],
+      "all_trending": [
+        {
+          "rank": 1,
+          "keyword": "기사",
+          "traffic": "200+",
+          "related_news": [
+            {
+              "title": "에어컨 설치하러 갔다가 날벼락…기사에게 10㎏ 에어컨 던진 40대",
+              "url": "https://weekly.chosun.com/news/articleView.html?idxno=60209"
+            },
+            {
+              "title": "에어컨 설치 기사에 에어컨 집어 던지고 동료까지 폭행…40대 실형",
+              "url": "https://www.kyeonggi.com/article/20261128580132"
+            },
+            {
+              "title": "설치 기사에 10kg 에어컨 집어던진 만취男…노래방선 맥주병 던져",
+              "url": "https://www.donga.com/news/Society/article/all/20261128/135107115/2"
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "keyword": "블룸에너지",
+          "traffic": "100+",
+          "related_news": [
+            {
+              "title": "'상한가 가나요' 종토방 난리 났다…20% 급등에 들썩 [종목+]",
+              "url": "https://www.hankyung.com/article/2026120109566"
+            },
+            {
+              "title": "스페이스X 우주 데이터센터에 공급…블룸에너지 주가 18%↑",
+              "url": "https://www.yna.co.kr/view/AKR20261201025500009"
+            },
+            {
+              "title": "특징주, 코세스-고체산화물 연료전지(SOFC) 테마 상승세에 16.61% ↑",
+              "url": "https://stock.mk.co.kr/news/view/1208710"
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "keyword": "메이플스토리",
+          "traffic": "2000+",
+          "related_news": [
+            {
+              "title": "[단독]넥슨, 김창섭 메이플본부장 선임...'메이플' IP 지휘 맡긴다",
+              "url": "https://www.etnews.com/20261201000133"
+            },
+            {
+              "title": "넥슨 김창섭 디렉터, '메이플스토리' IP 총괄본부장 선임",
+              "url": "https://stock.mk.co.kr/news/view/1208959"
+            },
+            {
+              "title": "‘1989년생’ 김창섭 디렉터, 넥슨 메이플 본부장 맡는다",
+              "url": "https://www.kukinews.com/article/view/kuk202612010113"
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "keyword": "계엄",
+          "traffic": "500+",
+          "related_news": [
+            {
+              "title": "12·3 비상 계엄 \"내란\" 47.5% \"내란 아냐\" 48.2%",
+              "url": "https://www.newdaily.co.kr/site/data/html/2026/12/01/2026120150108.html"
+            },
+            {
+              "title": "[계엄사태 2년] ③탄핵 이후 분출한 개헌론…여야 대립에 제자리걸음",
+              "url": "https://www.yna.co.kr/view/AKR20261130137100001"
+            },
+            {
+              "title": "군·경 71명 \"징계 불복\"‥'윤어게인' 88명 당선",
+              "url": "https://imnews.imbc.com/replay/2026/nwtoday/article/6869547_37012.html"
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "keyword": "헐 시티",
+          "traffic": "500+",
+          "related_news": [
+            {
+              "title": "맨유 2-0 부순 건 시작에 불과했다...꼴찌 확정이라더니 대반전, PL 승격팀이 토트넘·첼시 제치고 중위권 도약",
+              "url": "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=101585"
+            },
+            {
+              "title": "헐 시티, 팰리스에 3-2 승리…6연패 빠진 팰리스 최하위, 팰리스 67% 점유율에도 패배 : 스포츠",
+              "url": "https://news.jkn.co.kr/post/1132268"
+            },
+            {
+              "title": "‘토트넘 최악의 감독’ 프랑크, 현직 복귀 후 첫승 신고! 퇴장 당한 소시에다드에 2-1 역전승",
+              "url": "https://www.footballist.co.kr/news/articleView.html?idxno=217319"
+            }
+          ]
+        },
+        {
+          "rank": 6,
+          "keyword": "맘스터치",
+          "traffic": "200+",
+          "related_news": [
+            {
+              "title": "[게임스냅] 넥슨 '블루 아카이브', 맘스터치와 협업",
+              "url": "https://www.yna.co.kr/view/AKR20261201047400017"
+            },
+            {
+              "title": "넥슨 '블루 아카이브', 맘스터치와 크리스마스 컬래버",
+              "url": "https://www.etnews.com/20261201000195"
+            },
+            {
+              "title": "맘스터치, '블루 아카이브' 4년 연속 협업…팬덤 공략",
+              "url": "https://www.dailian.co.kr/news/view/1721635/%EB%A7%98%EC%8A%A4%ED%84%B0%EC%B9%98-%EB%B8%94%EB%A3%A8-%EC%95%84%EC%B9%B4%EC%9D%B4%EB%B8%8C-4%EB%85%84-%EC%97%B0%EC%86%8D-%ED%98%91-2026"
+            }
+          ]
+        },
+        {
+          "rank": 7,
+          "keyword": "돈",
+          "traffic": "20000+",
+          "related_news": [
+            {
+              "title": "빌려준돈 3천 안갚고 축의금 7만2천원 내고 간 친구",
+              "url": "https://www.munhwa.com/article/11635224"
+            },
+            {
+              "title": "3000만원 빚진 친구가 낸 축의금 7만2000원…편지 한 장에 '울컥'",
+              "url": "https://www.news1.kr/society/general-society/6370328"
+            },
+            {
+              "title": "빚진 친구 결혼식에 7만2천원…\"꼭 갚을게\" 편지에 추심해지[뉴스럽다]",
+              "url": "https://www.nocutnews.co.kr/news/6615178"
+            }
+          ]
+        },
+        {
+          "rank": 8,
+          "keyword": "fifa u-17 월드컵",
+          "traffic": "5000+",
+          "related_news": [
+            {
+              "title": "U-17 월드컵 오늘 한일전…김지우 vs 기타하라 격돌",
+              "url": "https://www.yonhapnewstv.co.kr/news/MYH202612010517088X1"
+            },
+            {
+              "title": "한국은 전체 2위, 일본은 31위인데...日 축구 10번, 자신감 폭발! \"어떤 상대가 와도 꺾을 자신 있다, 목표는 우승\"",
+              "url": "https://www.mt.co.kr/sports/2026/12/01/202612010033776246O"
+            },
+            {
+              "title": "\"가장 눈에 띄는 경기\" 전 세계가 주목…'세계 1호' 대한민국, '3위 와일드 카드' 일본과 '운명의 한일전'",
+              "url": "https://www.sportschosun.com/football/2026-12-01/202611300100183430016924"
+            }
+          ]
+        },
+        {
+          "rank": 9,
+          "keyword": "채무",
+          "traffic": "2000+",
+          "related_news": [
+            {
+              "title": "[게시판] 신복위·신용카드재단, 채무조정 성실상환자 지원 MOU",
+              "url": "https://www.yna.co.kr/view/AKR20261201047300002"
+            },
+            {
+              "title": "“빚 성실히 갚으면 다시 카드 쓴다”",
+              "url": "https://biz.heraldcorp.com/article/10955148"
+            },
+            {
+              "title": "카드재단-신복위, 채무조정 성실상환자 지원 업무협약",
+              "url": "https://www.asiae.co.kr/realtime/sokbo_viewNew.htm?idxno=2026120109142604344"
+            }
+          ]
+        },
+        {
+          "rank": 10,
+          "keyword": "북남고속철도",
+          "traffic": "500+",
+          "related_news": [
+            {
+              "title": "라오스 ‘빚더미 철도’ 본 베트남의 손절… 중국 일대일로 남진 막혔다",
+              "url": "https://www.chosun.com/international/china/2026/12/01/HGRSWHJJ6JARLPYJF2HXUGHGXU/"
+            },
+            {
+              "title": "[풀버전] 춘추관 오픈라운지 기자간담회 - 영상 | 멀티미디어",
+              "url": "https://www.korea.kr/multi/mediaNewsView.do?newsId=148976852&pWise=sub&pWiseSub=C3"
+            },
+            {
+              "title": "[파발마] 제394호. 베트남 고속철도 설계 참여 쾌거",
+              "url": "https://www.redaily.co.kr/news/articleView.html?idxno=18328"
+            }
+          ]
+        }
+      ],
+      "keyword_interest": [
+        {
+          "keyword": "무신사",
+          "interest_avg": 52,
+          "interest_max": 100,
+          "interest_latest": 49,
+          "rank": 1
+        },
+        {
+          "keyword": "지그재그",
+          "interest_avg": 3,
+          "interest_max": 10,
+          "interest_latest": 5,
+          "rank": 2
+        },
+        {
+          "keyword": "코디룩북",
+          "interest_avg": 1,
+          "interest_max": 100,
+          "interest_latest": 0,
+          "rank": 3
+        },
+        {
+          "keyword": "Y2K패션",
+          "interest_avg": 0,
+          "interest_max": 0,
+          "interest_latest": 0,
+          "rank": 4
+        },
+        {
+          "keyword": "미니멀코어",
+          "interest_avg": 0,
+          "interest_max": 51,
+          "interest_latest": 0,
+          "rank": 5
+        },
+        {
+          "keyword": "레이어링",
+          "interest_avg": 0,
+          "interest_max": 52,
+          "interest_latest": 0,
+          "rank": 6
+        },
+        {
+          "keyword": "스트릿패션",
+          "interest_avg": 0,
+          "interest_max": 100,
+          "interest_latest": 0,
+          "rank": 7
+        },
+        {
+          "keyword": "빈티지코디",
+          "interest_avg": 0,
+          "interest_max": 0,
+          "interest_latest": 0,
+          "rank": 8
+        },
+        {
+          "keyword": "OOTD",
+          "interest_avg": 0,
+          "interest_max": 2,
+          "interest_latest": 0,
+          "rank": 9
+        },
+        {
+          "keyword": "데일리룩",
+          "interest_avg": 0,
+          "interest_max": 5,
+          "interest_latest": 0,
+          "rank": 10
+        },
+        {
+          "keyword": "계절코디",
+          "interest_avg": 0,
+          "interest_max": 0,
+          "interest_latest": 0,
+          "rank": 11
+        },
+        {
+          "keyword": "패션하울",
+          "interest_avg": 0,
+          "interest_max": 0,
+          "interest_latest": 0,
+          "rank": 12
+        },
+        {
+          "keyword": "뉴트럴톤",
+          "interest_avg": 0,
+          "interest_max": 0,
+          "interest_latest": 0,
+          "rank": 13
+        },
+        {
+          "keyword": "콜라주레이어링",
+          "interest_avg": 0,
+          "interest_max": 0,
+          "interest_latest": 0,
+          "rank": 14
+        }
+      ],
+      "related_queries": [],
+      "monitoring_keywords": [
+        "Y2K패션",
+        "미니멀코어",
+        "레이어링",
+        "스트릿패션",
+        "빈티지코디",
+        "OOTD",
+        "무신사",
+        "지그재그",
+        "데일리룩",
+        "계절코디",
+        "패션하울",
+        "코디룩북",
+        "뉴트럴톤",
+        "콜라주레이어링"
+      ]
+    },
+    "US": {
+      "trending_fashion": [],
+      "all_trending": [
+        {
+          "rank": 1,
+          "keyword": "jenna ortega",
+          "traffic": "200+",
+          "related_news": [
+            {
+              "title": "Jenna Ortega's New Post-Apocalyptic Sci-Fi Movie Gets Major Update Ahead of 2027 Filming",
+              "url": "https://movieweb.com/lily-may-b-adam-driver-cast/"
+            },
+            {
+              "title": "‘Lily May B’: Adam Driver Joins Jenna Ortega In Leos Carax’s Latest",
+              "url": "https://punchdrunkcritics.com/2026/11/carax-69042/"
+            },
+            {
+              "title": "Jenna Ortega Starring In New Fantasy Movie With Star Wars Alum",
+              "url": "https://www.imdb.com/it/news/ni66132801/?ref_=nm_nwr_1"
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "keyword": "roman reigns",
+          "traffic": "1000+",
+          "related_news": [
+            {
+              "title": "Raw preview, Nov. 30, 2026: Will World Heavyweight Champion Roman Reigns continue the war alone?",
+              "url": "https://www.wwe.com/shows/raw/2026-11-30"
+            },
+            {
+              "title": "WWE Raw Winners, Live Grades, Reaction and Highlights After Survivor Series WarGames 2026",
+              "url": "https://bleacherreport.com/articles/25539761-wwe-raw-winners-live-grades-reaction-and-highlights-after-survivor-series-wargames-2026"
+            },
+            {
+              "title": "WWE Raw results, grades (Nov. 30): No mention of Bronson Reed; Roman Reigns brutalized by the 946",
+              "url": "https://sports.yahoo.com/wrestling/live/wwe-raw-live-results-nov-30-updates-grades-for-tonights-raw-after-survivor-series-211500782.html"
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "keyword": "bryce young contract",
+          "traffic": "200+",
+          "related_news": [
+            {
+              "title": "What Does Bryce Young Make? Panthers QB Contract Details",
+              "url": "https://sports.yahoo.com/nfl/articles/does-bryce-young-panthers-qb-030659873.html"
+            },
+            {
+              "title": "Wolfe: No in-season extension for Bryce Young",
+              "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-11-24/wolfe-no-in-season-extension-for-bryce-young"
+            },
+            {
+              "title": "Bryce Young’s PFF QB Ranking Puts All Extension Questions to Bed",
+              "url": "https://www.si.com/nfl/panthers/onsi/bryce-young-pff-qb-ranking-extension-questions-bed"
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "keyword": "dan morgan",
+          "traffic": "1000+",
+          "related_news": [
+            {
+              "title": "6 Panthers free agents Dan Morgan should already want to bring back in 2027",
+              "url": "https://catcrave.com/6-carolina-panthers-free-agents-dan-morgan-should-already-want-bring-back-2027"
+            },
+            {
+              "title": "5 players who should be on the Panthers’ free agency wish list for 2027",
+              "url": "https://catcrave.com/5-players-carolina-panthers-free-agency-wish-list-for-2027"
+            },
+            {
+              "title": "5 candidates to be Panthers' next TE1 if Dan Morgan lets Darren Waller walk",
+              "url": "https://catcrave.com/5-candidates-carolina-panthers-next-te1-dan-morgan-lets-darren-waller-walk"
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "keyword": "domantas sabonis",
+          "traffic": "1000+",
+          "related_news": [
+            {
+              "title": "Domantas Sabonis Records 19 Rebounds in Loss to Minnesota",
+              "url": "https://cwibc.co.id/en/sabonis-19-rebounds-minnesota-loss"
+            },
+            {
+              "title": "Domantas Sabonis grabs 19 rebounds Sunday",
+              "url": "https://www.fantasypros.com/nba/news/623534/domantas-sabonis-grabs-19-rebounds-sunday.php"
+            },
+            {
+              "title": "Sabonis, Murray combine for 23 points as Kings face halftime deficit vs. Spurs",
+              "url": "https://www.nbcsportsbayarea.com/video/nba/sacramento-kings/kings-highlights-watch-video-3/1982819/"
+            }
+          ]
+        },
+        {
+          "rank": 6,
+          "keyword": "israel reyes",
+          "traffic": "200+",
+          "related_news": [
+            {
+              "title": "Israel Reyes, bajo investigación por posible doping",
+              "url": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17584717/israel-reyes-doping-seleccion-mexicana-mundial-america"
+            },
+            {
+              "title": "Última hora: jugador del América tiene resultado adverso en prueba antidopaje",
+              "url": "https://www.si.com/es-us/america-resultado-adverso-prueba-antidopaje-israel-reyes"
+            },
+            {
+              "title": "Doping positivo en Selección Mexicana, previo a la Copa del Mundo 2026",
+              "url": "https://www.mediotiempo.com/futbol/seleccion-mayor/doping-positivo-seleccion-mexicana-previo-copa-mundo-2026"
+            }
+          ]
+        },
+        {
+          "rank": 7,
+          "keyword": "myles straw",
+          "traffic": "500+",
+          "related_news": [
+            {
+              "title": "Royals To Sign Myles Straw",
+              "url": "https://www.mlbtraderumors.com/2026/11/royals-to-sign-myles-straw.html"
+            },
+            {
+              "title": "Royals Sign Myles Straw as Outfield Needs Remain Ahead of MLB Lockout",
+              "url": "https://www.si.com/mlb/royals/onsi/royals-sign-myles-straw-as-outfield-needs-remain-ahead-of-mlb-lockout-brian3"
+            },
+            {
+              "title": "Blue Jays Lose Fan Favorite Outfielder",
+              "url": "https://heavy.com/sports/mlb/toronto-blue-jays/blue-jays-lose-fan-favorite-outfielder/"
+            }
+          ]
+        },
+        {
+          "rank": 8,
+          "keyword": "pokemon winds and waves starters",
+          "traffic": "200+",
+          "related_news": [
+            {
+              "title": "Pokémon Winds and Waves Officially Reveals New Look at Gen 10 Starters",
+              "url": "https://www.polygon.com/pokemon-winds-waves-starters-new-look-evergreen-music-video/"
+            },
+            {
+              "title": "Pokémon Center’s Final 30th-Anniversary \"Timeless Adventure\" Collection Unites Every Generation of Starters",
+              "url": "https://www.toy-people.com/en/?p=117173"
+            },
+            {
+              "title": "Japan is getting exclusive Pokémon plush toys.",
+              "url": "https://virus.hr/en/news/japan-will-receive-exclusive-pokemon-plush-toys-from-winds-and-waves"
+            }
+          ]
+        },
+        {
+          "rank": 9,
+          "keyword": "cher",
+          "traffic": "1000+",
+          "related_news": [
+            {
+              "title": "Cher's Anti-Minimalist Kitchen is a Lesson in Pairing Textured Wood, Stone, and Antiques for a Characterful Elegance",
+              "url": "https://www.homesandgardens.com/celebrity-homes/cher-anti-minimalist-kitchen"
+            },
+            {
+              "title": "A famous singer's former Malibu estate is setting the top interior design trend for 2027",
+              "url": "https://www.unian.info/en/light/a-famous-singers-former-malibu-estate-is-setting-the-top-int-4487"
+            },
+            {
+              "title": "Christina Ricci admits Cher is 'still mad at me' decades after one mistake ended 'Mermaids' bond",
+              "url": "https://www.foxnews.com/entertainment/christina-ricci-admits-cher-still-mad-me-decades-after-one-mistake-ended-mermaids-bond"
+            }
+          ]
+        },
+        {
+          "rank": 10,
+          "keyword": "hbo max black friday deal",
+          "traffic": "1000+",
+          "related_news": [
+            {
+              "title": "Streaming services are raising prices, but these 15+ are still on sale for Cyber Monday",
+              "url": "https://www.nbcnews.com/select/shopping/cyber-monday-streaming-deals-2026-rcna611909"
+            },
+            {
+              "title": "Prepare for Avengers: Doomsday and catch the entire MCU on Disney+ — now only $4.99/month",
+              "url": "https://www.space.com/entertainment/space-movies-shows/prepare-for-avengers-doomsday-and-catch-the-entire-mcu-on-disney-now-only-4-99-month"
+            },
+            {
+              "title": "Cyber Monday is your last chance to save big on Hulu, Disney Plus, and HBO Max",
+              "url": "https://www.theverge.com/gadgets/1046404/best-cyber-monday-streaming-deals-2026"
+            }
+          ]
+        }
+      ],
+      "keyword_interest": [
+        {
+          "keyword": "coquette",
+          "interest_avg": 34,
+          "interest_max": 74,
+          "interest_latest": 41,
+          "rank": 1
+        },
+        {
+          "keyword": "streetwear",
+          "interest_avg": 30,
+          "interest_max": 100,
+          "interest_latest": 41,
+          "rank": 2
+        },
+        {
+          "keyword": "OOTD",
+          "interest_avg": 24,
+          "interest_max": 57,
+          "interest_latest": 30,
+          "rank": 3
+        },
+        {
+          "keyword": "Amazon fashion",
+          "interest_avg": 23,
+          "interest_max": 100,
+          "interest_latest": 41,
+          "rank": 4
+        },
+        {
+          "keyword": "Y2K fashion",
+          "interest_avg": 23,
+          "interest_max": 100,
+          "interest_latest": 0,
+          "rank": 5
+        },
+        {
+          "keyword": "capsule wardrobe",
+          "interest_avg": 12,
+          "interest_max": 45,
+          "interest_latest": 24,
+          "rank": 6
+        },
+        {
+          "keyword": "quiet luxury",
+          "interest_avg": 2,
+          "interest_max": 9,
+          "interest_latest": 4,
+          "rank": 7
+        },
+        {
+          "keyword": "vintage fashion",
+          "interest_avg": 2,
+          "interest_max": 14,
+          "interest_latest": 6,
+          "rank": 8
+        },
+        {
+          "keyword": "mob wife aesthetic",
+          "interest_avg": 0,
+          "interest_max": 3,
+          "interest_latest": 0,
+          "rank": 9
+        },
+        {
+          "keyword": "thrift fashion",
+          "interest_avg": 0,
+          "interest_max": 30,
+          "interest_latest": 0,
+          "rank": 10
+        },
+        {
+          "keyword": "seasonal outfits",
+          "interest_avg": 0,
+          "interest_max": 0,
+          "interest_latest": 0,
+          "rank": 11
+        },
+        {
+          "keyword": "outfit lookbook",
+          "interest_avg": 0,
+          "interest_max": 0,
+          "interest_latest": 0,
+          "rank": 12
+        }
+      ],
+      "related_queries": [
+        {
+          "parent_keyword": "quiet luxury",
+          "query": "quiet luxury interior design",
+          "value": "60"
+        },
+        {
+          "parent_keyword": "quiet luxury",
+          "query": "quiet luxury handbags",
+          "value": "50"
+        },
+        {
+          "parent_keyword": "quiet luxury",
+          "query": "quiet luxury jewelry",
+          "value": "50"
+        },
+        {
+          "parent_keyword": "coquette",
+          "query": "vice vinyl coquette",
+          "value": "500"
+        },
+        {
+          "parent_keyword": "coquette",
+          "query": "police coquette gta 6",
+          "value": "450"
+        },
+        {
+          "parent_keyword": "coquette",
+          "query": "invetero coquette 64 gta 6 location",
+          "value": "400"
+        },
+        {
+          "parent_keyword": "coquette",
+          "query": "enforcer coquette",
+          "value": "300"
+        },
+        {
+          "parent_keyword": "coquette",
+          "query": "gta 6 spiderweb coquette",
+          "value": "250"
+        }
+      ],
+      "monitoring_keywords": [
+        "quiet luxury",
+        "mob wife aesthetic",
+        "coquette",
+        "streetwear",
+        "vintage fashion",
+        "capsule wardrobe",
+        "thrift fashion",
+        "OOTD",
+        "seasonal outfits",
+        "Amazon fashion",
+        "Y2K fashion",
+        "outfit lookbook"
+      ]
+    },
+    "JP": {
+      "trending_fashion": [],
+      "all_trending": [
+        {
+          "rank": 1,
+          "keyword": "栗林良吏",
+          "traffic": "200+",
+          "related_news": []
+        },
+        {
+          "rank": 2,
+          "keyword": "竹内裕二",
+          "traffic": "200+",
+          "related_news": []
+        },
+        {
+          "rank": 3,
+          "keyword": "タイラー・グラスノー",
+          "traffic": "100+",
+          "related_news": [
+            {
+              "title": "ド軍のオフに飛び込んだ「最高のサプライズ」 球場でナンパ→結婚、第1子誕生に祝福殺到「きゃーーー！！」（THE ANSWER）",
+              "url": "https://news.yahoo.co.jp/articles/99227f007bb3c20e12d708b6c41e2a864a7d4afb"
+            },
+            {
+              "title": "ドジャースの“王子”もメロメロ グラスノー家に第1子となる女の子誕生 山本由伸もいいね!（2026年11月30日掲載）",
+              "url": "https://news.ntv.co.jp/category/sports/dceb01ba34be4c05a678d5d7a555a52b"
+            },
+            {
+              "title": "ド軍右腕に飛び込んだビッグニュース「最高のサプライズ」 美人妻の投稿に山本由伸も反応",
+              "url": "https://sportsbull.jp/p/2467829/"
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "keyword": "ホシ",
+          "traffic": "500+",
+          "related_news": [
+            {
+              "title": "「SEVENTEEN」HOSHI、傷病で早期除隊 右膝前十字靱帯完全断裂で手術 当面リハビリ専念（スポニチアネックス）",
+              "url": "https://news.yahoo.co.jp/articles/76e85c32e0b5d4b95b34aef9aa0dd3f4079c6529"
+            },
+            {
+              "title": "オリコンニュース：SEVENTEEN・HOSHI、早期除隊へ 右膝前十字靭帯完全断裂負傷で手術・リハビリ［報告全文］",
+              "url": "https://mainichi.jp/articles/20261201/orc/00m/200/067000c"
+            },
+            {
+              "title": "SEVENTEENホシが兵役を早期終了、右膝の靱帯断裂により「通常の軍服務は困難」",
+              "url": "https://natalie.mu/music/news/700489"
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "keyword": "大垣市民病院",
+          "traffic": "100+",
+          "related_news": [
+            {
+              "title": "医療事故２件和解 大垣市民病院…計５７０万円支払い：地域ニュース",
+              "url": "https://www.yomiuri.co.jp/local/chubu/news/20261201-GYTNT00083/"
+            },
+            {
+              "title": "検査で肺がん見落とし 80代男性が死亡 病院が遺族に和解金、岐阜・大垣",
+              "url": "https://www.sankei.com/article/20261130-HBMEDS4VA5O4BJM6KFL2ZE5WZM/"
+            },
+            {
+              "title": "大垣市民病院で医療事故2件、和解金計570万円支払いへ 肺がん腫瘤見落としなど",
+              "url": "https://www.chunichi.co.jp/article/1347008"
+            }
+          ]
+        },
+        {
+          "rank": 6,
+          "keyword": "女子ワールドカップ",
+          "traffic": "100+",
+          "related_news": [
+            {
+              "title": "なでしこジャパン、来年2月から開催の2027 HerLENS Cupに参加決定！…アメリカ、カナダ、韓国と対戦（サッカーキング）",
+              "url": "https://news.yahoo.co.jp/articles/48803c4e6ad49d241a91dd90bc80950b61381b8f"
+            },
+            {
+              "title": "なでしこジャパンが「2027 HerLENS Cup」に参加決定",
+              "url": "https://web.gekisaka.jp/news/japan/detail/?464358-464358-fl"
+            },
+            {
+              "title": "なでしこジャパン、米国遠征が決定！ FIFA女子ワールドカップ前の3月にアメリカ、カナダ、韓国と激突！ 2年ぶりの出場",
+              "url": "https://www.footballchannel.jp/2026/12/01/post1060138/"
+            }
+          ]
+        },
+        {
+          "rank": 7,
+          "keyword": "織田翔希",
+          "traffic": "2000+",
+          "related_news": [
+            {
+              "title": "【ＭＬＢ】織田翔希にショック情報 「国際アマチュア選手の契約期間はロックアウト中は延期」の通知（東スポWEB）",
+              "url": "https://news.yahoo.co.jp/articles/5188b22b3c3510d888a8f97cfa326136cf262472"
+            },
+            {
+              "title": "国際ドラフトに米メジャー選手会反対 織田翔希に影響か 米国内ドラフトで高校生除外は取り下げ",
+              "url": "https://www.nikkansports.com/baseball/mlb/photonews/photonews_nsInc_202611210001352-0.html"
+            },
+            {
+              "title": "【ＭＬＢ】織田翔希にショック情報 「国際アマチュア選手の契約期間はロックアウト中は延期」の通知",
+              "url": "https://portal.uqmobile.jp/detail/1/6/10/10410_10_r_20261201_1796089262022691"
+            }
+          ]
+        },
+        {
+          "rank": 8,
+          "keyword": "報酬",
+          "traffic": "500+",
+          "related_news": [
+            {
+              "title": "フリーランスに土下座強要、「口答えするのか」「出入り禁止だ」…ハラスメント被害の訴え後絶たず（読売新聞オンライン）",
+              "url": "https://news.yahoo.co.jp/articles/ad2195caabaa44907c7caaa95b37412c9b4ea1ed"
+            },
+            {
+              "title": "公正取引委員会／「フリーランス法解説動画」公式YouTubeで公開、報酬据え置きは「買いたたき」",
+              "url": "https://www.trucknews.biz/article/s120132/"
+            },
+            {
+              "title": "フリーランス法施行2年 近畿地方で違反多く周知強化 公取委",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261129de83169"
+            }
+          ]
+        },
+        {
+          "rank": 9,
+          "keyword": "グラビアアイドル",
+          "traffic": "200+",
+          "related_news": [
+            {
+              "title": "小学生にして「会社員並みの給料でした」元ジュニアアイドルが明かす業界のウラ 事務所社長がロールスロイスに乗り始め…DVD出演オファーは「まず前金100万」（デイリー新潮）",
+              "url": "https://news.yahoo.co.jp/articles/6e1f56700625316d6a866d6bee2ffe3f68125e7c"
+            },
+            {
+              "title": "小学生からグラビアで活動「平均的な会社員の1カ月分の給料くらい」 (2026年12月1日掲載)",
+              "url": "https://news.livedoor.com/topics/detail/32945818/"
+            },
+            {
+              "title": "aikoと同じ香水を枕につけて眠った夜…バイセクシャル公表のグラドルが明かした「初めての恋」と「男性との交際で感じる虚無」",
+              "url": "https://news.yahoo.co.jp/articles/11528c795c67543d5abcf3f34b0c5fa5d89a4fee"
+            }
+          ]
+        },
+        {
+          "rank": 10,
+          "keyword": "現役ドラフト",
+          "traffic": "200+",
+          "related_news": [
+            {
+              "title": "【現役ドラフト】パ・リーグの注目野手10人を紹介 ソフトバンクの有望株に転機は訪れるか",
+              "url": "https://sports.yahoo.co.jp/column/detail/2026112700003-spnavi"
+            },
+            {
+              "title": "【2026現役ドラフト】12球団の候補選手を予想　指名結果・過去の移籍一覧・ルール | 野球まとめ - 週刊ベースボールONLINE",
+              "url": "https://dir.sp.baseball.findfriends.jp/yakyumatome/detail.html?no=8750"
+            },
+            {
+              "title": "他球団も垂涎！？ パリーグの現役ドラフト注目野手【5】オリックスの“有力候補”と目されるのは…？（ベースボールチャンネル）",
+              "url": "https://news.yahoo.co.jp/articles/6575d430ed886bfc1514402a0ea6b7ce97575d72"
+            }
+          ]
+        }
+      ],
+      "keyword_interest": [
+        {
+          "keyword": "ユニクロコーデ",
+          "interest_avg": 40,
+          "interest_max": 100,
+          "interest_latest": 23,
+          "rank": 1
+        },
+        {
+          "keyword": "骨格診断",
+          "interest_avg": 33,
+          "interest_max": 100,
+          "interest_latest": 29,
+          "rank": 2
+        },
+        {
+          "keyword": "ミニマル",
+          "interest_avg": 32,
+          "interest_max": 88,
+          "interest_latest": 32,
+          "rank": 3
+        },
+        {
+          "keyword": "ストリート系",
+          "interest_avg": 17,
+          "interest_max": 100,
+          "interest_latest": 22,
+          "rank": 4
+        },
+        {
+          "keyword": "GUコーデ",
+          "interest_avg": 17,
+          "interest_max": 57,
+          "interest_latest": 0,
+          "rank": 5
+        },
+        {
+          "keyword": "韓国ファッション",
+          "interest_avg": 12,
+          "interest_max": 78,
+          "interest_latest": 0,
+          "rank": 6
+        },
+        {
+          "keyword": "古着コーデ",
+          "interest_avg": 1,
+          "interest_max": 30,
+          "interest_latest": 0,
+          "rank": 7
+        },
+        {
+          "keyword": "Y2Kファッション",
+          "interest_avg": 0,
+          "interest_max": 73,
+          "interest_latest": 0,
+          "rank": 8
+        },
+        {
+          "keyword": "着回しコーデ",
+          "interest_avg": 0,
+          "interest_max": 78,
+          "interest_latest": 0,
+          "rank": 9
+        },
+        {
+          "keyword": "季節コーデ",
+          "interest_avg": 0,
+          "interest_max": 14,
+          "interest_latest": 0,
+          "rank": 10
+        },
+        {
+          "keyword": "プチプラコーデ",
+          "interest_avg": 0,
+          "interest_max": 51,
+          "interest_latest": 0,
+          "rank": 11
+        }
+      ],
+      "related_queries": [
+        {
+          "parent_keyword": "韓国ファッション",
+          "query": "韓国 ファンデーション",
+          "value": "130"
+        },
+        {
+          "parent_keyword": "韓国ファッション",
+          "query": "韓国 系 ファッション 男子",
+          "value": "70"
+        },
+        {
+          "parent_keyword": "韓国ファッション",
+          "query": "韓国 風 ファッション メンズ",
+          "value": "60"
+        }
+      ],
+      "monitoring_keywords": [
+        "韓国ファッション",
+        "ストリート系",
+        "古着コーデ",
+        "ミニマル",
+        "Y2Kファッション",
+        "着回しコーデ",
+        "GUコーデ",
+        "ユニクロコーデ",
+        "季節コーデ",
+        "プチプラコーデ",
+        "骨格診断"
+      ]
+    }
+  },
+  "collected_at": "2026-12-01T04:33:18.040997+00:00"
+}

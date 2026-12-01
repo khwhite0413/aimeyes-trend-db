@@ -1,43 +1,43 @@
 {
   "mode": "fashion",
   "week_range": {
-    "from": "2026-11-24",
-    "to": "2026-11-30"
+    "from": "2026-11-25",
+    "to": "2026-12-01"
   },
   "days_analyzed": 7,
   "confidence": "high",
   "top_rising": [
     {
       "keyword": "fashion",
-      "growth": "+33%",
-      "total_mentions": 155
+      "growth": "+47%",
+      "total_mentions": 159
     },
     {
       "keyword": "#fashion",
-      "growth": "+20%",
-      "total_mentions": 106
+      "growth": "+23%",
+      "total_mentions": 107
     },
     {
       "keyword": "무스탕",
       "growth": "+10%",
-      "total_mentions": 75
+      "total_mentions": 76
     },
     {
       "keyword": "여성패딩",
       "growth": "+50%",
-      "total_mentions": 66
+      "total_mentions": 70
     },
     {
       "keyword": "ootd",
-      "growth": "+38%",
-      "total_mentions": 63
+      "growth": "+43%",
+      "total_mentions": 65
     }
   ],
   "most_cross_platform": [
     {
-      "keyword": "코트",
+      "keyword": "기상캐스터",
       "platforms": [
-        "naver",
+        "x_twitter",
         "youtube"
       ],
       "count": 2
@@ -45,8 +45,8 @@
   ],
   "naver_shopping_hot": [
     "경량패딩",
-    "에르노패딩",
     "여성패딩",
+    "에르노패딩",
     "막스마라패딩",
     "무스탕"
   ],
@@ -57,8 +57,8 @@
     "에르노패딩",
     "막스마라패딩",
     "lookbook",
-    "패딩조끼",
     "무스탕",
+    "패딩조끼",
     "여성패딩",
     "ootd"
   ]
