@@ -1,56 +1,81 @@
 {
   "mode": "fashion",
   "week_range": {
-    "from": "2026-11-25",
-    "to": "2026-12-01"
+    "from": "2026-11-26",
+    "to": "2026-12-02"
   },
   "days_analyzed": 7,
   "confidence": "high",
   "top_rising": [
     {
       "keyword": "fashion",
-      "growth": "+47%",
-      "total_mentions": 159
+      "growth": "+39%",
+      "total_mentions": 167
     },
     {
       "keyword": "#fashion",
-      "growth": "+23%",
-      "total_mentions": 107
+      "growth": "+15%",
+      "total_mentions": 109
     },
     {
       "keyword": "무스탕",
-      "growth": "+10%",
-      "total_mentions": 76
+      "growth": "+9%",
+      "total_mentions": 78
     },
     {
       "keyword": "여성패딩",
       "growth": "+50%",
-      "total_mentions": 70
+      "total_mentions": 74
     },
     {
       "keyword": "ootd",
-      "growth": "+43%",
-      "total_mentions": 65
+      "growth": "+57%",
+      "total_mentions": 69
     }
   ],
-  "most_cross_platform": [],
+  "most_cross_platform": [
+    {
+      "keyword": "코트",
+      "platforms": [
+        "naver",
+        "youtube"
+      ],
+      "count": 2
+    },
+    {
+      "keyword": "무스탕",
+      "platforms": [
+        "naver",
+        "youtube"
+      ],
+      "count": 2
+    },
+    {
+      "keyword": "퍼자켓",
+      "platforms": [
+        "naver",
+        "youtube"
+      ],
+      "count": 2
+    }
+  ],
   "naver_shopping_hot": [
-    "경량패딩",
     "여성패딩",
     "에르노패딩",
+    "경량패딩",
     "막스마라패딩",
     "무스탕"
   ],
   "top_keywords_overall": [
     "fashion",
     "#fashion",
-    "경량패딩",
     "에르노패딩",
+    "경량패딩",
     "막스마라패딩",
-    "lookbook",
     "무스탕",
-    "패딩조끼",
+    "lookbook",
     "여성패딩",
+    "패딩조끼",
     "ootd"
   ]
 }

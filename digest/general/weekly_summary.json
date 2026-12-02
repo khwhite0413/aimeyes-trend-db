@@ -1,36 +1,36 @@
 {
   "mode": "general",
   "week_range": {
-    "from": "2026-11-25",
-    "to": "2026-12-01"
+    "from": "2026-11-26",
+    "to": "2026-12-02"
   },
   "days_analyzed": 7,
   "confidence": "high",
   "top_rising": [
     {
       "keyword": "#shorts",
-      "growth": "+7%",
-      "total_mentions": 114
+      "growth": "+20%",
+      "total_mentions": 118
     },
     {
-      "keyword": "무스탕",
-      "growth": "+10%",
-      "total_mentions": 76
+      "keyword": "trend",
+      "growth": "+8%",
+      "total_mentions": 102
+    },
+    {
+      "keyword": "#viral",
+      "growth": "+7%",
+      "total_mentions": 100
+    },
+    {
+      "keyword": "dance",
+      "growth": "+33%",
+      "total_mentions": 88
     },
     {
       "keyword": "여성패딩",
       "growth": "+50%",
-      "total_mentions": 70
-    },
-    {
-      "keyword": "퍼자켓",
-      "growth": "+43%",
-      "total_mentions": 62
-    },
-    {
-      "keyword": "몽클레어패딩",
-      "growth": "+12%",
-      "total_mentions": 57
+      "total_mentions": 74
     }
   ],
   "most_cross_platform": [
@@ -44,9 +44,9 @@
     }
   ],
   "naver_shopping_hot": [
-    "경량패딩",
     "여성패딩",
     "에르노패딩",
+    "경량패딩",
     "막스마라패딩",
     "무스탕"
   ],
@@ -55,11 +55,11 @@
     "trend",
     "#viral",
     "dance",
-    "경량패딩",
     "에르노패딩",
+    "경량패딩",
     "막스마라패딩",
     "무스탕",
-    "패딩조끼",
-    "여성패딩"
+    "여성패딩",
+    "패딩조끼"
   ]
 }
