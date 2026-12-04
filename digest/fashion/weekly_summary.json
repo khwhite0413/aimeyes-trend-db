@@ -1,41 +1,41 @@
 {
   "mode": "fashion",
   "week_range": {
-    "from": "2026-11-27",
-    "to": "2026-12-03"
+    "from": "2026-11-28",
+    "to": "2026-12-04"
   },
   "days_analyzed": 7,
   "confidence": "high",
   "top_rising": [
     {
       "keyword": "fashion",
-      "growth": "+29%",
-      "total_mentions": 175
-    },
-    {
-      "keyword": "무스탕",
-      "growth": "+9%",
-      "total_mentions": 79
+      "growth": "+5%",
+      "total_mentions": 177
     },
     {
       "keyword": "여성패딩",
-      "growth": "+22%",
-      "total_mentions": 77
+      "growth": "+10%",
+      "total_mentions": 79
     },
     {
       "keyword": "퍼자켓",
-      "growth": "+44%",
-      "total_mentions": 72
+      "growth": "+33%",
+      "total_mentions": 75
     },
     {
-      "keyword": "outfit",
-      "growth": "+12%",
-      "total_mentions": 60
+      "keyword": "몽클레어패딩",
+      "growth": "+25%",
+      "total_mentions": 62
+    },
+    {
+      "keyword": "street",
+      "growth": "+1000%",
+      "total_mentions": 58
     }
   ],
   "most_cross_platform": [
     {
-      "keyword": "코트",
+      "keyword": "퍼자켓",
       "platforms": [
         "naver",
         "youtube"
@@ -51,7 +51,7 @@
       "count": 2
     },
     {
-      "keyword": "퍼자켓",
+      "keyword": "코트",
       "platforms": [
         "naver",
         "youtube"
@@ -72,8 +72,8 @@
     "에르노패딩",
     "막스마라패딩",
     "경량패딩",
-    "무스탕",
     "여성패딩",
+    "무스탕",
     "퍼자켓",
     "패딩조끼",
     "lookbook"
