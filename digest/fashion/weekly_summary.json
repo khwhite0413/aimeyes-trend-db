@@ -8,11 +8,6 @@
   "confidence": "high",
   "top_rising": [
     {
-      "keyword": "fashion",
-      "growth": "+5%",
-      "total_mentions": 177
-    },
-    {
       "keyword": "여성패딩",
       "growth": "+10%",
       "total_mentions": 79
@@ -28,12 +23,25 @@
       "total_mentions": 62
     },
     {
-      "keyword": "street",
-      "growth": "+1000%",
-      "total_mentions": 58
+      "keyword": "#데일리룩코디",
+      "growth": "+29%",
+      "total_mentions": 57
+    },
+    {
+      "keyword": "데일리룩코디",
+      "growth": "+29%",
+      "total_mentions": 57
     }
   ],
   "most_cross_platform": [
+    {
+      "keyword": "코트",
+      "platforms": [
+        "naver",
+        "youtube"
+      ],
+      "count": 2
+    },
     {
       "keyword": "퍼자켓",
       "platforms": [
@@ -49,33 +57,25 @@
         "youtube"
       ],
       "count": 2
-    },
-    {
-      "keyword": "코트",
-      "platforms": [
-        "naver",
-        "youtube"
-      ],
-      "count": 2
     }
   ],
   "naver_shopping_hot": [
     "에르노패딩",
-    "막스마라패딩",
-    "퍼자켓",
     "경량패딩",
+    "퍼자켓",
+    "막스마라패딩",
     "여성패딩"
   ],
   "top_keywords_overall": [
     "fashion",
     "#fashion",
     "에르노패딩",
-    "막스마라패딩",
     "경량패딩",
+    "막스마라패딩",
     "여성패딩",
     "무스탕",
     "퍼자켓",
     "패딩조끼",
-    "lookbook"
+    "ootd"
   ]
 }
