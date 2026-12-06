@@ -9,13 +9,13 @@
   "top_rising": [
     {
       "keyword": "#shorts",
-      "growth": "+6%",
-      "total_mentions": 120
+      "growth": "+11%",
+      "total_mentions": 121
     },
     {
       "keyword": "dance",
-      "growth": "+33%",
-      "total_mentions": 95
+      "growth": "+22%",
+      "total_mentions": 94
     },
     {
       "keyword": "퍼자켓",
@@ -33,7 +33,16 @@
       "total_mentions": 68
     }
   ],
-  "most_cross_platform": [],
+  "most_cross_platform": [
+    {
+      "keyword": "겨울",
+      "platforms": [
+        "google_trends",
+        "youtube"
+      ],
+      "count": 2
+    }
+  ],
   "naver_shopping_hot": [
     "에르노패딩",
     "경량패딩",
