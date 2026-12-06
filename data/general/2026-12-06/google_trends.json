@@ -1,0 +1,737 @@
+{
+  "platform": "google_trends",
+  "mode": "general",
+  "countries": {
+    "KR": {
+      "all_trending": [
+        {
+          "rank": 1,
+          "keyword": "k리그1",
+          "traffic": "5000+",
+          "related_news": [
+            {
+              "title": "대구FC, 서울 이랜드 꺾고 1부 리그 승격",
+              "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8731062"
+            },
+            {
+              "title": "[엠빅뉴스] \"레전드 세징야, 대우해 주고 싶었다\"",
+              "url": "https://imnews.imbc.com/original/mbig/6871293_29041.html"
+            },
+            {
+              "title": "기뻐하는 최성용 감독",
+              "url": "https://www.newsis.com/view/NISI20261205_0021557250"
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "keyword": "골프",
+          "traffic": "2000+",
+          "related_news": [
+            {
+              "title": "[대회] 남녀 동반 ‘1타 차 정상’…김점식·천영미, 제5회 진주시장배 파크골프 우승",
+              "url": "https://www.parkgolftoday.kr/news/articleView.html?idxno=19395"
+            },
+            {
+              "title": "제1회 인천지체장애인스포츠연맹회장배 파크골프대회 개최",
+              "url": "https://www.imedialife.co.kr/news/articleView.html?idxno=71463"
+            },
+            {
+              "title": "진주시, ‘제5회 시장배 전국 파크골프대회’ 개최",
+              "url": "https://www.pointgyeongnam.kr/news/articleView.html?idxno=21135"
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "keyword": "수원 kt 대 부산 kcc",
+          "traffic": "1000+",
+          "related_news": [
+            {
+              "title": "[AI프리뷰] 6일 KBL 수원 KT-KCC전, 적이 된 배스와 허훈의 맞대결",
+              "url": "https://www.newspim.com/news/view/20261205000125"
+            },
+            {
+              "title": "플래시썬이 돌아왔다! 컨디션 회복한 김선형, KCC 상대로 복귀전",
+              "url": "http://www.jumpball.co.kr/news/newsview.php?ncode=1065583465629701"
+            },
+            {
+              "title": "[BK 프리뷰] ‘승률 5할 복귀 도전’ KT vs ‘25점 차 역전패’ KCC",
+              "url": "https://www.basketkorea.com/news/newsview.php?ncode=1065553939493637"
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "keyword": "경제",
+          "traffic": "1000+",
+          "related_news": [
+            {
+              "title": "한은은 4.1%·노무라는 2.9%…엇갈리는 내년 한국 경제 전망",
+              "url": "https://www.yna.co.kr/view/AKR20261205040600002"
+            },
+            {
+              "title": "한은 4.1%·노무라 2.9%… 엇갈리는 내년 韓 성장률 전망",
+              "url": "https://biz.chosun.com/policy/policy_sub/2026/12/06/TVQDPGHOCJFORFVJKAP4YAOUZ4/"
+            },
+            {
+              "title": "OECD, 올해 한국 경제 성장률 3.8%로 올려…내년엔 3.1%",
+              "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148977271"
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "keyword": "베스티",
+          "traffic": "200+",
+          "related_news": [
+            {
+              "title": "연산은 흉내 못 낼 '생의 이력'…'연애의 조건' 베스티, AI 곡과 1위를 겨루다",
+              "url": "https://www.newsis.com/view/NISX20261205_0003896932"
+            },
+            {
+              "title": "13년 만의 '역주행'…베스티, 美 빌보드도 '주목'",
+              "url": "https://www.etnews.com/20261205000061"
+            },
+            {
+              "title": "베스티 '연애의 조건', 5주간 음악방송 영상 합산 5000만뷰 돌파",
+              "url": "https://www.newspim.com/news/view/20261204000711"
+            }
+          ]
+        },
+        {
+          "rank": 6,
+          "keyword": "로버트 기요사키",
+          "traffic": "100+",
+          "related_news": [
+            {
+              "title": "AI發 암호 위기…비트코인이 유독 민감한 4가지 이유",
+              "url": "https://www.hankyung.com/article/202612061794i"
+            },
+            {
+              "title": "비트코인 4만4천 달러 안팎…보안 개편·손실 확대에 시장 압박",
+              "url": "https://kr.investing.com/news/cryptocurrency-news/article-2200610"
+            },
+            {
+              "title": "비트코인 4만 달러 위협…AI·양자컴퓨터 암호 무력화 공포",
+              "url": "https://news.jtbc.co.kr/article/NB12331552"
+            }
+          ]
+        },
+        {
+          "rank": 7,
+          "keyword": "전북 대 인천",
+          "traffic": "5000+",
+          "related_news": [
+            {
+              "title": "\"프로라면 프로페셔널해야\" 정정용 감독의 각오 \"내일 어떻게 될지 몰라도 오늘 최선을 다하는 게 맞다\"[현장 인터뷰]",
+              "url": "https://www.mt.co.kr/sports/2026/12/06/202612061306772252O"
+            },
+            {
+              "title": "'아시아를 향해' 전북현대, 인천과 최종전서 외나무다리 맞대결...'이승우 빈자리' 메우고 유종의 미 거둔다[오!쎈 프리뷰]",
+              "url": "https://www.chosun.com/sports/football/2026/12/06/GNRDAYRZMI3TQYLEGQ4TENRRMI/"
+            },
+            {
+              "title": "윤정환 감독, '38경기 모두 출전' 이청용에 \"부상이 아닌 이상 뛰어야...팀에 많은 도움 됐다\"[현장 인터뷰]",
+              "url": "https://www.osen.co.kr/article/G1112919827"
+            }
+          ]
+        },
+        {
+          "rank": 8,
+          "keyword": "대전 대 울산",
+          "traffic": "5000+",
+          "related_news": [
+            {
+              "title": "이기면 대역전 드라마! 3위 대전, 2위 울산과 준우승 건 '최종전'...목표는 2위!",
+              "url": "https://www.chosun.com/sports/football/2026/12/05/MZRTON3EHA4TSZRSG44DQOJTMU/"
+            },
+            {
+              "title": "[SD 대전 인터뷰] 득점왕 경쟁 중인 야고를 벤치에 앉힌 김현석 울산 감독의 속내, “개인 타이틀보다 팀의 ACLE 리그 스테이지 직행 티켓이 우선”",
+              "url": "https://sports.donga.com/sports/article/all/20261206/135149429/1"
+            },
+            {
+              "title": "'가물치 피셜' 김현석 감독이 말한 울산 차기 감독 \"외국인 감독이 오는걸로 알고 있어요\"[현장 인터뷰]",
+              "url": "https://www.sportschosun.com/football/2026-12-06/202612060100037010002656"
+            }
+          ]
+        },
+        {
+          "rank": 9,
+          "keyword": "강원 대 fc 서울",
+          "traffic": "2000+",
+          "related_news": [
+            {
+              "title": "[현장인터뷰] '최종전 3위 도전' 정경호 감독이 원하는 건 한 가지...\"마지막 홈경기 승리, 우리와의 싸움\"",
+              "url": "https://www.sportschosun.com/football/2026-12-06/202612060100037000002655"
+            },
+            {
+              "title": "11일 사이 4경기 ‘미친 일정’ 속 전승 피날레 도전, 강원 정경호 감독 “우리와의 싸움, 마지막이니 짜내야”[현장인터뷰]",
+              "url": "https://www.sportsseoul.com/news/read/1654557"
+            },
+            {
+              "title": "'베테랑 DF' 홍철, 은퇴 선언→K리그 통산 427경기 마무리...강원은 풍성한 이벤트로 최종전 홈 팬 맞이",
+              "url": "https://www.goal.com/kr/%EB%89%B4%EC%8A%A4/%E1%84%87%E1%85%A6%E1%84%90%E1%85%A6%E1%84%85%E1%85%A1%E1%86%BC-df-%E1%84%92%E1%85%A9%E1%86%BC%E1%84%8E%E1%85%A5%E1%86%AF-%E1%84%8B%E1%85%B3%E1%86%AB%E1%84%90%E1%85%AC-%E1%84%89%E1%85%A5%E1%86%AB%E1%84%8B%E1%85%A5%E1%86%AB%E2%86%92k%E1%84%85%E1%85%B5%E1%84%80%E1%85%B3-%E1%84%90%E1%85%A9%E1%86%BC%E1%84%89%E1%85%A1%E1%86%AB-427%E1%84%80%E1%85%A7%E1%86%BC%E1%84%80%E1%85%B5-%E1%84%86%E1%85%A1%E1%84%86%E1%85%AE%E1%84%85%E1%85%B5--%E1%84%80%E1%85%A1%E1%86%BC%E1%84%8B%E1%85%AF%E1%86%AB%E1%84%8B%E1%85%B3%E1%86%AB-%E1%84%91%E1%85%AE%E1%86%BC%E1%84%89%E1%85%A5%E1%86%BC%E1%84%92%E1%85%A1%E1%86%AB-%E1%84%8B%E1%85%B5%E1%84%87%E1%85%A6%E1%86%AB%E1%84%90%E1%85%B3%E1%84%85%E1%85%A9-%E1%84%8E%E1%85%AC%E1%84%8C%E1%85%A9%E1%86%BC%E1%84%8C%E1%85%A5%E1%86%AB-%E1%84%92%E1%85%A9%E1%86%B7-%E1%84%91%E1%85%A2%E1%86%AB-%E1%84%86%E1%85%A1%E1%86%BD%E1%84%8B%E1%85%B5/blt063662abe95b8f6d"
+            }
+          ]
+        },
+        {
+          "rank": 10,
+          "keyword": "치지직",
+          "traffic": "5000+",
+          "related_news": [
+            {
+              "title": "2026 치지직컵, 뚱치즈 결승 직행…코리안 룰렛에 2대1",
+              "url": "https://www.jemin.com/news/articleView.html?idxno=850217"
+            },
+            {
+              "title": "네이버, 이번 주말 '치지직컵' 개최…롤파크서 스트리머 맞붙는다",
+              "url": "https://www.etnews.com/20261204000215"
+            },
+            {
+              "title": "[테크스냅] 네이버 치지직컵, 5∼6일 롤파크서 플레이오프",
+              "url": "https://stock.mk.co.kr/news/view/1211595"
+            }
+          ]
+        }
+      ],
+      "keyword_interest": [
+        {
+          "keyword": "자기계발",
+          "interest_avg": 4,
+          "interest_max": 100,
+          "interest_latest": 0,
+          "rank": 1
+        },
+        {
+          "keyword": "밈 트렌드",
+          "interest_avg": 0,
+          "interest_max": 100,
+          "interest_latest": 0,
+          "rank": 2
+        },
+        {
+          "keyword": "틱톡 챌린지",
+          "interest_avg": 0,
+          "interest_max": 95,
+          "interest_latest": 0,
+          "rank": 3
+        },
+        {
+          "keyword": "생활꿀팁",
+          "interest_avg": 0,
+          "interest_max": 0,
+          "interest_latest": 0,
+          "rank": 4
+        },
+        {
+          "keyword": "인테리어DIY",
+          "interest_avg": 0,
+          "interest_max": 0,
+          "interest_latest": 0,
+          "rank": 5
+        },
+        {
+          "keyword": "먹방레시피",
+          "interest_avg": 0,
+          "interest_max": 96,
+          "interest_latest": 0,
+          "rank": 6
+        }
+      ],
+      "monitoring_keywords": [
+        "밈 트렌드",
+        "틱톡 챌린지",
+        "생활꿀팁",
+        "인테리어DIY",
+        "먹방레시피",
+        "자기계발"
+      ]
+    },
+    "US": {
+      "all_trending": [
+        {
+          "rank": 1,
+          "keyword": "xaivian lee",
+          "traffic": "200+",
+          "related_news": [
+            {
+              "title": "Gonzaga eventually pulls away from Eastern Oregon in tune-up game before UCLA",
+              "url": "https://www.slipperstillfits.com/gonzaga-mens-basketball/31798/gonzaga-eventually-pulls-away-from-eastern-oregon-in-tune-up-game-before-ucla"
+            },
+            {
+              "title": "Nathan De Sousa gets glowing reviews after Gonzaga's latest home win: 'He's really stepped up' | Rewind",
+              "url": "https://www.spokesman.com/stories/2026/dec/03/nathan-de-sousa-gets-glowing-reviews-after-gonzaga/"
+            },
+            {
+              "title": "GU gets back in win column with 113-70 victory over Eastern Oregon",
+              "url": "https://www.gonzagabulletin.com/sports/gu-gets-back-in-win-column-with-113-70-victory-over-eastern-oregon/article_984162aa-c7f3-449a-870e-1fc918ee1c39.html"
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "keyword": "the dropout",
+          "traffic": "200+",
+          "related_news": [
+            {
+              "title": "Amanda Seyfried cringed too in THAT ‘You Can See Everything’ dinner",
+              "url": "https://edition.cnn.com/2026/12/04/entertainment/amanda-seyfried-you-can-see-everything-holmes"
+            },
+            {
+              "title": "The ‘You Can See Everything’ Interview You’ve Been Waiting For",
+              "url": "https://www.rollingstone.co.uk/film/features/you-can-see-everything-interview-nathan-fielder-lance-oppenheim-amanda-seyfried-66511/"
+            },
+            {
+              "title": "The Year’s Best-Kept Secret Reveals She’s Terrible at Keeping Secrets",
+              "url": "https://www.yahoo.com/news/videos/best-kept-secret-reveals-she-214649388.html"
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "keyword": "bears vs jaguars",
+          "traffic": "200+",
+          "related_news": [
+            {
+              "title": "Game Preview: Jaguars vs. Bears | 2026 Week 13",
+              "url": "https://www.chicagobears.com/news/game-preview-jaguars-vs-bears-2026-week-13"
+            },
+            {
+              "title": "Jaguars-Bears score predictions: Why we like Chicago in sloppy, rainy conditions",
+              "url": "https://www.nytimes.com/athletic/7828156/2026/12/06/jaguars-bears-takeaways-result-score/"
+            },
+            {
+              "title": "Week 13 NFL picks against the spread, predictions for every game: Bears and Jaguars meet in an unlikely marquee matchup",
+              "url": "https://sports.yahoo.com/nfl/betting/article/week-13-nfl-picks-against-the-spread-predictions-for-every-game-bears-and-jaguars-meet-in-an-unlikely-marquee-matchup-142622024.html"
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "keyword": "puyallup high school football",
+          "traffic": "200+",
+          "related_news": [
+            {
+              "title": "Stars align for Lake Stevens football heading into title game",
+              "url": "https://www.heraldnet.com/2026/12/04/stars-align-for-lake-stevens-football-heading-into-title-game/"
+            },
+            {
+              "title": "Puyallup vs. Lake Stevens: Watch Washington high school football state title game showdown live from Seattle",
+              "url": "https://www.oregonlive.com/tv/2026/12/puyallup-vs-lake-stevens-watch-washington-high-school-football-state-title-game-showdown-live-from-seattle.html"
+            },
+            {
+              "title": "The Long Road to Montlake: Inside Lake Stevens Football’s Dual Quest for Revenge and Redemption (4A Title Preview)",
+              "url": "https://www.thejournal425.com/p/the-long-road-to-montlake-inside"
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "keyword": "jeff traylor",
+          "traffic": "2000+",
+          "related_news": [
+            {
+              "title": "Traylor flips seven UTSA recruits to Baylor as Roadrunners zero in on next head coach",
+              "url": "https://news4sanantonio.com/sports/utsa/traylor-flips-seven-utsa-recruits-to-baylor-as-roadrunners-zero-in-on-next-head-coach-college-football-high-school-signing-day"
+            },
+            {
+              "title": "Jeff Traylor Named Baylor Football Head Coach",
+              "url": "https://baylorbears.com/news/2026/11/29/jeff-traylor-named-baylor-football-head-coach"
+            },
+            {
+              "title": "Baylor expected to hire UTSA's Jeff Traylor as Bears' next coach, sources say",
+              "url": "https://www.espn.com/college-football/story/_/id/50617811/baylor-expected-hire-utsa-coach-jeff-traylor"
+            }
+          ]
+        },
+        {
+          "rank": 6,
+          "keyword": "utsa coach",
+          "traffic": "1000+",
+          "related_news": [
+            {
+              "title": "UTSA reportedly moving to hire Florida Atlantic's Zach Kittley",
+              "url": "https://sports.yahoo.com/college-football/breaking-news/article/utsa-reportedly-moving-to-hire-florida-atlantics-zach-kittley-204403111.html"
+            },
+            {
+              "title": "UTSA finalizes five-year deal to hire Zach Kittley as head coach",
+              "url": "https://www.expressnews.com/sports/colleges/utsa/article/utsa-finalizes-five-year-deal-hire-zach-kittley-22565488.php"
+            },
+            {
+              "title": "UTSA to name FAU’s Zach Kittley next head football coach: Source - The Athletic",
+              "url": "https://www.nytimes.com/athletic/7834371/2026/12/03/zach-kittley-utsa-fau-head-coach/"
+            }
+          ]
+        },
+        {
+          "rank": 7,
+          "keyword": "memphis vs portland",
+          "traffic": "200+",
+          "related_news": [
+            {
+              "title": "Trail Blazers 118-109 Jazz (Dec 3, 2026) Final Score",
+              "url": "https://www.espn.com/nba/game/_/gameId/401910089/jazz-trail-blazers"
+            },
+            {
+              "title": "76ers 103-97 Grizzlies (Dec 1, 2026) Final Score",
+              "url": "https://www.espn.com/nba/game/_/gameId/401910069/grizzlies-76ers"
+            },
+            {
+              "title": "Spurs 120-109 Raptors (Dec 2, 2026) Final Score",
+              "url": "https://www.espn.com/nba/game/_/gameId/401910088/raptors-spurs"
+            }
+          ]
+        },
+        {
+          "rank": 8,
+          "keyword": "liga mx final",
+          "traffic": "500+",
+          "related_news": [
+            {
+              "title": "Liga MX: Así se ve la Final del Apertura 2026, al momento",
+              "url": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17593926/liga-mx-final-apertura-2026-horarios-bracket"
+            },
+            {
+              "title": "Cuándo y contra quién juega Cruz Azul la final de la Liguilla del Apertura 2026",
+              "url": "https://es-us.noticias.yahoo.com/deportes/cu%C3%A1ndo-juega-cruz-azul-final-045618398.html"
+            },
+            {
+              "title": "El calendario, el enemigo de la Liga MX",
+              "url": "https://www.informador.mx/deportes/el-calendario-el-enemigode-la-liga-mx-20261204-0034.html"
+            }
+          ]
+        },
+        {
+          "rank": 9,
+          "keyword": "robert de niro",
+          "traffic": "1000+",
+          "related_news": [
+            {
+              "title": "When Robert De Niro Met Martin Scorsese",
+              "url": "https://lithub.com/when-robert-de-niro-met-martin-scorsese/"
+            },
+            {
+              "title": "Stop Hating ‘The Fockers’",
+              "url": "https://bookandfilmglobe.com/film/stop-hating-the-fockers/"
+            },
+            {
+              "title": "Ariana Grande gives a moribund franchise a pair of shock paddles",
+              "url": "https://www.escalontimes.com/209-living/ariana-grande-gives-a-moribund-franchise-a-pair-of-shock-paddles/"
+            }
+          ]
+        },
+        {
+          "rank": 10,
+          "keyword": "jenna ortega",
+          "traffic": "1000+",
+          "related_news": [
+            {
+              "title": "‘The Gallerist’ Review: Sensing an Opportunity to Cash In",
+              "url": "https://www.nytimes.com/2026/12/03/movies/the-gallerist-review.html"
+            },
+            {
+              "title": "Exclusive | Natalie Portman on how her new film ‘The Gallerist’ skewers influencers and the art world equally",
+              "url": "https://pagesix.com/2026/12/05/entertainment/natalie-portman-on-the-gallerist-her-film-that-skewers-influencers-and-the-art-world-equally/"
+            },
+            {
+              "title": "Jenna Ortega & Zach Galifianakis’ New Dark Comedy Movie From DC Director Hits Theaters Today",
+              "url": "https://www.yahoo.com/entertainment/movies/articles/jenna-ortega-zach-galifianakis-dark-211511083.html"
+            }
+          ]
+        }
+      ],
+      "keyword_interest": [
+        {
+          "keyword": "self care",
+          "interest_avg": 50,
+          "interest_max": 100,
+          "interest_latest": 57,
+          "rank": 1
+        },
+        {
+          "keyword": "home DIY",
+          "interest_avg": 44,
+          "interest_max": 100,
+          "interest_latest": 53,
+          "rank": 2
+        },
+        {
+          "keyword": "TikTok trends",
+          "interest_avg": 3,
+          "interest_max": 28,
+          "interest_latest": 0,
+          "rank": 3
+        },
+        {
+          "keyword": "food trends",
+          "interest_avg": 3,
+          "interest_max": 21,
+          "interest_latest": 0,
+          "rank": 4
+        },
+        {
+          "keyword": "viral memes",
+          "interest_avg": 0,
+          "interest_max": 9,
+          "interest_latest": 0,
+          "rank": 5
+        },
+        {
+          "keyword": "life hacks",
+          "interest_avg": 0,
+          "interest_max": 18,
+          "interest_latest": 0,
+          "rank": 6
+        }
+      ],
+      "monitoring_keywords": [
+        "TikTok trends",
+        "viral memes",
+        "life hacks",
+        "home DIY",
+        "food trends",
+        "self care"
+      ]
+    },
+    "JP": {
+      "all_trending": [
+        {
+          "rank": 1,
+          "keyword": "チャンピオンズカップ",
+          "traffic": "10000+",
+          "related_news": [
+            {
+              "title": "日曜中京競馬場の注目激走馬…中京１１Ｒチャンピオンズカップ・Ｇ１（馬トク報知）",
+              "url": "https://news.yahoo.co.jp/articles/2481f232c4515ff6712aefe1a20af5d55277c81a"
+            },
+            {
+              "title": "【チャンピオンズC】史上初の牝馬連覇へ！ダブルハートボンドと坂井瑠星が挑むダート女王の座",
+              "url": "https://www.tv-tokyo.co.jp/sports/articles/2026/12/044400.html"
+            },
+            {
+              "title": "【今日の注目ポイント】秋のダート王決定戦・チャンピオンズC",
+              "url": "https://news.netkeiba.com/?pid=news_view&no=351039"
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "keyword": "男子ゴルフ",
+          "traffic": "1000+",
+          "related_news": [
+            {
+              "title": "勝俣陵が日本タイトル初獲得 細野勇策は逆転負けで3冠ならず 池田勇太3位（ゴルフダイジェスト・オンライン（GDO））",
+              "url": "https://news.yahoo.co.jp/articles/bc3eb072310b29341b8c47ba9652dbc927a44739"
+            },
+            {
+              "title": "勝俣陵が逆転、通算２勝目＝初の日本タイトル―ゴルフ日本シリーズ",
+              "url": "https://sp.m.jiji.com/article/show/3926570"
+            },
+            {
+              "title": "細野勇策が単独首位",
+              "url": "https://www.kanaloco.jp/sports/misc/article-1326377.html"
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "keyword": "密輸",
+          "traffic": "200+",
+          "related_news": [
+            {
+              "title": "日本経由で半導体を対中密輸か 台湾エヌビディア社員起訴（共同通信）",
+              "url": "https://news.yahoo.co.jp/articles/d2bd2b1dca8b87ed95fba25db5ab1e3323815c05"
+            },
+            {
+              "title": "【画像まとめ】エヌビディア・フアンCEO「中国に密輸されていたと思う」",
+              "url": "https://news.tv-asahi.co.jp/news_international/articles/photos/900205900.html"
+            },
+            {
+              "title": "日本経由で半導体を対中密輸か",
+              "url": "https://smart.shimotsuke.co.jp/articles/-/1472642"
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "keyword": "ドズル",
+          "traffic": "200+",
+          "related_news": [
+            {
+              "title": "あの熱い祭りが今年再びやってくる！『大鉄千大会2026冬』12/16(水)開催",
+              "url": "https://www.dozle.jp/news/261206/"
+            },
+            {
+              "title": "豪華ゲストを含む総勢25名が集結！YouTube生配信イベント『大鉄千大会2026冬』を12月16日(水)に開催（PR TIMES）",
+              "url": "https://mainichi.jp/articles/20261206/pr2/00m/020/048000c"
+            },
+            {
+              "title": "大鉄千大会2026冬、25人がチーム対抗で鉄インゴット数を競う",
+              "url": "https://news.dellows.jp/1538026/"
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "keyword": "ドンインザムード",
+          "traffic": "100+",
+          "related_news": [
+            {
+              "title": "【チャンピオンズＣ】雨で泣く馬、笑う馬…関西馬「道悪コメント」一挙紹介！ 朝やや重へ悪化（日刊スポーツ）",
+              "url": "https://news.yahoo.co.jp/articles/88f0ed4fc3c299d2b4eb0e838c02c858cc0e462a"
+            },
+            {
+              "title": "【チャンピオンズＣ・前日生情報】ドンインザムードは雨歓迎「得意な方だと思う。ノドにもいい」",
+              "url": "https://www.nikkansports.com/keiba/news/202612050002063.html"
+            },
+            {
+              "title": "【チャンピオンズC】陣営コメント",
+              "url": "https://keiba.sponichi.co.jp/news/20261206s00004048005000c"
+            }
+          ]
+        },
+        {
+          "rank": 6,
+          "keyword": "今治 対 大分",
+          "traffic": "500+",
+          "related_news": [
+            {
+              "title": "FC今治vs大分三神：戈麦斯、梅木怜首发，莱里亚、韦尔洪出战",
+              "url": "http://m.dongqiudi.com/article/6734662.html"
+            },
+            {
+              "title": "难兄难弟的较量！今治主场能迎来反弹？",
+              "url": "https://www.nowscore.com/news/1294623.htm"
+            },
+            {
+              "title": "日职乙：FC今治vs大分三神预测分析 谁先止跌？",
+              "url": "https://www.qiumiwu.com/news/2057224903077"
+            }
+          ]
+        },
+        {
+          "rank": 7,
+          "keyword": "投資詐欺",
+          "traffic": "200+",
+          "related_news": [
+            {
+              "title": "男性会社員、暗号資産で1507万円相当を失う 投資アシスタント信じ、相手のアドレスに送信 投資している男性、調査会社に相談し暗号資産について聞くと→詐欺と指摘、被害を届ける（埼玉新聞）",
+              "url": "https://news.yahoo.co.jp/articles/9cb4f943defe7e4a61854b6f671859a888038b4b"
+            },
+            {
+              "title": "特殊詐欺被害相次ぐ 周南市で現金や暗号資産など1460万円分 岩国市で800万円 山口県",
+              "url": "https://newsdig.tbs.co.jp/articles/-/3136200"
+            },
+            {
+              "title": "【速報】「FXは上昇相場、下落相場でも利益狙える」と投資話 大津市の61歳男性、530万円被害",
+              "url": "https://article.auone.jp/d85b14d2-0201-456a-877f-d56f0876967c"
+            }
+          ]
+        },
+        {
+          "rank": 8,
+          "keyword": "ベガルタ仙台 試合",
+          "traffic": "200+",
+          "related_news": [
+            {
+              "title": "＜12/6更新＞【12月6日 J2 湘南戦】七北田公園内のブース出店について",
+              "url": "https://www.vegalta.co.jp/news-game/2026/12/post-938.html"
+            },
+            {
+              "title": "【アウェイ情報】12月6日（日）ベガルタ仙台戦",
+              "url": "https://bellmare.co.jp/409204"
+            },
+            {
+              "title": "ベガルタ森山監督「簡単に蹴っても有効じゃないと思わせたい」堅守湘南撃破へセカンドボールが鍵＜クラブハウスから",
+              "url": "https://kahoku.news/articles/20261203khn000001.html"
+            }
+          ]
+        },
+        {
+          "rank": 9,
+          "keyword": "秋篠宮",
+          "traffic": "1000+",
+          "related_news": [
+            {
+              "title": "《皇族で見たことがない》秋篠宮さま 61歳お誕生日写真で“紀子さまがピッタリと”…宮内庁で話題沸騰「密着ショットの狙い」",
+              "url": "https://news.yahoo.co.jp/articles/a87ff65e8bfdb7dadb4482a51439ad1c5b9f57aa"
+            },
+            {
+              "title": "上皇さまの退位とは決定的に違う 秋篠宮さま「リタイア」を阻む制度上の高い壁",
+              "url": "https://gendai.media/articles/-/173558"
+            },
+            {
+              "title": "秋篠宮さまが語られた「2人の大切な時間」 防災士の資格を持つ紀子さまと宮邸や倉庫など点検 美術鑑賞や植物園にも",
+              "url": "https://www.fnn.jp/articles/-/1163631"
+            }
+          ]
+        },
+        {
+          "rank": 10,
+          "keyword": "紀藤正樹",
+          "traffic": "100+",
+          "related_news": [
+            {
+              "title": "「かなり異例」紀藤正樹弁護士、『ルフィ事件・リーダーに死刑求刑』報道に私見「許さじという強い意志を感じる。ただ…」",
+              "url": "https://www.chunichi.co.jp/article/1347932"
+            },
+            {
+              "title": "法廷で幹部は責任を押し付け合い、「首謀者」に異例の死刑求刑…ルフィ事件を追うライターは",
+              "url": "https://www.tokyo-np.co.jp/article/532531"
+            },
+            {
+              "title": "【動画】「金さえ奪えれば人の死を意に介さず」厳しい指摘で異例の“死刑求刑” 検察の狙い",
+              "url": "https://news.tv-asahi.co.jp/photo/3262"
+            }
+          ]
+        }
+      ],
+      "keyword_interest": [
+        {
+          "keyword": "ライフハック",
+          "interest_avg": 18,
+          "interest_max": 100,
+          "interest_latest": 16,
+          "rank": 1
+        },
+        {
+          "keyword": "バズった",
+          "interest_avg": 6,
+          "interest_max": 24,
+          "interest_latest": 0,
+          "rank": 2
+        },
+        {
+          "keyword": "TikTokトレンド",
+          "interest_avg": 0,
+          "interest_max": 17,
+          "interest_latest": 0,
+          "rank": 3
+        },
+        {
+          "keyword": "100均DIY",
+          "interest_avg": 0,
+          "interest_max": 24,
+          "interest_latest": 0,
+          "rank": 4
+        },
+        {
+          "keyword": "バズレシピ",
+          "interest_avg": 0,
+          "interest_max": 7,
+          "interest_latest": 0,
+          "rank": 5
+        }
+      ],
+      "monitoring_keywords": [
+        "バズった",
+        "TikTokトレンド",
+        "ライフハック",
+        "100均DIY",
+        "バズレシピ"
+      ]
+    }
+  },
+  "collected_at": "2026-12-06T06:18:02.512260+00:00"
+}
