@@ -8,6 +8,11 @@
   "confidence": "high",
   "top_rising": [
     {
+      "keyword": "fashion",
+      "growth": "+4%",
+      "total_mentions": 169
+    },
+    {
       "keyword": "몽클레어패딩",
       "growth": "+33%",
       "total_mentions": 75
@@ -18,14 +23,9 @@
       "total_mentions": 75
     },
     {
-      "keyword": "#ootd",
-      "growth": "+11%",
-      "total_mentions": 59
-    },
-    {
-      "keyword": "outfit",
-      "growth": "+11%",
-      "total_mentions": 56
+      "keyword": "#shorts",
+      "growth": "+25%",
+      "total_mentions": 54
     }
   ],
   "most_cross_platform": [
@@ -46,14 +46,6 @@
       "count": 2
     },
     {
-      "keyword": "엔비디아",
-      "platforms": [
-        "google_trends",
-        "x_twitter"
-      ],
-      "count": 2
-    },
-    {
       "keyword": "퍼자켓",
       "platforms": [
         "naver",
@@ -63,6 +55,14 @@
     },
     {
       "keyword": "무스탕",
+      "platforms": [
+        "naver",
+        "youtube"
+      ],
+      "count": 2
+    },
+    {
+      "keyword": "패딩",
       "platforms": [
         "naver",
         "youtube"
