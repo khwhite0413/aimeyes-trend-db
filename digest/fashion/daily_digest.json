@@ -2,9 +2,9 @@
   "date": "2026-12-09",
   "mode": "fashion",
   "compared_to": "2026-12-08",
-  "total_keywords_today": 526,
+  "total_keywords_today": 527,
   "total_keywords_yesterday": 525,
-  "data_days_available": 92,
+  "data_days_available": 91,
   "overall_confidence": "high",
   "rising": [
     {
@@ -42,14 +42,14 @@
     },
     {
       "keyword": "winter",
-      "change": "+150%",
-      "today_count": 10,
+      "change": "+125%",
+      "today_count": 9,
       "yesterday_count": 4,
       "confidence": "medium",
       "platforms": [
         "youtube"
       ],
-      "sample_note": "오늘 10건, 어제 4건 기준"
+      "sample_note": "오늘 9건, 어제 4건 기준"
     },
     {
       "keyword": "lookbook",
@@ -64,6 +64,17 @@
     },
     {
       "keyword": "#ootd",
+      "change": "+12%",
+      "today_count": 9,
+      "yesterday_count": 8,
+      "confidence": "medium",
+      "platforms": [
+        "youtube"
+      ],
+      "sample_note": "오늘 9건, 어제 8건 기준"
+    },
+    {
+      "keyword": "outfit",
       "change": "+12%",
       "today_count": 9,
       "yesterday_count": 8,
@@ -173,14 +184,24 @@
       "sample_note": "오늘 4건, 어제 3건 기준"
     },
     {
-      "keyword": "코트",
+      "keyword": "여성하프코트",
       "change": "+33%",
       "today_count": 4,
       "yesterday_count": 3,
       "confidence": "low",
       "platforms": [
-        "naver",
-        "youtube"
+        "naver"
+      ],
+      "sample_note": "오늘 4건, 어제 3건 기준"
+    },
+    {
+      "keyword": "하프코트",
+      "change": "+33%",
+      "today_count": 4,
+      "yesterday_count": 3,
+      "confidence": "low",
+      "platforms": [
+        "naver"
       ],
       "sample_note": "오늘 4건, 어제 3건 기준"
     },
@@ -205,36 +226,21 @@
         "youtube"
       ],
       "sample_note": "오늘 3건, 어제 1건 기준"
-    },
-    {
-      "keyword": "ファッション",
-      "change": "+200%",
-      "today_count": 3,
-      "yesterday_count": 1,
-      "confidence": "low",
-      "platforms": [
-        "youtube"
-      ],
-      "sample_note": "오늘 3건, 어제 1건 기준"
-    },
-    {
-      "keyword": "wearing",
-      "change": "+200%",
-      "today_count": 3,
-      "yesterday_count": 1,
-      "confidence": "low",
-      "platforms": [
-        "youtube"
-      ],
-      "sample_note": "오늘 3건, 어제 1건 기준"
     }
   ],
   "declining": [
     {
-      "keyword": "#shorts",
+      "keyword": "무스탕",
       "change": "-10%",
       "today_count": 9,
       "yesterday_count": 10,
+      "confidence": "medium"
+    },
+    {
+      "keyword": "여성패딩",
+      "change": "-11%",
+      "today_count": 8,
+      "yesterday_count": 9,
       "confidence": "medium"
     },
     {
@@ -248,6 +254,13 @@
       "keyword": "데일리룩",
       "change": "-60%",
       "today_count": 2,
+      "yesterday_count": 5,
+      "confidence": "low"
+    },
+    {
+      "keyword": "버버리패딩",
+      "change": "-20%",
+      "today_count": 4,
       "yesterday_count": 5,
       "confidence": "low"
     },
@@ -285,20 +298,6 @@
       "today_count": 2,
       "yesterday_count": 3,
       "confidence": "low"
-    },
-    {
-      "keyword": "#youtubeshorts",
-      "change": "-33%",
-      "today_count": 2,
-      "yesterday_count": 3,
-      "confidence": "low"
-    },
-    {
-      "keyword": "youtubeshorts",
-      "change": "-33%",
-      "today_count": 2,
-      "yesterday_count": 3,
-      "confidence": "low"
     }
   ],
   "new_entries": [],
@@ -310,25 +309,7 @@
         "naver",
         "youtube"
       ],
-      "total_count": 4
-    },
-    {
-      "keyword": "패딩",
-      "platform_count": 2,
-      "platforms": [
-        "naver",
-        "youtube"
-      ],
-      "total_count": 2
-    },
-    {
-      "keyword": "모덱서스",
-      "platform_count": 2,
-      "platforms": [
-        "google_trends",
-        "x_twitter"
-      ],
-      "total_count": 2
+      "total_count": 3
     }
   ]
 }
