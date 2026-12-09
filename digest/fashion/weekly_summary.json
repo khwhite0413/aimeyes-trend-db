@@ -1,31 +1,36 @@
 {
   "mode": "fashion",
   "week_range": {
-    "from": "2026-12-02",
-    "to": "2026-12-08"
+    "from": "2026-12-03",
+    "to": "2026-12-09"
   },
   "days_analyzed": 7,
   "confidence": "high",
   "top_rising": [
     {
-      "keyword": "fashion",
-      "growth": "+4%",
-      "total_mentions": 169
-    },
-    {
       "keyword": "몽클레어패딩",
-      "growth": "+33%",
-      "total_mentions": 75
+      "growth": "+20%",
+      "total_mentions": 78
     },
     {
       "keyword": "패딩조끼",
       "growth": "+10%",
-      "total_mentions": 75
+      "total_mentions": 76
+    },
+    {
+      "keyword": "ootd",
+      "growth": "+38%",
+      "total_mentions": 69
+    },
+    {
+      "keyword": "#ootd",
+      "growth": "+29%",
+      "total_mentions": 57
     },
     {
       "keyword": "#shorts",
-      "growth": "+25%",
-      "total_mentions": 54
+      "growth": "+29%",
+      "total_mentions": 55
     }
   ],
   "most_cross_platform": [
@@ -46,23 +51,23 @@
       "count": 2
     },
     {
-      "keyword": "퍼자켓",
-      "platforms": [
-        "naver",
-        "youtube"
-      ],
-      "count": 2
-    },
-    {
-      "keyword": "무스탕",
-      "platforms": [
-        "naver",
-        "youtube"
-      ],
-      "count": 2
-    },
-    {
       "keyword": "패딩",
+      "platforms": [
+        "naver",
+        "youtube"
+      ],
+      "count": 2
+    },
+    {
+      "keyword": "모덱서스",
+      "platforms": [
+        "google_trends",
+        "x_twitter"
+      ],
+      "count": 2
+    },
+    {
+      "keyword": "퍼자켓",
       "platforms": [
         "naver",
         "youtube"
@@ -84,9 +89,9 @@
     "에르노패딩",
     "막스마라패딩",
     "경량패딩",
-    "무스탕",
     "몽클레어패딩",
     "패딩조끼",
-    "여성패딩"
+    "무스탕",
+    "ootd"
   ]
 }

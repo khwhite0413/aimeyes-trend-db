@@ -1,39 +1,47 @@
 {
   "mode": "general",
   "week_range": {
-    "from": "2026-12-02",
-    "to": "2026-12-08"
+    "from": "2026-12-03",
+    "to": "2026-12-09"
   },
   "days_analyzed": 7,
   "confidence": "high",
   "top_rising": [
     {
       "keyword": "#shorts",
-      "growth": "+6%",
-      "total_mentions": 122
-    },
-    {
-      "keyword": "퍼자켓",
-      "growth": "+9%",
-      "total_mentions": 83
+      "growth": "+12%",
+      "total_mentions": 125
     },
     {
       "keyword": "몽클레어패딩",
-      "growth": "+33%",
-      "total_mentions": 75
+      "growth": "+20%",
+      "total_mentions": 78
     },
     {
       "keyword": "패딩조끼",
       "growth": "+10%",
-      "total_mentions": 75
+      "total_mentions": 76
     },
     {
       "keyword": "#trending",
-      "growth": "+57%",
-      "total_mentions": 55
+      "growth": "+43%",
+      "total_mentions": 58
+    },
+    {
+      "keyword": "diy",
+      "growth": "+33%",
+      "total_mentions": 46
     }
   ],
   "most_cross_platform": [
+    {
+      "keyword": "모덱서스",
+      "platforms": [
+        "google_trends",
+        "x_twitter"
+      ],
+      "count": 2
+    },
     {
       "keyword": "겨울",
       "platforms": [
@@ -53,12 +61,12 @@
   "top_keywords_overall": [
     "#shorts",
     "trend",
-    "dance",
     "에르노패딩",
     "막스마라패딩",
-    "경량패딩",
     "퍼자켓",
+    "경량패딩",
     "#viral",
+    "dance",
     "몽클레어패딩",
     "패딩조끼"
   ]
