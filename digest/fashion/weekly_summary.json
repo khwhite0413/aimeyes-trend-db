@@ -1,36 +1,36 @@
 {
   "mode": "fashion",
   "week_range": {
-    "from": "2026-12-04",
-    "to": "2026-12-10"
+    "from": "2026-12-05",
+    "to": "2026-12-11"
   },
   "days_analyzed": 7,
   "confidence": "high",
   "top_rising": [
     {
       "keyword": "fashion",
-      "growth": "+5%",
-      "total_mentions": 168
+      "growth": "+27%",
+      "total_mentions": 174
     },
     {
       "keyword": "몽클레어패딩",
-      "growth": "+20%",
-      "total_mentions": 80
+      "growth": "+9%",
+      "total_mentions": 82
+    },
+    {
+      "keyword": "패딩조끼",
+      "growth": "+9%",
+      "total_mentions": 78
     },
     {
       "keyword": "#shorts",
-      "growth": "+29%",
-      "total_mentions": 58
-    },
-    {
-      "keyword": "outfit",
-      "growth": "+125%",
-      "total_mentions": 54
+      "growth": "+12%",
+      "total_mentions": 60
     },
     {
       "keyword": "winter",
-      "growth": "+12%",
-      "total_mentions": 46
+      "growth": "+67%",
+      "total_mentions": 48
     }
   ],
   "most_cross_platform": [
@@ -38,6 +38,14 @@
       "keyword": "겨울",
       "platforms": [
         "google_trends",
+        "youtube"
+      ],
+      "count": 2
+    },
+    {
+      "keyword": "퍼자켓",
+      "platforms": [
+        "naver",
         "youtube"
       ],
       "count": 2
@@ -57,14 +65,6 @@
         "youtube"
       ],
       "count": 2
-    },
-    {
-      "keyword": "퍼자켓",
-      "platforms": [
-        "naver",
-        "youtube"
-      ],
-      "count": 2
     }
   ],
   "naver_shopping_hot": [
@@ -77,11 +77,11 @@
   "top_keywords_overall": [
     "fashion",
     "퍼자켓",
-    "#fashion",
     "경량패딩",
     "에르노패딩",
     "막스마라패딩",
     "몽클레어패딩",
+    "#fashion",
     "패딩조끼",
     "ootd",
     "무스탕"

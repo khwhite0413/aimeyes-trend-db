@@ -1,39 +1,42 @@
 {
   "mode": "general",
   "week_range": {
-    "from": "2026-12-04",
-    "to": "2026-12-10"
+    "from": "2026-12-05",
+    "to": "2026-12-11"
   },
   "days_analyzed": 7,
   "confidence": "high",
   "top_rising": [
     {
-      "keyword": "#shorts",
-      "growth": "+22%",
-      "total_mentions": 131
-    },
-    {
       "keyword": "몽클레어패딩",
-      "growth": "+20%",
-      "total_mentions": 80
+      "growth": "+9%",
+      "total_mentions": 82
     },
     {
-      "keyword": "#viral",
-      "growth": "+17%",
+      "keyword": "패딩조끼",
+      "growth": "+9%",
       "total_mentions": 78
     },
     {
-      "keyword": "#trending",
-      "growth": "+67%",
-      "total_mentions": 61
+      "keyword": "#viral",
+      "growth": "+38%",
+      "total_mentions": 77
     },
     {
-      "keyword": "여자무스탕",
-      "growth": "+25%",
-      "total_mentions": 33
+      "keyword": "#trending",
+      "growth": "+29%",
+      "total_mentions": 64
     }
   ],
   "most_cross_platform": [
+    {
+      "keyword": "코트",
+      "platforms": [
+        "naver",
+        "youtube"
+      ],
+      "count": 2
+    },
     {
       "keyword": "니트",
       "platforms": [
@@ -60,14 +63,14 @@
   ],
   "top_keywords_overall": [
     "#shorts",
-    "trend",
     "경량패딩",
     "에르노패딩",
     "퍼자켓",
     "막스마라패딩",
+    "trend",
     "몽클레어패딩",
-    "#viral",
     "패딩조끼",
-    "dance"
+    "#viral",
+    "무스탕"
   ]
 }
