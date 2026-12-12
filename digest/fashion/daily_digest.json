@@ -1,36 +1,25 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "mode": "fashion",
-  "compared_to": "2026-12-10",
-  "total_keywords_today": 498,
-  "total_keywords_yesterday": 540,
-  "data_days_available": 91,
+  "compared_to": "2026-12-11",
+  "total_keywords_today": 525,
+  "total_keywords_yesterday": 498,
+  "data_days_available": 92,
   "overall_confidence": "high",
   "rising": [
     {
-      "keyword": "fashion",
-      "change": "+9%",
-      "today_count": 25,
-      "yesterday_count": 23,
-      "confidence": "high",
+      "keyword": "#shorts",
+      "change": "+33%",
+      "today_count": 12,
+      "yesterday_count": 9,
+      "confidence": "medium",
       "platforms": [
         "youtube"
       ],
-      "sample_note": "오늘 25건, 어제 23건 기준"
+      "sample_note": "오늘 12건, 어제 9건 기준"
     },
     {
-      "keyword": "패딩조끼",
-      "change": "+9%",
-      "today_count": 12,
-      "yesterday_count": 11,
-      "confidence": "high",
-      "platforms": [
-        "naver"
-      ],
-      "sample_note": "오늘 12건, 어제 11건 기준"
-    },
-    {
-      "keyword": "winter",
+      "keyword": "ootd",
       "change": "+11%",
       "today_count": 10,
       "yesterday_count": 9,
@@ -41,18 +30,29 @@
       "sample_note": "오늘 10건, 어제 9건 기준"
     },
     {
-      "keyword": "amp",
-      "change": "+100%",
+      "keyword": "겨울",
+      "change": "+75%",
+      "today_count": 7,
+      "yesterday_count": 4,
+      "confidence": "medium",
+      "platforms": [
+        "youtube"
+      ],
+      "sample_note": "오늘 7건, 어제 4건 기준"
+    },
+    {
+      "keyword": "style",
+      "change": "+200%",
       "today_count": 6,
-      "yesterday_count": 3,
+      "yesterday_count": 2,
       "confidence": "medium",
       "platforms": [
         "youtube"
       ],
-      "sample_note": "오늘 6건, 어제 3건 기준"
+      "sample_note": "오늘 6건, 어제 2건 기준"
     },
     {
-      "keyword": "#데일리룩코디",
+      "keyword": "#lookbook",
       "change": "+25%",
       "today_count": 5,
       "yesterday_count": 4,
@@ -63,18 +63,7 @@
       "sample_note": "오늘 5건, 어제 4건 기준"
     },
     {
-      "keyword": "데일리룩코디",
-      "change": "+25%",
-      "today_count": 5,
-      "yesterday_count": 4,
-      "confidence": "medium",
-      "platforms": [
-        "youtube"
-      ],
-      "sample_note": "오늘 5건, 어제 4건 기준"
-    },
-    {
-      "keyword": "코디",
+      "keyword": "룩북",
       "change": "+67%",
       "today_count": 5,
       "yesterday_count": 3,
@@ -85,18 +74,29 @@
       "sample_note": "오늘 5건, 어제 3건 기준"
     },
     {
-      "keyword": "wear",
+      "keyword": "여성하프코트",
       "change": "+25%",
       "today_count": 5,
       "yesterday_count": 4,
       "confidence": "medium",
       "platforms": [
-        "youtube"
+        "naver"
       ],
       "sample_note": "오늘 5건, 어제 4건 기준"
     },
     {
-      "keyword": "#39;s",
+      "keyword": "하프코트",
+      "change": "+25%",
+      "today_count": 5,
+      "yesterday_count": 4,
+      "confidence": "medium",
+      "platforms": [
+        "naver"
+      ],
+      "sample_note": "오늘 5건, 어제 4건 기준"
+    },
+    {
+      "keyword": "outfits",
       "change": "+33%",
       "today_count": 4,
       "yesterday_count": 3,
@@ -107,7 +107,29 @@
       "sample_note": "오늘 4건, 어제 3건 기준"
     },
     {
-      "keyword": "milan",
+      "keyword": "street",
+      "change": "+100%",
+      "today_count": 4,
+      "yesterday_count": 2,
+      "confidence": "low",
+      "platforms": [
+        "youtube"
+      ],
+      "sample_note": "오늘 4건, 어제 2건 기준"
+    },
+    {
+      "keyword": "heels",
+      "change": "NEW",
+      "today_count": 4,
+      "yesterday_count": 0,
+      "confidence": "low",
+      "platforms": [
+        "youtube"
+      ],
+      "sample_note": "오늘 4건 (신규)"
+    },
+    {
+      "keyword": "ideas",
       "change": "+50%",
       "today_count": 3,
       "yesterday_count": 2,
@@ -118,7 +140,7 @@
       "sample_note": "오늘 3건, 어제 2건 기준"
     },
     {
-      "keyword": "december",
+      "keyword": "#trending",
       "change": "+50%",
       "today_count": 3,
       "yesterday_count": 2,
@@ -129,7 +151,7 @@
       "sample_note": "오늘 3건, 어제 2건 기준"
     },
     {
-      "keyword": "룩북",
+      "keyword": "#夫婦",
       "change": "+200%",
       "today_count": 3,
       "yesterday_count": 1,
@@ -140,18 +162,18 @@
       "sample_note": "오늘 3건, 어제 1건 기준"
     },
     {
-      "keyword": "book",
-      "change": "+50%",
+      "keyword": "夫婦",
+      "change": "+200%",
       "today_count": 3,
-      "yesterday_count": 2,
+      "yesterday_count": 1,
       "confidence": "low",
       "platforms": [
         "youtube"
       ],
-      "sample_note": "오늘 3건, 어제 2건 기준"
+      "sample_note": "오늘 3건, 어제 1건 기준"
     },
     {
-      "keyword": "정해드립니다",
+      "keyword": "elegant",
       "change": "+100%",
       "today_count": 2,
       "yesterday_count": 1,
@@ -162,7 +184,7 @@
       "sample_note": "오늘 2건, 어제 1건 기준"
     },
     {
-      "keyword": "신발",
+      "keyword": "買ってよかったもの",
       "change": "NEW",
       "today_count": 2,
       "yesterday_count": 0,
@@ -173,7 +195,7 @@
       "sample_note": "오늘 2건 (신규)"
     },
     {
-      "keyword": "#kpop",
+      "keyword": "beauty",
       "change": "+100%",
       "today_count": 2,
       "yesterday_count": 1,
@@ -184,7 +206,7 @@
       "sample_note": "오늘 2건, 어제 1건 기준"
     },
     {
-      "keyword": "카리나",
+      "keyword": "이렇게",
       "change": "NEW",
       "today_count": 2,
       "yesterday_count": 0,
@@ -195,29 +217,7 @@
       "sample_note": "오늘 2건 (신규)"
     },
     {
-      "keyword": "kpop",
-      "change": "+100%",
-      "today_count": 2,
-      "yesterday_count": 1,
-      "confidence": "low",
-      "platforms": [
-        "youtube"
-      ],
-      "sample_note": "오늘 2건, 어제 1건 기준"
-    },
-    {
-      "keyword": "오피스룩",
-      "change": "NEW",
-      "today_count": 2,
-      "yesterday_count": 0,
-      "confidence": "low",
-      "platforms": [
-        "youtube"
-      ],
-      "sample_note": "오늘 2건 (신규)"
-    },
-    {
-      "keyword": "감성",
+      "keyword": "쇼핑",
       "change": "+100%",
       "today_count": 2,
       "yesterday_count": 1,
@@ -230,76 +230,79 @@
   ],
   "declining": [
     {
-      "keyword": "outfit",
-      "change": "-11%",
-      "today_count": 8,
-      "yesterday_count": 9,
+      "keyword": "fashion",
+      "change": "-12%",
+      "today_count": 22,
+      "yesterday_count": 25,
+      "confidence": "high"
+    },
+    {
+      "keyword": "winter",
+      "change": "-10%",
+      "today_count": 9,
+      "yesterday_count": 10,
       "confidence": "medium"
     },
     {
-      "keyword": "여성패딩",
+      "keyword": "outfit",
+      "change": "-38%",
+      "today_count": 5,
+      "yesterday_count": 8,
+      "confidence": "medium"
+    },
+    {
+      "keyword": "무스탕",
       "change": "-12%",
       "today_count": 7,
       "yesterday_count": 8,
       "confidence": "medium"
     },
     {
-      "keyword": "겨울",
-      "change": "-33%",
-      "today_count": 4,
+      "keyword": "여성패딩",
+      "change": "-14%",
+      "today_count": 6,
+      "yesterday_count": 7,
+      "confidence": "medium"
+    },
+    {
+      "keyword": "trends",
+      "change": "-50%",
+      "today_count": 3,
       "yesterday_count": 6,
       "confidence": "low"
     },
     {
-      "keyword": "데일리룩",
-      "change": "-20%",
-      "today_count": 4,
-      "yesterday_count": 5,
-      "confidence": "low"
-    },
-    {
-      "keyword": "여자무스탕",
-      "change": "-20%",
-      "today_count": 4,
-      "yesterday_count": 5,
-      "confidence": "low"
-    },
-    {
-      "keyword": "코트",
-      "change": "-25%",
-      "today_count": 3,
-      "yesterday_count": 4,
-      "confidence": "low"
-    },
-    {
-      "keyword": "wearing",
-      "change": "-25%",
-      "today_count": 3,
-      "yesterday_count": 4,
-      "confidence": "low"
-    },
-    {
-      "keyword": "style",
+      "keyword": "amp",
       "change": "-50%",
-      "today_count": 2,
-      "yesterday_count": 4,
+      "today_count": 3,
+      "yesterday_count": 6,
       "confidence": "low"
     },
     {
-      "keyword": "street",
-      "change": "-33%",
-      "today_count": 2,
-      "yesterday_count": 3,
+      "keyword": "#데일리룩코디",
+      "change": "-20%",
+      "today_count": 4,
+      "yesterday_count": 5,
       "confidence": "low"
     },
     {
-      "keyword": "luxury",
-      "change": "-33%",
-      "today_count": 2,
-      "yesterday_count": 3,
+      "keyword": "데일리룩코디",
+      "change": "-20%",
+      "today_count": 4,
+      "yesterday_count": 5,
+      "confidence": "low"
+    },
+    {
+      "keyword": "wear",
+      "change": "-80%",
+      "today_count": 1,
+      "yesterday_count": 5,
       "confidence": "low"
     }
   ],
-  "new_entries": [],
+  "new_entries": [
+    "heels",
+    "買ってよかったもの"
+  ],
   "cross_platform_hot": []
 }

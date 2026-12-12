@@ -1,0 +1,716 @@
+{
+  "platform": "google_trends",
+  "mode": "general",
+  "countries": {
+    "KR": {
+      "all_trending": [
+        {
+          "rank": 1,
+          "keyword": "정지선",
+          "traffic": "2000+",
+          "related_news": [
+            {
+              "title": "\"내 결혼식 날 가게 닫아라\"…정지선, MZ 직원 요구에 '황당'",
+              "url": "https://www.hankyung.com/article/2026121258037"
+            },
+            {
+              "title": "정지선 셰프, MZ 직원 황당 요구에 분노…“본인 결혼식 날 매장 문 닫아달라고”",
+              "url": "https://sports.khan.co.kr/article/202612121003003"
+            },
+            {
+              "title": "“결혼식날 매장 문 닫아달라”…정지선에 황당 요구한 MZ 직원",
+              "url": "https://www.koreadaily.com/article/20261211190239691"
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "keyword": "김가연",
+          "traffic": "1000+",
+          "related_news": [
+            {
+              "title": "임요환과 결혼한 김가연, ’600억 금수저' 딸이었다",
+              "url": "https://www.chosun.com/entertainments/broadcast/2026/12/12/MJRGIYRQGU4GIMJYGJRDEMTBGI/"
+            },
+            {
+              "title": "“금색 벤츠 타고 등교”…김가연, ‘600억 금수저’ 학창 시절 공개",
+              "url": "https://www.mk.co.kr/news/culture/12232519"
+            },
+            {
+              "title": "“아버지가 학교 후문 지어주셔” 김가연, 전담 기사까지 있던 ‘넘사벽’ 금수저 일화 고백",
+              "url": "https://sports.khan.co.kr/article/202612120006003"
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "keyword": "넥슨라이브",
+          "traffic": "2000+",
+          "related_news": [
+            {
+              "title": "‘메이플·던파’ 이끈 강대현, 넥슨 차기 수장 내정… 넥슨, ‘개발·AI 전문가’ 전면 글로벌 확장 박차",
+              "url": "https://www.koreadaily.com/article/20261210153603470"
+            },
+            {
+              "title": "넥슨 최대실적에도 수뇌부 연쇄 이동, 대표 내정 강대현 자체 게임 개발로 무게 옮긴다",
+              "url": "https://www.businesspost.co.kr/BP?command=article_view&num=454306"
+            },
+            {
+              "title": "수장 교체 넥슨…핵심 IP 성장 이끈 개발·데이터 전문가 전면에",
+              "url": "https://www.ajunews.com/view/20261210174019124"
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "keyword": "핫픽스",
+          "traffic": "200+",
+          "related_news": [
+            {
+              "title": "Subnautica 2 Early Access Tar Trek Hotfix 2",
+              "url": "https://unknownworlds.com/en/news/subnautica-2-tar-trek-hotfix-2"
+            },
+            {
+              "title": "Every New Creature & Biomod Added to Subnautica 2 in the Tar Trek Update",
+              "url": "https://tech.yahoo.com/gaming/articles/every-creature-biomod-added-subnautica-084025953.html"
+            },
+            {
+              "title": "Subnautica 2: Tar Trek Is Its Biggest Update Yet. Here's What We Think So Far",
+              "url": "https://www.ign.com/videos/subnautica-2-tar-trek-is-its-biggest-update-yet-heres-what-we-think-so-far"
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "keyword": "음주 운전",
+          "traffic": "200+",
+          "related_news": [
+            {
+              "title": "‘면허취소 3배’ 만취 상태서 260km 달린 운전자 집행유예…法 “사고 안 났다”",
+              "url": "https://www.donga.com/news/Society/article/all/20261212/135187932/1"
+            },
+            {
+              "title": "0.244％ 만취 상태로 고속도로 260㎞ 질주한 40대 징역형 집유",
+              "url": "https://www.yna.co.kr/view/AKR20261211133100064"
+            },
+            {
+              "title": "혈중알코올농도 0.244%로 고속도로 장거리 운전 40대 집유",
+              "url": "https://www.newsis.com/view/NISX20261212_0003906230"
+            }
+          ]
+        },
+        {
+          "rank": 6,
+          "keyword": "육상 경기",
+          "traffic": "1000+",
+          "related_news": [
+            {
+              "title": "김철광 구미시육상연맹회장, 시 체육회장 출사표",
+              "url": "https://www.hidomin.com/news/articleView.html?idxno=733434"
+            },
+            {
+              "title": "대구 박영기 단독 출마...경북 김점두 vs 백락광 2파전",
+              "url": "https://www.idaegu.co.kr/news/articleView.html?idxno=567613"
+            },
+            {
+              "title": "안동시체육회장 선거, 김학범·문상필·안영모 '3파전'...23일 투표, 선거인단 166명 확정",
+              "url": "http://www.adinews.co.kr/news/articleView.html?idxno=68484"
+            }
+          ]
+        },
+        {
+          "rank": 7,
+          "keyword": "천무 다연장로켓",
+          "traffic": "200+",
+          "related_news": [
+            {
+              "title": "“자폭 드론까지 품었다”…천무, 미 해군도 도입? [경제한방]",
+              "url": "https://news.kbs.co.kr/news/view.do?ncd=8737069"
+            },
+            {
+              "title": "한화에어로, 노르웨이에 K9 포탑시뮬레이터 공급…수출장비 공개(종합)",
+              "url": "https://www.yna.co.kr/view/AKR20261210082801003"
+            },
+            {
+              "title": "K-방산, 국내외 기업과 '기술 동맹'…미래 방산 정조준",
+              "url": "https://daily.hankooki.com/news/articleView.html?idxno=1434704"
+            }
+          ]
+        },
+        {
+          "rank": 8,
+          "keyword": "창원 lg 대 울산 현대모비스",
+          "traffic": "500+",
+          "related_news": [
+            {
+              "title": "[AI프리뷰] 12일 KBL 창원 LG-울산 현대모비스전, 마레이 vs 돌아온 베즐리",
+              "url": "https://www.newspim.com/news/view/20261211000795"
+            },
+            {
+              "title": "[KBL 2라운드 리뷰] 집으로 돌아온 LG, 연승은 아직",
+              "url": "https://m.basketkorea.com/news/newsview.php?ncode=1065621344322322"
+            },
+            {
+              "title": "창원 LG, 울산 현대모비스 상대 홈 2연승 도전",
+              "url": "https://news.jkn.co.kr/post/1160814"
+            }
+          ]
+        },
+        {
+          "rank": 9,
+          "keyword": "안양 정관장 대 고양 소노",
+          "traffic": "500+",
+          "related_news": [
+            {
+              "title": "[Photo] Quiambao sinks a 3-pointer over Thomas",
+              "url": "https://biz.chosun.com/en/en-photo-spo/2026/12/12/YLTCURXJDZHNROX2G2SDZJSLRI/"
+            },
+            {
+              "title": "[Photo] Jeonggwanjang's Thomas Attempts Layup in KBL Game vs. Goyang Sono",
+              "url": "https://www.starnewskorea.com/en/sports/2026/12/12/2026121214584317606"
+            },
+            {
+              "title": "[Photo] Han Seung-hee Goes Up for Shot in Anyang Jeong Kwan Jang-Goyang Sono Game",
+              "url": "https://www.starnewskorea.com/en/sports/2026/12/12/2026121214350353301"
+            }
+          ]
+        },
+        {
+          "rank": 10,
+          "keyword": "타이어",
+          "traffic": "100+",
+          "related_news": [
+            {
+              "title": "회사 화장실에서 쓰러진 채 발견된 금호타이어 직원, 병원 이송 하루 만에 숨져",
+              "url": "https://www.khan.co.kr/article/202612121150001"
+            },
+            {
+              "title": "‘직장 내 괴롭힘’ 호소하던 금호타이어 30대 직원, 사무소 건물서 쓰러져 숨져",
+              "url": "https://www.donga.com/news/Society/article/all/20261212/135188154/1"
+            },
+            {
+              "title": "어머니 간절한 연락에도 끝내...A씨가 회사에서 당한 일 [자막뉴스]",
+              "url": "https://www.ytn.co.kr/_ln/0134_202612121337543521"
+            }
+          ]
+        }
+      ],
+      "keyword_interest": [
+        {
+          "keyword": "자기계발",
+          "interest_avg": 1,
+          "interest_max": 100,
+          "interest_latest": 0,
+          "rank": 1
+        },
+        {
+          "keyword": "밈 트렌드",
+          "interest_avg": 0,
+          "interest_max": 0,
+          "interest_latest": 0,
+          "rank": 2
+        },
+        {
+          "keyword": "틱톡 챌린지",
+          "interest_avg": 0,
+          "interest_max": 100,
+          "interest_latest": 0,
+          "rank": 3
+        },
+        {
+          "keyword": "생활꿀팁",
+          "interest_avg": 0,
+          "interest_max": 0,
+          "interest_latest": 0,
+          "rank": 4
+        },
+        {
+          "keyword": "인테리어DIY",
+          "interest_avg": 0,
+          "interest_max": 0,
+          "interest_latest": 0,
+          "rank": 5
+        },
+        {
+          "keyword": "먹방레시피",
+          "interest_avg": 0,
+          "interest_max": 0,
+          "interest_latest": 0,
+          "rank": 6
+        }
+      ],
+      "monitoring_keywords": [
+        "밈 트렌드",
+        "틱톡 챌린지",
+        "생활꿀팁",
+        "인테리어DIY",
+        "먹방레시피",
+        "자기계발"
+      ]
+    },
+    "US": {
+      "all_trending": [
+        {
+          "rank": 1,
+          "keyword": "al pacino",
+          "traffic": "200+",
+          "related_news": [
+            {
+              "title": "‘Killing Castro’ Review: Plotting Against Fidel",
+              "url": "https://www.nytimes.com/2026/12/10/movies/killing-castro-review.html"
+            },
+            {
+              "title": "‘Killing Castro’ Review: Al Pacino Leads Efforts to Eliminate the Cuban Leader in a Persuasive Thriller",
+              "url": "https://variety.com/2026/film/reviews/killing-castro-review-al-pacino-1236972252/"
+            },
+            {
+              "title": "Kiki Layne and Xolo Maridueña Discuss the True Story and Powerful Themes Behind Killing Castro",
+              "url": "https://www.kxan.com/studio-512/kiki-layne-and-xolo-mariduena-discuss-the-true-story-and-powerful-themes-behind-killing-castro/"
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "keyword": "sara ali khan",
+          "traffic": "100+",
+          "related_news": [
+            {
+              "title": "Saba Pataudi Backs Sara Ali Khan's Advice To Ibrahim On Koffee With Karan 9: 'Save Praise For The Ones Who Get It'",
+              "url": "https://www.ndtv.com/entertainment/saba-pataudi-backs-sara-ali-khans-advice-to-ibrahim-on-koffee-with-karan-9-save-praise-for-the-ones-who-get-it-12453130"
+            },
+            {
+              "title": "Smriti Irani drops a 5-point rulebook for elder siblings after Sara Ali Khan's 'teri chachi thodi hai' ji",
+              "url": "https://timesofindia.indiatimes.com/relationships/smriti-irani-drops-a-5-point-rulebook-for-elder-siblings-after-sara-ali-khans-teri-chachi-thodi-hai-jibe-at-alia-bhatt-on-koffee-with-karan-9-from-the-best-bite-for-the-youngest-to-a-joey-joke-here-are-the-five-points/articleshow/136671500.cms"
+            },
+            {
+              "title": "'Teri Chachi Thodi Hai': Sara's Dig At Alia On Koffee With Karan",
+              "url": "https://www.rediff.com/movies/report/teri-chachi-thodi-hai-saras-dig-at-alia-on-koffee-with-karan/20261210.htm"
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "keyword": "meli stock",
+          "traffic": "100+",
+          "related_news": [
+            {
+              "title": "Friday 12/11 Insider Buying Report: MELI, BKV",
+              "url": "https://www.nasdaq.com/articles/friday-12-11-insider-buying-report-meli-bkv"
+            },
+            {
+              "title": "BKV Corp CEO Kalnin Buys 43,240 Common Shares",
+              "url": "https://www.stocktitan.net/sec-filings/BKV/form-4-bkv-corp-insider-trading-activity-35a65054a7c3.html"
+            },
+            {
+              "title": "BKV director Charles C Miller III buys $582,215 in stock",
+              "url": "https://www.investing.com/news/insider-trading-news/bkv-director-charles-c-miller-iii-buys-582215-in-stock-93CH-5080780"
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "keyword": "stick season 2",
+          "traffic": "200+",
+          "related_news": [
+            {
+              "title": "‘Stick’ Season 2 Stars Owen Wilson And Rhea Seehorn Break Down Pryce’s “Monkey Wrench” Moment In Episode 7",
+              "url": "https://deadline.com/2026/12/stick-season-2-amanda-pryce-break-up-owen-wilson-interview-1237245009/"
+            },
+            {
+              "title": "The Boog Finally Shows Up on 'Stick'",
+              "url": "https://www.pajiba.com/tv_reviews/stick-season-2-pryce-qualifies-for-the-us-open.php"
+            },
+            {
+              "title": "Stick – Season 2 Episode 7 Recap & Review",
+              "url": "https://www.thereviewgeek.com/stick-s2e7review/"
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "keyword": "melania trump",
+          "traffic": "200+",
+          "related_news": [
+            {
+              "title": "Trump Calls Melania Trump a 'Difficult Woman' at White House Event",
+              "url": "https://www.businessinsider.com/donald-trump-melania-trump-difficult-woman-white-house-event-2026-12"
+            },
+            {
+              "title": "Trump and Melania’s Marital Tension Boils Over on Live TV",
+              "url": "https://www.thedailybeast.com/donald-and-melania-trumps-marital-tension-boils-over-on-live-tv"
+            },
+            {
+              "title": "WATCH: President Trump and Melania host Congressional Ball, preview White House ballroom",
+              "url": "https://www.washingtontimes.com/news/2026/dec/11/watch-president-trump-melania-host-congressional-ball-show-white/"
+            }
+          ]
+        },
+        {
+          "rank": 6,
+          "keyword": "gal gadot",
+          "traffic": "100+",
+          "related_news": [
+            {
+              "title": "Anthony Mackie & Gal Gadot's $26M Action Thriller Flop Gets Streaming Redemption 10 Years Later",
+              "url": "https://www.cbr.com/anthony-mackie-gal-gadot-triple-9-success/"
+            },
+            {
+              "title": "Gal Gadot, David Ellison Present Skydance Co-CEO Ynon Kreiz With Simon Wiesenthal Center Award",
+              "url": "https://www.imdb.com/news/ni66107956/"
+            },
+            {
+              "title": "Skydance Co-CEO Ynon Kreiz Spotlights “Moral Responsibility” And Combating Antisemitism & Injustice In Simon Wiesenthal Gala Speech",
+              "url": "https://www.imdb.com/news/ni66107355/"
+            }
+          ]
+        },
+        {
+          "rank": 7,
+          "keyword": "john yannis",
+          "traffic": "200+",
+          "related_news": [
+            {
+              "title": "'If I lose, it might be inexcusable': Malcolm Wellmaker on UFC future ahead of UFC 335",
+              "url": "https://www.sherdog.com/news/news/If-I-lose-it-might-be-inexcusable-Malcolm-Wellmaker-on-UFC-future-ahead-of-UFC-335-203901"
+            },
+            {
+              "title": "Malcolm Wellmaker Reacts to Short-Notice UFC 335 Fight Booking",
+              "url": "https://sports.yahoo.com/mma/articles/malcolm-wellmaker-reacts-short-notice-020718661.html"
+            },
+            {
+              "title": "UFC 335: Malcolm Wellmaker vs. John Yannis Predictions & Odds",
+              "url": "https://sports.betmgm.com/en/blog/ufc/335-malcolm-wellmaker-john-yannis-predictions-odds-bm05/"
+            }
+          ]
+        },
+        {
+          "rank": 8,
+          "keyword": "honolulu marathon 2026",
+          "traffic": "100+",
+          "related_news": [
+            {
+              "title": "Molly Seidel Racing the Marathon in Honolulu This Weekend",
+              "url": "https://www.letsrun.com/news/2026/12/molly-seidel-returns-to-the-roads-at-jal-honolulu-marathon/"
+            },
+            {
+              "title": "Hauger-Thackery returns as defending Honolulu Marathon champ, new mom",
+              "url": "https://www.hawaiinewsnow.com/2026/12/12/hauger-thackery-returns-defending-honolulu-marathon-champ-new-mom/"
+            },
+            {
+              "title": "How To Watch Honolulu Marathon 2026: Seidel Returns, Defending Champions Head Field",
+              "url": "https://world-track.org/2026/12/how-to-watch-honolulu-marathon-2026-seidel-returns-defending-champions-head-field/"
+            }
+          ]
+        },
+        {
+          "rank": 9,
+          "keyword": "salma hayek",
+          "traffic": "100+",
+          "related_news": [
+            {
+              "title": "Salma Hayek, ‘Frida’ and the difference between being naked and exploitation in Hollywood",
+              "url": "https://faroutmagazine.co.uk/salma-hayek-frida-and-the-difference-between-being-naked-and-exploitation-in-hollywood/"
+            }
+          ]
+        },
+        {
+          "rank": 10,
+          "keyword": "crwv",
+          "traffic": "100+",
+          "related_news": [
+            {
+              "title": "The CoreWeave panic is overdone. Here's why",
+              "url": "https://www.cnbc.com/2026/12/11/the-coreweave-panic-is-overdone-heres-why.html"
+            },
+            {
+              "title": "Investors Smell Trouble",
+              "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-11-2026/card/investors-smell-trouble-IJRlDyi7QiSBAA2Sfk9Q"
+            },
+            {
+              "title": "Is CoreWeave a Comeback Candidate for 2027?",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/coreweave-comeback-candidate-2027-130502644.html"
+            }
+          ]
+        }
+      ],
+      "keyword_interest": [
+        {
+          "keyword": "self care",
+          "interest_avg": 47,
+          "interest_max": 100,
+          "interest_latest": 42,
+          "rank": 1
+        },
+        {
+          "keyword": "home DIY",
+          "interest_avg": 43,
+          "interest_max": 100,
+          "interest_latest": 39,
+          "rank": 2
+        },
+        {
+          "keyword": "food trends",
+          "interest_avg": 3,
+          "interest_max": 24,
+          "interest_latest": 0,
+          "rank": 3
+        },
+        {
+          "keyword": "TikTok trends",
+          "interest_avg": 2,
+          "interest_max": 30,
+          "interest_latest": 0,
+          "rank": 4
+        },
+        {
+          "keyword": "viral memes",
+          "interest_avg": 0,
+          "interest_max": 6,
+          "interest_latest": 0,
+          "rank": 5
+        },
+        {
+          "keyword": "life hacks",
+          "interest_avg": 0,
+          "interest_max": 28,
+          "interest_latest": 0,
+          "rank": 6
+        }
+      ],
+      "monitoring_keywords": [
+        "TikTok trends",
+        "viral memes",
+        "life hacks",
+        "home DIY",
+        "food trends",
+        "self care"
+      ]
+    },
+    "JP": {
+      "all_trending": [
+        {
+          "rank": 1,
+          "keyword": "中村海人",
+          "traffic": "500+",
+          "related_news": [
+            {
+              "title": "12/12（土）明治安田J1 第19節 東京V戦 Ｊリーグ2026/27シーズンスペシャルアンバサダー Travis Japan の出演について",
+              "url": "https://www.gamba-osaka.net/news/index/no/21483/"
+            },
+            {
+              "title": "トラジャ中村海人＆吉澤閑也、体調不良でイベント出演見合わせ 吉澤は9日放送「FNS歌謡祭」も欠席（モデルプレス）",
+              "url": "https://news.yahoo.co.jp/articles/30a7cfb964cc57e0ff4d0cc67446a150ed4e4710"
+            },
+            {
+              "title": "Travis　Japan「FNS歌謡祭」メンバー愛あふれるパフォ披露　吉澤閑也が欠席",
+              "url": "https://www.nikkansports.com/entertainment/news/202612100000293.html"
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "keyword": "ビル・ゲイツ",
+          "traffic": "100+",
+          "related_news": [
+            {
+              "title": "ビル・ゲイツ「AIでビットコインの暗号技術を破れる」と発言 業界リーダーの見解は？",
+              "url": "https://coinpost.jp/?p=751926"
+            },
+            {
+              "title": "イーロン・マスク「ビットコインは安全」（ギズモード・ジャパン）",
+              "url": "https://news.yahoo.co.jp/articles/08d0dbaeaa776964763efd2343fc26aaa209a70e"
+            },
+            {
+              "title": "AIが暗号解読する「最悪の悪夢」、ロバート・キヨサキらビットコインから手を引く投資家たち",
+              "url": "https://forbesjapan.com/articles/detail/109544"
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "keyword": "張本智和",
+          "traffic": "20000+",
+          "related_news": [
+            {
+              "title": "張本智和まさかの敗退 連覇ならず",
+              "url": "https://news.yahoo.co.jp/pickup/6605958"
+            },
+            {
+              "title": "【卓球】8強は日本と中国のみ 早田ひなはフルゲームの死闘で世界1位を撃破 張本美和と橋本帆乃香の3選手が勝ち上がる＜WTTファイナルズ香港＞（2026年12月11日掲載）",
+              "url": "https://news.ntv.co.jp/category/sports/d6312749d3eb4eb0a608be7cd4edf35a"
+            },
+            {
+              "title": "【卓球】張本美和が日本勢一番乗りで自身初の４強入り 準々決勝で中国の石洵瑶にフルゲーム激闘で大逆転勝利…ＷＴＴファイナルズ香港",
+              "url": "https://article.auone.jp/99a43f44-6c15-463f-8109-c53d59d4822f"
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "keyword": "皇治",
+          "traffic": "100+",
+          "related_news": []
+        },
+        {
+          "rank": 5,
+          "keyword": "ルメール 乗り 替わり",
+          "traffic": "2000+",
+          "related_news": [
+            {
+              "title": "ルメール騎手が検査のため中京１０Ｒで乗り替わり あす１３日は阪神ＪＦでプルヴィナルに騎乗予定（馬トク報知）",
+              "url": "https://news.yahoo.co.jp/articles/09227459158a66cc01d635a4744a266625faba27"
+            },
+            {
+              "title": "ルメール騎手が検査のため乗り替わり／中京10R",
+              "url": "https://www.nikkansports.com/keiba/news/202612120000813.html"
+            },
+            {
+              "title": "ルメール騎手が検査で乗り替わり 13日阪神JFは騎乗予定 (2026年12月12日掲載)",
+              "url": "https://news.livedoor.com/topics/detail/33044288/"
+            }
+          ]
+        },
+        {
+          "rank": 6,
+          "keyword": "芸人",
+          "traffic": "200+",
+          "related_news": [
+            {
+              "title": "年間CM本数は驚異の12社》人気お笑い芸人（50） 近年急速に支持を集めている意外なワケ…先輩芸人は「男版の芦田愛菜」と絶賛（女性自身",
+              "url": "https://news.yahoo.co.jp/articles/48d55f4480764d015a641fc7fcb50cbb968cb674"
+            },
+            {
+              "title": "《年間CM本数は驚異の12社》人気お笑い芸人（50） 近年急速に支持を集めている意外なワケ…先輩芸人は「男版の芦田愛菜」と絶賛",
+              "url": "https://www.chiba-tv.com/plus/detail/2026122313989"
+            },
+            {
+              "title": "「芸人総選挙2026」の出演芸人たち",
+              "url": "https://natalie.mu/owarai/gallery/news/702424/3044527?ref=ynews&place=inline"
+            }
+          ]
+        },
+        {
+          "rank": 7,
+          "keyword": "エスパルス 試合",
+          "traffic": "100+",
+          "related_news": [
+            {
+              "title": "岡崎慎司氏の引退試合に豪華OB集結「やったぁぁ！！」 第2弾発表…ファン歓喜「楽しみー！」（FOOTBALL ZONE）",
+              "url": "https://news.yahoo.co.jp/articles/86371d604d88051bcd8dbff85b181cc34fed8ae1"
+            },
+            {
+              "title": "【2027/1/16(土) OKAZAKI × S-PULSE REUNION MATCH】出場選手発表(第二弾)",
+              "url": "https://www.s-pulse.co.jp/news/detail/57722"
+            },
+            {
+              "title": "岡崎慎司氏の引退試合に豪華OB集結「やったぁぁ！！」 第2弾発表…ファン歓喜「楽しみー！」",
+              "url": "https://news.livedoor.com/article/detail/33042833/"
+            }
+          ]
+        },
+        {
+          "rank": 8,
+          "keyword": "杉本 幸基",
+          "traffic": "200+",
+          "related_news": [
+            {
+              "title": "「自宅で意識不明の杉本を発見した」生死さまよった10日間…ソフトバンクに入団した26歳苦労人、その“激動半生”「ドラフト指名時は実感なくて…」（Number Web）",
+              "url": "https://news.yahoo.co.jp/articles/7d6821793c83512ee069abe5f92eb0c6a706c6cd"
+            },
+            {
+              "title": "「お前が打たれるとうれしい…日本へ行かないでくれ」韓国プロ野球で愛され、年俸4000万円を蹴り…ソフトバンクに入団した“ナゾの26歳右腕”は何者か？（田尻耕太郎）",
+              "url": "https://number.bunshun.jp/articles/-/873030?page=1"
+            },
+            {
+              "title": "病越え、韓国を経て タカ育成３位・杉本 プロ野球",
+              "url": "https://www.asahi.com/articles/DA3S16606516.html"
+            }
+          ]
+        },
+        {
+          "rank": 9,
+          "keyword": "リゲルステークス",
+          "traffic": "200+",
+          "related_news": [
+            {
+              "title": "リゲルステークスの馬柱【2026年12月12日阪神11R】",
+              "url": "https://www.keibalab.jp/db/race/202612120911/umabashira.html"
+            },
+            {
+              "title": "【リゲルS結果】8歳馬ヤマニンサンパが差し切り勝ち（netkeiba）",
+              "url": "https://news.yahoo.co.jp/articles/bea68c99a1712344cbd4eefe2016365d8d44ba2d"
+            },
+            {
+              "title": "リゲルステークス - 2026年12月12日阪神11R｜出馬表",
+              "url": "https://umanity.jp/racedata/race_21.php?code=2026121209050311"
+            }
+          ]
+        },
+        {
+          "rank": 10,
+          "keyword": "ベガルタ仙台 試合",
+          "traffic": "100+",
+          "related_news": [
+            {
+              "title": "【受注販売】プレイヤーズグッズ第2弾(なりきりフェイスタオル)販売のお知らせ",
+              "url": "https://www.vegalta.co.jp/news-goods/2026/12/post-962.html"
+            },
+            {
+              "title": "モーメントショットグッズおよびプレーヤーズ等身大タペストリーなど受注販売のお知らせ",
+              "url": "https://www.f-marinos.com/news/goods/10998"
+            },
+            {
+              "title": "【受注販売】 全選手対応！プレイヤーズプリントユニフォーム受注販売のお知らせ",
+              "url": "https://jefunited.co.jp/news/detail/5839"
+            }
+          ]
+        }
+      ],
+      "keyword_interest": [
+        {
+          "keyword": "ライフハック",
+          "interest_avg": 26,
+          "interest_max": 100,
+          "interest_latest": 15,
+          "rank": 1
+        },
+        {
+          "keyword": "バズった",
+          "interest_avg": 16,
+          "interest_max": 64,
+          "interest_latest": 27,
+          "rank": 2
+        },
+        {
+          "keyword": "バズレシピ",
+          "interest_avg": 1,
+          "interest_max": 17,
+          "interest_latest": 0,
+          "rank": 3
+        },
+        {
+          "keyword": "TikTokトレンド",
+          "interest_avg": 0,
+          "interest_max": 0,
+          "interest_latest": 0,
+          "rank": 4
+        },
+        {
+          "keyword": "100均DIY",
+          "interest_avg": 0,
+          "interest_max": 12,
+          "interest_latest": 0,
+          "rank": 5
+        }
+      ],
+      "monitoring_keywords": [
+        "バズった",
+        "TikTokトレンド",
+        "ライフハック",
+        "100均DIY",
+        "バズレシピ"
+      ]
+    }
+  },
+  "collected_at": "2026-12-12T07:01:45.167964+00:00"
+}
