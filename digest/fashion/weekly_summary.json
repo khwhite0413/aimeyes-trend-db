@@ -1,47 +1,34 @@
 {
   "mode": "fashion",
   "week_range": {
-    "from": "2026-12-06",
-    "to": "2026-12-12"
+    "from": "2026-12-07",
+    "to": "2026-12-13"
   },
   "days_analyzed": 7,
   "confidence": "high",
   "top_rising": [
     {
-      "keyword": "몽클레어패딩",
-      "growth": "+9%",
-      "total_mentions": 83
-    },
-    {
-      "keyword": "패딩조끼",
-      "growth": "+9%",
-      "total_mentions": 79
-    },
-    {
       "keyword": "#shorts",
-      "growth": "+100%",
-      "total_mentions": 64
+      "growth": "+12%",
+      "total_mentions": 67
     },
     {
       "keyword": "winter",
-      "growth": "+43%",
-      "total_mentions": 52
+      "growth": "+367%",
+      "total_mentions": 59
     },
     {
       "keyword": "겨울",
+      "growth": "+17%",
+      "total_mentions": 39
+    },
+    {
+      "keyword": "style",
       "growth": "+20%",
-      "total_mentions": 37
+      "total_mentions": 34
     }
   ],
   "most_cross_platform": [
-    {
-      "keyword": "겨울",
-      "platforms": [
-        "google_trends",
-        "youtube"
-      ],
-      "count": 2
-    },
     {
       "keyword": "코트",
       "platforms": [
@@ -75,7 +62,7 @@
     "몽클레어패딩",
     "패딩조끼",
     "#fashion",
-    "ootd",
-    "#shorts"
+    "#shorts",
+    "ootd"
   ]
 }
