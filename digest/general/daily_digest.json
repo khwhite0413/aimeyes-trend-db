@@ -2,11 +2,22 @@
   "date": "2026-12-14",
   "mode": "general",
   "compared_to": "2026-12-13",
-  "total_keywords_today": 486,
+  "total_keywords_today": 480,
   "total_keywords_yesterday": 469,
-  "data_days_available": 92,
+  "data_days_available": 91,
   "overall_confidence": "high",
   "rising": [
+    {
+      "keyword": "#shorts",
+      "change": "+5%",
+      "today_count": 20,
+      "yesterday_count": 19,
+      "confidence": "high",
+      "platforms": [
+        "youtube"
+      ],
+      "sample_note": "오늘 20건, 어제 19건 기준"
+    },
     {
       "keyword": "#viral",
       "change": "+17%",
@@ -17,6 +28,17 @@
         "youtube"
       ],
       "sample_note": "오늘 14건, 어제 12건 기준"
+    },
+    {
+      "keyword": "trend",
+      "change": "+18%",
+      "today_count": 13,
+      "yesterday_count": 11,
+      "confidence": "high",
+      "platforms": [
+        "youtube"
+      ],
+      "sample_note": "오늘 13건, 어제 11건 기준"
     },
     {
       "keyword": "survival",
@@ -41,15 +63,15 @@
       "sample_note": "오늘 8건, 어제 7건 기준"
     },
     {
-      "keyword": "funny",
-      "change": "+17%",
+      "keyword": "dance",
+      "change": "+40%",
       "today_count": 7,
-      "yesterday_count": 6,
+      "yesterday_count": 5,
       "confidence": "medium",
       "platforms": [
         "youtube"
       ],
-      "sample_note": "오늘 7건, 어제 6건 기준"
+      "sample_note": "오늘 7건, 어제 5건 기준"
     },
     {
       "keyword": "하프코트",
@@ -74,26 +96,15 @@
       "sample_note": "오늘 6건, 어제 4건 기준"
     },
     {
-      "keyword": "dance",
-      "change": "+20%",
-      "today_count": 6,
-      "yesterday_count": 5,
-      "confidence": "medium",
-      "platforms": [
-        "youtube"
-      ],
-      "sample_note": "오늘 6건, 어제 5건 기준"
-    },
-    {
-      "keyword": "challenge",
-      "change": "+25%",
+      "keyword": "#trend",
+      "change": "+67%",
       "today_count": 5,
-      "yesterday_count": 4,
+      "yesterday_count": 3,
       "confidence": "medium",
       "platforms": [
         "youtube"
       ],
-      "sample_note": "오늘 5건, 어제 4건 기준"
+      "sample_note": "오늘 5건, 어제 3건 기준"
     },
     {
       "keyword": "#camping",
@@ -151,17 +162,6 @@
       "sample_note": "오늘 5건, 어제 2건 기준"
     },
     {
-      "keyword": "#challenge",
-      "change": "+33%",
-      "today_count": 4,
-      "yesterday_count": 3,
-      "confidence": "low",
-      "platforms": [
-        "youtube"
-      ],
-      "sample_note": "오늘 4건, 어제 3건 기준"
-    },
-    {
       "keyword": "#bushcraft",
       "change": "+33%",
       "today_count": 4,
@@ -217,25 +217,18 @@
       "sample_note": "오늘 4건, 어제 3건 기준"
     },
     {
-      "keyword": "food",
+      "keyword": "버버리패딩",
       "change": "+33%",
       "today_count": 4,
       "yesterday_count": 3,
       "confidence": "low",
       "platforms": [
-        "youtube"
+        "naver"
       ],
       "sample_note": "오늘 4건, 어제 3건 기준"
     }
   ],
   "declining": [
-    {
-      "keyword": "trend",
-      "change": "-9%",
-      "today_count": 10,
-      "yesterday_count": 11,
-      "confidence": "high"
-    },
     {
       "keyword": "패딩조끼",
       "change": "-9%",
@@ -256,6 +249,13 @@
       "today_count": 4,
       "yesterday_count": 6,
       "confidence": "low"
+    },
+    {
+      "keyword": "#funny",
+      "change": "-17%",
+      "today_count": 5,
+      "yesterday_count": 6,
+      "confidence": "medium"
     },
     {
       "keyword": "trends",
@@ -286,17 +286,17 @@
       "confidence": "low"
     },
     {
-      "keyword": "diy",
+      "keyword": "challenge",
       "change": "-25%",
       "today_count": 3,
       "yesterday_count": 4,
       "confidence": "low"
     },
     {
-      "keyword": "#39;s",
-      "change": "-33%",
-      "today_count": 2,
-      "yesterday_count": 3,
+      "keyword": "diy",
+      "change": "-25%",
+      "today_count": 3,
+      "yesterday_count": 4,
       "confidence": "low"
     }
   ],
