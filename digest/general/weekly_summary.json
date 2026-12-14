@@ -1,8 +1,8 @@
 {
   "mode": "general",
   "week_range": {
-    "from": "2026-12-07",
-    "to": "2026-12-13"
+    "from": "2026-12-08",
+    "to": "2026-12-14"
   },
   "days_analyzed": 7,
   "confidence": "high",
@@ -10,27 +10,27 @@
     {
       "keyword": "#shorts",
       "growth": "+12%",
-      "total_mentions": 130
+      "total_mentions": 132
     },
     {
       "keyword": "#viral",
-      "growth": "+33%",
-      "total_mentions": 85
-    },
-    {
-      "keyword": "#tiktok",
-      "growth": "+20%",
-      "total_mentions": 34
+      "growth": "+27%",
+      "total_mentions": 90
     },
     {
       "keyword": "funny",
-      "growth": "+200%",
-      "total_mentions": 31
+      "growth": "+600%",
+      "total_mentions": 36
+    },
+    {
+      "keyword": "#tiktok",
+      "growth": "+33%",
+      "total_mentions": 33
     },
     {
       "keyword": "하프코트",
-      "growth": "+100%",
-      "total_mentions": 29
+      "growth": "+133%",
+      "total_mentions": 33
     }
   ],
   "most_cross_platform": [
@@ -58,8 +58,8 @@
     "퍼자켓",
     "막스마라패딩",
     "몽클레어패딩",
-    "trend",
     "패딩조끼",
+    "trend",
     "#trending"
   ]
 }
