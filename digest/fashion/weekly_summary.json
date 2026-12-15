@@ -1,29 +1,45 @@
 {
   "mode": "fashion",
   "week_range": {
-    "from": "2026-12-08",
-    "to": "2026-12-14"
+    "from": "2026-12-09",
+    "to": "2026-12-15"
   },
   "days_analyzed": 7,
   "confidence": "high",
   "top_rising": [
     {
-      "keyword": "winter",
-      "growth": "+150%",
-      "total_mentions": 65
-    },
-    {
-      "keyword": "#39;s",
-      "growth": "+300%",
-      "total_mentions": 35
+      "keyword": "겨울",
+      "growth": "+80%",
+      "total_mentions": 39
     },
     {
       "keyword": "#데일리룩코디",
-      "growth": "+25%",
-      "total_mentions": 34
+      "growth": "+17%",
+      "total_mentions": 37
+    },
+    {
+      "keyword": "데일리룩코디",
+      "growth": "+17%",
+      "total_mentions": 37
     }
   ],
   "most_cross_platform": [
+    {
+      "keyword": "니트",
+      "platforms": [
+        "naver",
+        "youtube"
+      ],
+      "count": 2
+    },
+    {
+      "keyword": "원피스",
+      "platforms": [
+        "naver",
+        "youtube"
+      ],
+      "count": 2
+    },
     {
       "keyword": "무스탕",
       "platforms": [
@@ -51,21 +67,21 @@
   ],
   "naver_shopping_hot": [
     "경량패딩",
-    "에르노패딩",
     "퍼자켓",
-    "막스마라패딩",
-    "몽클레어패딩"
+    "에르노패딩",
+    "몽클레어패딩",
+    "막스마라패딩"
   ],
   "top_keywords_overall": [
     "fashion",
     "경량패딩",
-    "에르노패딩",
     "퍼자켓",
-    "막스마라패딩",
+    "에르노패딩",
     "몽클레어패딩",
+    "막스마라패딩",
     "패딩조끼",
     "#shorts",
-    "ootd",
-    "#fashion"
+    "winter",
+    "ootd"
   ]
 }
