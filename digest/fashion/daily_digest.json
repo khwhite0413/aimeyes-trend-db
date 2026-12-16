@@ -2,9 +2,9 @@
   "date": "2026-12-16",
   "mode": "fashion",
   "compared_to": "2026-12-15",
-  "total_keywords_today": 476,
+  "total_keywords_today": 504,
   "total_keywords_yesterday": 496,
-  "data_days_available": 92,
+  "data_days_available": 91,
   "overall_confidence": "high",
   "rising": [
     {
@@ -74,17 +74,6 @@
       "sample_note": "오늘 6건, 어제 5건 기준"
     },
     {
-      "keyword": "룩북",
-      "change": "+50%",
-      "today_count": 6,
-      "yesterday_count": 4,
-      "confidence": "medium",
-      "platforms": [
-        "youtube"
-      ],
-      "sample_note": "오늘 6건, 어제 4건 기준"
-    },
-    {
       "keyword": "lookbook",
       "change": "+20%",
       "today_count": 6,
@@ -119,6 +108,17 @@
     },
     {
       "keyword": "trends",
+      "change": "+25%",
+      "today_count": 5,
+      "yesterday_count": 4,
+      "confidence": "medium",
+      "platforms": [
+        "youtube"
+      ],
+      "sample_note": "오늘 5건, 어제 4건 기준"
+    },
+    {
+      "keyword": "룩북",
       "change": "+25%",
       "today_count": 5,
       "yesterday_count": 4,
@@ -173,17 +173,6 @@
       "sample_note": "오늘 4건, 어제 3건 기준"
     },
     {
-      "keyword": "코디",
-      "change": "+33%",
-      "today_count": 4,
-      "yesterday_count": 3,
-      "confidence": "low",
-      "platforms": [
-        "youtube"
-      ],
-      "sample_note": "오늘 4건, 어제 3건 기준"
-    },
-    {
       "keyword": "#lookbook",
       "change": "+33%",
       "today_count": 4,
@@ -226,6 +215,17 @@
         "youtube"
       ],
       "sample_note": "오늘 3건, 어제 2건 기준"
+    },
+    {
+      "keyword": "패션",
+      "change": "+200%",
+      "today_count": 3,
+      "yesterday_count": 1,
+      "confidence": "low",
+      "platforms": [
+        "youtube"
+      ],
+      "sample_note": "오늘 3건, 어제 1건 기준"
     }
   ],
   "declining": [
@@ -245,10 +245,10 @@
     },
     {
       "keyword": "겨울",
-      "change": "-14%",
-      "today_count": 6,
+      "change": "-57%",
+      "today_count": 3,
       "yesterday_count": 7,
-      "confidence": "medium"
+      "confidence": "low"
     },
     {
       "keyword": "amp",
@@ -265,17 +265,17 @@
       "confidence": "medium"
     },
     {
-      "keyword": "vs",
-      "change": "-20%",
-      "today_count": 4,
-      "yesterday_count": 5,
-      "confidence": "low"
-    },
-    {
       "keyword": "여성패딩",
       "change": "-25%",
       "today_count": 3,
       "yesterday_count": 4,
+      "confidence": "low"
+    },
+    {
+      "keyword": "패션하울",
+      "change": "-33%",
+      "today_count": 2,
+      "yesterday_count": 3,
       "confidence": "low"
     },
     {
