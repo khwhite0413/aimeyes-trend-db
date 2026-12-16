@@ -1,26 +1,36 @@
 {
   "mode": "fashion",
   "week_range": {
-    "from": "2026-12-09",
-    "to": "2026-12-15"
+    "from": "2026-12-10",
+    "to": "2026-12-16"
   },
   "days_analyzed": 7,
   "confidence": "high",
   "top_rising": [
     {
+      "keyword": "#ootd",
+      "growth": "+12%",
+      "total_mentions": 56
+    },
+    {
+      "keyword": "하프코트",
+      "growth": "+75%",
+      "total_mentions": 39
+    },
+    {
+      "keyword": "#39;s",
+      "growth": "+67%",
+      "total_mentions": 38
+    },
+    {
       "keyword": "#데일리룩코디",
-      "growth": "+17%",
-      "total_mentions": 37
+      "growth": "+75%",
+      "total_mentions": 38
     },
     {
       "keyword": "데일리룩코디",
-      "growth": "+17%",
-      "total_mentions": 37
-    },
-    {
-      "keyword": "겨울",
-      "growth": "+40%",
-      "total_mentions": 37
+      "growth": "+75%",
+      "total_mentions": 38
     }
   ],
   "most_cross_platform": [
@@ -67,16 +77,16 @@
   ],
   "naver_shopping_hot": [
     "경량패딩",
-    "퍼자켓",
     "에르노패딩",
+    "퍼자켓",
     "몽클레어패딩",
     "막스마라패딩"
   ],
   "top_keywords_overall": [
     "fashion",
     "경량패딩",
-    "퍼자켓",
     "에르노패딩",
+    "퍼자켓",
     "몽클레어패딩",
     "막스마라패딩",
     "패딩조끼",
