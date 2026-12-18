@@ -1,36 +1,36 @@
 {
   "mode": "fashion",
   "week_range": {
-    "from": "2026-12-11",
-    "to": "2026-12-17"
+    "from": "2026-12-12",
+    "to": "2026-12-18"
   },
   "days_analyzed": 7,
   "confidence": "high",
   "top_rising": [
     {
       "keyword": "outfit",
-      "growth": "+38%",
-      "total_mentions": 54
+      "growth": "+67%",
+      "total_mentions": 56
     },
     {
       "keyword": "하프코트",
-      "growth": "+100%",
-      "total_mentions": 43
-    },
-    {
-      "keyword": "#39;s",
-      "growth": "+50%",
-      "total_mentions": 42
+      "growth": "+60%",
+      "total_mentions": 47
     },
     {
       "keyword": "#데일리룩코디",
       "growth": "+40%",
-      "total_mentions": 41
+      "total_mentions": 43
     },
     {
       "keyword": "데일리룩코디",
       "growth": "+40%",
-      "total_mentions": 41
+      "total_mentions": 43
+    },
+    {
+      "keyword": "amp",
+      "growth": "+100%",
+      "total_mentions": 37
     }
   ],
   "most_cross_platform": [
@@ -51,15 +51,7 @@
       "count": 2
     },
     {
-      "keyword": "편의점",
-      "platforms": [
-        "google_trends",
-        "youtube"
-      ],
-      "count": 2
-    },
-    {
-      "keyword": "패딩",
+      "keyword": "코트",
       "platforms": [
         "naver",
         "youtube"
@@ -67,7 +59,15 @@
       "count": 2
     },
     {
-      "keyword": "코트",
+      "keyword": "무스탕",
+      "platforms": [
+        "naver",
+        "youtube"
+      ],
+      "count": 2
+    },
+    {
+      "keyword": "패딩",
       "platforms": [
         "naver",
         "youtube"
@@ -89,9 +89,9 @@
     "에르노패딩",
     "막스마라패딩",
     "몽클레어패딩",
-    "패딩조끼",
     "#shorts",
-    "winter",
-    "ootd"
+    "패딩조끼",
+    "outfit",
+    "winter"
   ]
 }
