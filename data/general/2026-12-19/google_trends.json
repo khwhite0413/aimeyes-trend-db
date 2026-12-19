@@ -1,0 +1,681 @@
+{
+  "platform": "google_trends",
+  "mode": "general",
+  "countries": {
+    "KR": {
+      "all_trending": [
+        {
+          "rank": 1,
+          "keyword": "화재",
+          "traffic": "500+",
+          "related_news": [
+            {
+              "title": "[속보]대전 숙박시설 화재로 1명 심정지·5명 중상",
+              "url": "https://www.khan.co.kr/article/202612191047001"
+            },
+            {
+              "title": "대전 모텔서 전열기 발화 추정 불…의식불명 1명 등 7명 병원 이송(종합2보)",
+              "url": "https://stock.mk.co.kr/news/view/1220543"
+            },
+            {
+              "title": "대전 숙박시설에서 불...1명 심정지·5명 연기 흡입",
+              "url": "https://www.ytn.co.kr/_ln/0115_202612191102423917"
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "keyword": "스테픈 커리",
+          "traffic": "200+",
+          "related_news": [
+            {
+              "title": "뛰면 여전히 정상급인데…잦은 부상에 발목 잡히는 38세 커리",
+              "url": "https://www.kukinews.com/article/view/kuk202612180046"
+            },
+            {
+              "title": "골든스테이트 큰일났다! 커리, 이번에는 팔꿈치 부상으로 이탈",
+              "url": "https://www.mk.co.kr/news/sports/12236291"
+            },
+            {
+              "title": "`슈퍼스타` 커리 또 부상 결장! 골든스테이트 2연패…원정서 인디애나에 23점 차 대패",
+              "url": "https://mydaily.co.kr/page/view/2026121716170552792"
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "keyword": "국민연금공단",
+          "traffic": "2000+",
+          "related_news": [
+            {
+              "title": "기준소득월액 변경 신청서, 국민연금 전용으로 바뀐다",
+              "url": "https://www.nursenews.co.kr/news/articleView.html?idxno=48533"
+            },
+            {
+              "title": "제대하면 국민연금 12개월에서 18개월로…내년 1월 1일부터 군 복무·둘째 크레딧 확대",
+              "url": "https://www.cbci.co.kr/news/articleView.html?idxno=637748"
+            },
+            {
+              "title": "2027년부터 군 복무기간 전체 국민연금 크레딧 인정",
+              "url": "https://www.jejutwn.com/news/article.html?no=465419"
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "keyword": "딸기",
+          "traffic": "2000+",
+          "related_news": [
+            {
+              "title": "“4만원→15만원”…성심당 딸기시루 구매대행 ‘논란’",
+              "url": "https://www.donga.com/news/Society/article/all/20261218/135227721/1"
+            },
+            {
+              "title": "\"케이크 원가 별도\"…성심당 딸기시루 대행료 15만원에 '술렁'",
+              "url": "https://www.hankyung.com/article/2026121897567"
+            },
+            {
+              "title": "4만원대 성심당 딸기시루, 출시 전 ‘수고비 5만원’ 구매대행 등장",
+              "url": "https://www.edaily.co.kr/News/Read?newsId=04526406645679832&mediaCodeNo=257"
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "keyword": "경산시",
+          "traffic": "100+",
+          "related_news": [
+            {
+              "title": "[인사] 경산시",
+              "url": "https://www.straightnews.co.kr/news/articleView.html?idxno=318099"
+            },
+            {
+              "title": "[인사] 경산시",
+              "url": "https://www.startuptoday.co.kr/news/articleView.html?idxno=822485"
+            },
+            {
+              "title": "[인사] 경산시 승진",
+              "url": "http://www.webplusnews.kr/news/articleView.html?idxno=46251"
+            }
+          ]
+        },
+        {
+          "rank": 6,
+          "keyword": "공무원",
+          "traffic": "2000+",
+          "related_news": [
+            {
+              "title": "'진상 민원인이 그리워요'…요즘 공무원들 멘붕에 빠진 이유",
+              "url": "https://www.hankyung.com/article/2026121895141"
+            },
+            {
+              "title": "AI 비서 춘추전국 일주일…'출시 효과' 빠지자 남은 건 피클",
+              "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450456"
+            },
+            {
+              "title": "광진구, 'AI 대리전화'에 선제 대응…\"AI로 확인시 통화종료\"",
+              "url": "https://stock.mk.co.kr/news/view/1220230"
+            }
+          ]
+        },
+        {
+          "rank": 7,
+          "keyword": "경주시",
+          "traffic": "1000+",
+          "related_news": [
+            {
+              "title": "경주시,APEC 열기를 사계절 관광·글로벌 MICE 도시 도약 모색",
+              "url": "https://www.etoday.co.kr/news/view/2662662"
+            },
+            {
+              "title": "경주시, 관광객 6000만 시대 정조준…미래차·원자력 산업 육성 박차",
+              "url": "https://biz.heraldcorp.com/article/10974615"
+            },
+            {
+              "title": "경주, 관광 6천만 시대 연다···미래차·원자력 신성장 동력 확보",
+              "url": "https://www.dtnews24.com/news/articleView.html?idxno=818711"
+            }
+          ]
+        },
+        {
+          "rank": 8,
+          "keyword": "south korea",
+          "traffic": "100+",
+          "related_news": [
+            {
+              "title": "Trump tells South Korean president US troops will be pulled unless trade deficit reduced",
+              "url": "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced"
+            },
+            {
+              "title": "Trump Avoids Direct Answer on S. Korea Nuclear Submarines, Says 'We Are Doing a Lot of Things'",
+              "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008900631"
+            },
+            {
+              "title": "From the Start, He Raised the 'Deficit'—Then Played the USFK Withdrawal Card... What Is Trump Really After?",
+              "url": "https://www.mk.co.kr/en/economy/12238336"
+            }
+          ]
+        },
+        {
+          "rank": 9,
+          "keyword": "강민호",
+          "traffic": "1000+",
+          "related_news": [
+            {
+              "title": "강민호 마침내 은퇴 고민 털어놨다…\"계약 연장해야 할지 고민, 삼성의 미래도 생각해야 한다\"",
+              "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1025841"
+            },
+            {
+              "title": "최형우, 15년 만에 밝힌 이대호와의 신경전…“홈런 치면 째려보고 견제했다”",
+              "url": "https://www.sportsseoul.com/news/read/1657576"
+            },
+            {
+              "title": "\"일단 내년이 마지막\" 최형우, 은퇴 시점 언급…강민호도 \"처음 얘기하는 거다\"",
+              "url": "https://m.news.nate.com/view/20261218n29076"
+            }
+          ]
+        },
+        {
+          "rank": 10,
+          "keyword": "cj제일제당",
+          "traffic": "100+",
+          "related_news": [
+            {
+              "title": "캐리어 펴고 양손 가득…'완판' 컬리푸드페스타, 신제품 검증 무대 등극",
+              "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450363"
+            },
+            {
+              "title": "햇반 생일파티에 파스타 시식까지…CJ제일제당·대상, 컬리푸드페스타 참가",
+              "url": "https://www.etnews.com/20261218000109"
+            },
+            {
+              "title": "[똑똑한유통] 동원그룹 컬리푸드페스타 참가, 롯데웰푸드 파스퇴르 육아교실…오뚜기·CJ프레시웨이·워커힐·비알코리아",
+              "url": "https://m.ekn.kr/view.php?key=20261218021305407"
+            }
+          ]
+        }
+      ],
+      "keyword_interest": [
+        {
+          "keyword": "자기계발",
+          "interest_avg": 0,
+          "interest_max": 100,
+          "interest_latest": 0,
+          "rank": 1
+        }
+      ],
+      "monitoring_keywords": [
+        "밈 트렌드",
+        "틱톡 챌린지",
+        "생활꿀팁",
+        "인테리어DIY",
+        "먹방레시피",
+        "자기계발"
+      ]
+    },
+    "US": {
+      "all_trending": [
+        {
+          "rank": 1,
+          "keyword": "kurt russell",
+          "traffic": "500+",
+          "related_news": [
+            {
+              "title": "Goldie Hawn, Kurt Russell’s Son Wyatt Russell Shares Family Holiday Tradition",
+              "url": "https://www.eonline.com/news/1438866/goldie-hawn-kurt-russells-son-wyatt-russell-details-christmas-in-colorado"
+            },
+            {
+              "title": "Wyatt Russell Stepped Onto the Red Carpet, and Fans Will See Both Goldie Hawn and Kurt Russell in Him",
+              "url": "https://www.yahoo.com/entertainment/celebrity/articles/wyatt-russell-stepped-onto-red-191136207.html"
+            },
+            {
+              "title": "Goldie Hawn and Kurt Russell’s Son Wyatt Shares the Holiday Tradition That Brings Their Family Together",
+              "url": "https://www.instyle.com/goldie-hawn-kurt-russell-son-wyatt-family-tradition-colorado-12385291"
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "keyword": "charles barkley",
+          "traffic": "200+",
+          "related_news": [
+            {
+              "title": "Charles Barkley Slams Nicky Hilton for Lobster Salad Comments: ‘That Lady Should Shut the Hell up’",
+              "url": "https://people.com/charles-barkley-slams-nicky-hilton-for-lobster-salad-comments-12393969"
+            },
+            {
+              "title": "Untold backstory of Nicky Hilton’s lobster-salad nanny — and the designer wardrobe scandal that led to her firing",
+              "url": "https://pagesix.com/2026/12/18/celebrity-news/untold-backstory-of-nicky-hiltons-lobster-salad-nanny-and-the-designer-wardrobe-scandal-that-led-to-her-firing/"
+            },
+            {
+              "title": "Kyle Richards Defends Nicky Hilton Over Lobster Salad Drama",
+              "url": "https://www.tmz.com/2026/12/17/kyle-richards-defends-nicky-hilton-over-nanny-controversy/"
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "keyword": "is thor going to be in secret wars",
+          "traffic": "1000+",
+          "related_news": [
+            {
+              "title": "Is Chris Hemsworth Returning as Thor in ‘Avengers: Secret Wars’?",
+              "url": "https://parade.com/movies/chris-hemsworth-thor-avengers-secret-wars-return"
+            },
+            {
+              "title": "Avengers: Secret Wars Fans Think Movie Will Resurrect This Dead MCU Hero in a Surprising Way",
+              "url": "https://www.yahoo.com/entertainment/movies/articles/avengers-secret-wars-fans-think-191433559.html"
+            },
+            {
+              "title": "Thor's Avengers: Doomsday End Paves The Way For His Secret Wars Return Leading The Thor Corps.",
+              "url": "https://thedirect.com/article/thor-avengers-doomsday-end-secret-wars-corps"
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "keyword": "mathías laborda",
+          "traffic": "200+",
+          "related_news": [
+            {
+              "title": "Jugó contra Lionel Messi, hoy es el REFUERZO de LUJO de Pumas para el Clausura 2027",
+              "url": "https://www.tvazteca.com/aztecadeportes/jugo-contra-lionel-messi-hoy-es-el-refuerzo-de-lujo-de-pumas-para-el-clausura-2027/"
+            },
+            {
+              "title": "Pumas tendría a Mathías Laborda como primer refuerzo del Clausura 2027: ¿quién es?",
+              "url": "https://www.soyfutbol.com/ligas/pumas-tendria-a-mathias-laborda-como-primer-refuerzo-del-clausura-2027-quien-es-20261218-0037.html"
+            },
+            {
+              "title": "La razón por la que Mathías Laborda no ha reportado con Pumas y cuándo lo haría de cara al Clausura 2027",
+              "url": "https://juanfutbol.com/pumas/la-razon-por-la-que-mathias-laborda-no-ha-reportado-con-pumas-y-cuando-lo-haria-de-cara-al-clausura-2027"
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "keyword": "pepperdine basketball",
+          "traffic": "200+",
+          "related_news": [
+            {
+              "title": "Montana vs. Pepperdine Preview: Waves Bring Three-Game Win Streak Into Friday Matchup",
+              "url": "https://athlonsports.com/college-basketball/pepperdine-waves-at-montana-grizzlies-ncaab-prediction-picks-odds-dec18-2026"
+            },
+            {
+              "title": "Montana welcomes Pepperdine to start four-game homestand",
+              "url": "https://gogriz.com/news/2026/12/17/mens-basketball-montana-welcomes-pepperdine-to-start-four-game-homestand"
+            },
+            {
+              "title": "Pepperdine vs Montana Prediction (Dec 18): Pepperdine 58% — Odds, TV Channel & Live Score",
+              "url": "https://www.accuscore.com/game/cmxs14gcii2hspe01db6tumpd"
+            }
+          ]
+        },
+        {
+          "rank": 6,
+          "keyword": "kevin durant",
+          "traffic": "500+",
+          "related_news": [
+            {
+              "title": "Yaxel Lendeborg Says He 'Hated Everything About' Kevin Durant-Era Warriors in New Video",
+              "url": "https://bleacherreport.com/articles/25546423-yaxel-lendeborg-says-he-hated-everything-about-kevin-durant-era-warriors-new-video"
+            },
+            {
+              "title": "Yaxel talks about hating when Kevin Durant joined the Warriors 🤣🤣🤣 (@FanDuel) #nba #goldenstate",
+              "url": "https://bvmsports.com/2026/12/17/yaxel-talks-about-hating-when-kevin-durant-joined-the-warriors-%F0%9F%A4%A3%F0%9F%A4%A3%F0%9F%A4%A3-fanduel-nba-goldenstate/"
+            },
+            {
+              "title": "Yaxel Lendeborg gets honest while reflecting on Kevin Durant joining Warriors",
+              "url": "https://clutchpoints.com/nba/golden-state-warriors/warriors-news-yaxel-lendeborg-honest-reflecting-kevin-durant-joining"
+            }
+          ]
+        },
+        {
+          "rank": 7,
+          "keyword": "stanford basketball",
+          "traffic": "200+",
+          "related_news": [
+            {
+              "title": "San Jose State vs Stanford Prediction, Picks & Odds | 18 Dec 2026",
+              "url": "https://www.sportsgambler.com/betting-tips/basketball/san-jose-state-spartans-vs-stanford-cardinal-prediction-odds-2026-12-18/"
+            },
+            {
+              "title": "Stanford Basketball Hosts San Jose State in Holiday Toy Drive",
+              "url": "https://bvmsports.com/2026/12/16/stanford-basketball-hosts-san-jose-state-in-holiday-toy-drive/"
+            },
+            {
+              "title": "Spartans to Play Stanford on the Road Friday Night - SJSU Athletics - Official Athletics Website",
+              "url": "https://sjsuspartans.com/news/2026/12/17/spartans-to-play-stanford-on-the-road-friday-night"
+            }
+          ]
+        },
+        {
+          "rank": 8,
+          "keyword": "smackdown results",
+          "traffic": "200+",
+          "related_news": [
+            {
+              "title": "FULL MATCH: Damian Priest captures the U.S. Title from Trick Williams: SmackDown highlights",
+              "url": "https://www.wwe.com/videos/full-match-damian-priest-captures-the-u-s-title-from-trick-williams-smackdown-highlights"
+            },
+            {
+              "title": "WWE SmackDown Winners, Live Grades, Reaction and Highlights After Wrestlepalooza 2026",
+              "url": "https://bleacherreport.com/articles/25546721-wwe-smackdown-winners-live-grades-reaction-and-highlights-after-wrestlepalooza-2026"
+            },
+            {
+              "title": "WWE SmackDown Results (12/18/2026): Two Title Matches, Sami Zayn, Blake Monroe, More",
+              "url": "https://www.fightful.com/wrestling/wwe-smackdown-results-12-18-2026-two-title-matches-sami-zayn-blake-monroe-more/"
+            }
+          ]
+        },
+        {
+          "rank": 9,
+          "keyword": "austin reaves",
+          "traffic": "1000+",
+          "related_news": [
+            {
+              "title": "Walker Kessler flexing his clutch gene with Luka Doncic, Austin Reaves reaping benefits",
+              "url": "https://sports.yahoo.com/nba/articles/walker-kessler-flexing-clutch-gene-013000983.html"
+            },
+            {
+              "title": "Walker Kessler rises up for the dunk",
+              "url": "https://www.nba.com/watch/video/walker-kessler-rises-up-for-the-dunk-17"
+            },
+            {
+              "title": "How Walker Kessler has transformed the Lakers defense",
+              "url": "https://www.latimes.com/sports/lakers/newsletter/2026-12-15/walker-kessler-lakers"
+            }
+          ]
+        },
+        {
+          "rank": 10,
+          "keyword": "ladera ranch cancer cluster",
+          "traffic": "500+",
+          "related_news": [
+            {
+              "title": "California health officials identify cancer cluster in Orange County's Ladera Ranch",
+              "url": "https://www.cbsnews.com/losangeles/news/ladera-ranch-cancer-cluster-orange-county-california-health-officials/"
+            },
+            {
+              "title": "California health officials confirm Ewing sarcoma cluster in Ladera Ranch",
+              "url": "https://www.ocregister.com/2026/12/17/california-health-officials-confirm-ewing-sarcoma-cluster-in-ladera-ranch/"
+            },
+            {
+              "title": "State confirms cancer cluster in Ladera Ranch affecting children and teens",
+              "url": "https://www.latimes.com/california/story/2026-12-17/state-confirms-cancer-cluster-in-ladera-ranch-affecting-children-teens"
+            }
+          ]
+        }
+      ],
+      "keyword_interest": [
+        {
+          "keyword": "self care",
+          "interest_avg": 41,
+          "interest_max": 100,
+          "interest_latest": 40,
+          "rank": 1
+        },
+        {
+          "keyword": "home DIY",
+          "interest_avg": 21,
+          "interest_max": 100,
+          "interest_latest": 15,
+          "rank": 2
+        },
+        {
+          "keyword": "TikTok trends",
+          "interest_avg": 2,
+          "interest_max": 17,
+          "interest_latest": 0,
+          "rank": 3
+        },
+        {
+          "keyword": "food trends",
+          "interest_avg": 1,
+          "interest_max": 12,
+          "interest_latest": 0,
+          "rank": 4
+        },
+        {
+          "keyword": "viral memes",
+          "interest_avg": 0,
+          "interest_max": 2,
+          "interest_latest": 0,
+          "rank": 5
+        },
+        {
+          "keyword": "life hacks",
+          "interest_avg": 0,
+          "interest_max": 3,
+          "interest_latest": 0,
+          "rank": 6
+        }
+      ],
+      "monitoring_keywords": [
+        "TikTok trends",
+        "viral memes",
+        "life hacks",
+        "home DIY",
+        "food trends",
+        "self care"
+      ]
+    },
+    "JP": {
+      "all_trending": [
+        {
+          "rank": 1,
+          "keyword": "吉田麻也",
+          "traffic": "1000+",
+          "related_news": []
+        },
+        {
+          "rank": 2,
+          "keyword": "オースティン・リーブス",
+          "traffic": "200+",
+          "related_news": [
+            {
+              "title": "Lakers 131-116 Timberwolves (Dec 18, 2026) Game Recap",
+              "url": "https://www.espn.com/nba/recap?gameId=401910142"
+            },
+            {
+              "title": "Starting 5: Luka Dončić and Austin Reaves headline Wednesday's action",
+              "url": "https://www.nba.com/news/starting-5-december-17-2026"
+            },
+            {
+              "title": "Luka Dončić breaks Kobe Bryant's Lakers record with 31-point first quarter, finishes with 42 in win",
+              "url": "https://sports.yahoo.com/nba/article/luka-doncic-breaks-kobe-bryants-lakers-record-with-31-point-first-quarter-finishes-with-42-in-win-052120250.html"
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "keyword": "ルカ・ドンチッチ",
+          "traffic": "200+",
+          "related_news": [
+            {
+              "title": "「サンダーより強くない」元HCがレイカーズの優勝に懐疑的「プレーオフで真の試練が訪れる」＜DUNKSHOOT＞（THE DIGEST）",
+              "url": "https://news.yahoo.co.jp/articles/aaf12967a74107640c90771169e0bf44d5932f82"
+            },
+            {
+              "title": "ロサンゼルス・レイカーズ 対 ミネソタ・ティンバーウルブズ",
+              "url": "https://nba.docomo.ne.jp/videos/4485"
+            },
+            {
+              "title": "【NBA試合速報】2026年12月17日（木） ミネソタ・ティンバーウルブズ vs ロサンゼルス・レイカーズ",
+              "url": "https://www.47news.jp/15392690.html"
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "keyword": "岩田絵里奈",
+          "traffic": "200+",
+          "related_news": [
+            {
+              "title": "【予告】岩田絵里奈 初主演！1月6日スタート！[60秒特報]",
+              "url": "https://tver.jp/episodes/epsehsj5oo"
+            },
+            {
+              "title": "岩田絵里奈がマッチングアプリで奮闘、主演ドラマ「昭わた婚」新映像が公開（映画ナタリー）",
+              "url": "https://news.yahoo.co.jp/articles/cf2f3eb32922f03b4e8893e79d12d3f208cc435d"
+            },
+            {
+              "title": "オリコンニュース：岩田絵里奈、突然の“アラサーリリース” 『昭和だったら私だって結婚できるわ！』ティザー映像公開",
+              "url": "https://mainichi.jp/articles/20261217/orc/00m/200/107000c"
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "keyword": "名古屋グランパス",
+          "traffic": "200+",
+          "related_news": [
+            {
+              "title": "グランパスの”鉄人”、連続先発出場がストップ MF稲垣祥、ベンチメンバーにも入らず 2024年から積み上げた「84」ついに…",
+              "url": "https://news.yahoo.co.jp/articles/b26371ff4069d3ba1e42e82f3a007ea7a74f73ba"
+            },
+            {
+              "title": "12月19日名古屋戦の展望 ミシャサッカーとの激突 主導権争いに注目【サンフレ 森﨑浩司の熱紫線】",
+              "url": "https://www.chugoku-np.co.jp/articles/-/942062"
+            },
+            {
+              "title": "【名古屋vs広島】プレビュー：緊急事態何のその。名古屋の再現性ある勝利を見せつけるには、舞台はむしろ整った。",
+              "url": "https://www3.targma.jp/akasyachi/2026/12/19/post160207/"
+            }
+          ]
+        },
+        {
+          "rank": 6,
+          "keyword": "移民",
+          "traffic": "100+",
+          "related_news": [
+            {
+              "title": "A World of Difference in Immigration - Immigration attorneys, solicitors, and consultants worldwide",
+              "url": "https://www.fragomen.com/insights/tentative-us-immigration-strategies-for-japanese-companies-in-2027.html"
+            }
+          ]
+        },
+        {
+          "rank": 7,
+          "keyword": "千葉 対 c大阪",
+          "traffic": "2000+",
+          "related_news": [
+            {
+              "title": "【12月19日】ジェフユナイテッド千葉vsセレッソ大阪のテレビ放送・ネット配信予定・視聴方法｜明治安田J1リーグ",
+              "url": "https://www.dazn.com/ja-JP/news/%E3%82%B5%E3%83%83%E3%82%AB%E3%83%BC/chiba-cosaka-j1-md20-livestreaming-20261219/1o9fi167iehjt1mbparv58pfys"
+            },
+            {
+              "title": "【公式】千葉 vs Ｃ大阪の試合結果・データ（明治安田Ｊ１リーグ：2026年12月19日）",
+              "url": "https://www.jleague.jp/match/j1/2026/121902/live-commentary/"
+            },
+            {
+              "title": "小林慶行監督「持てるすべての力を結集して相手にぶつけていきたい」【練習コメント】鳥海晃司,矢村健,姫野誠,エリソン（取材：EL GOLAZO）",
+              "url": "https://www1.targma.jp/nishibemag/2026/12/17/post10118/"
+            }
+          ]
+        },
+        {
+          "rank": 8,
+          "keyword": "阪神タイガース",
+          "traffic": "1000+",
+          "related_news": [
+            {
+              "title": "江夏豊さんの追悼試合実施に向け、どんな思いを寄せますか？",
+              "url": "https://news.yahoo.co.jp/polls/79759"
+            },
+            {
+              "title": "【阪神】江夏豊さんの追悼試合を来年実施へ「俺の青春のすべて」「甲子園はふるさと」打倒・王に執念燃やした伝統の一戦で開催検討",
+              "url": "https://hochi.news/articles/20261218-OHT1T51176.html"
+            },
+            {
+              "title": "【逝去１カ月】江夏の32球に隠された記録 辻恭彦が語る思い出／物語のあるデータ",
+              "url": "https://www.nikkansports.com/premium/baseball/news/202612090001607.html"
+            }
+          ]
+        },
+        {
+          "rank": 9,
+          "keyword": "池谷直樹",
+          "traffic": "200+",
+          "related_news": [
+            {
+              "title": "池谷直樹、緊急搬送→手術→入院「悪い虫垂炎でした」 搬送された姿も公開",
+              "url": "https://www.asahi.com/and/entertainment/17147219"
+            },
+            {
+              "title": "53歳タレント「夜に緊急搬送されました」病名も告白「かなり悪い…」担ぎ込まれる写真も公開",
+              "url": "https://www.nikkansports.com/entertainment/news/202612190000436.html"
+            },
+            {
+              "title": "池谷直樹 救急搬送＆手術を報告 現在も入院で病名明かす「年内、運動はできなさそうです」",
+              "url": "https://www.sponichi.co.jp/entertainment/news/2026/12/19/kiji/20261219s00041000090000c.html"
+            }
+          ]
+        },
+        {
+          "rank": 10,
+          "keyword": "timberwolves vs lakers",
+          "traffic": "100+",
+          "related_news": [
+            {
+              "title": "Bones Hyland Shoves Referee During Lakers Timberwolves Scuffle",
+              "url": "https://cwibc.co.id/en/hyland-referee-lakers-timberwolves-scuffle"
+            },
+            {
+              "title": "Timberwolves' Bones Hyland accidentally shoves ref amid battle with Lakers' Ziaire Williams",
+              "url": "https://www.usatoday.com/story/sports/nba/lakers/2026/12/18/bones-hyland-shoves-referee-ziaire-williams-lakers-timberwolves/93304966007/"
+            },
+            {
+              "title": "Scoggins: Wolves have gone from NBA punchline to true contender under Finch",
+              "url": "https://www.startribune.com/minnesota-timberwolves-lakers-score-chris-finch-wolves-nba-christmas-day-game-anthony-edwards-injury/601945212"
+            }
+          ]
+        }
+      ],
+      "keyword_interest": [
+        {
+          "keyword": "バズった",
+          "interest_avg": 19,
+          "interest_max": 100,
+          "interest_latest": 0,
+          "rank": 1
+        },
+        {
+          "keyword": "ライフハック",
+          "interest_avg": 16,
+          "interest_max": 81,
+          "interest_latest": 0,
+          "rank": 2
+        },
+        {
+          "keyword": "バズレシピ",
+          "interest_avg": 2,
+          "interest_max": 21,
+          "interest_latest": 0,
+          "rank": 3
+        },
+        {
+          "keyword": "TikTokトレンド",
+          "interest_avg": 0,
+          "interest_max": 0,
+          "interest_latest": 0,
+          "rank": 4
+        },
+        {
+          "keyword": "100均DIY",
+          "interest_avg": 0,
+          "interest_max": 18,
+          "interest_latest": 0,
+          "rank": 5
+        }
+      ],
+      "monitoring_keywords": [
+        "バズった",
+        "TikTokトレンド",
+        "ライフハック",
+        "100均DIY",
+        "バズレシピ"
+      ]
+    }
+  },
+  "collected_at": "2026-12-19T04:17:22.670564+00:00"
+}
