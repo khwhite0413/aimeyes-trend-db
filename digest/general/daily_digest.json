@@ -2,21 +2,32 @@
   "date": "2026-12-20",
   "mode": "general",
   "compared_to": "2026-12-19",
-  "total_keywords_today": 535,
+  "total_keywords_today": 505,
   "total_keywords_yesterday": 530,
-  "data_days_available": 92,
+  "data_days_available": 91,
   "overall_confidence": "high",
   "rising": [
     {
       "keyword": "#shorts",
-      "change": "+29%",
-      "today_count": 18,
+      "change": "+7%",
+      "today_count": 15,
       "yesterday_count": 14,
       "confidence": "high",
       "platforms": [
         "youtube"
       ],
-      "sample_note": "오늘 18건, 어제 14건 기준"
+      "sample_note": "오늘 15건, 어제 14건 기준"
+    },
+    {
+      "keyword": "dance",
+      "change": "+50%",
+      "today_count": 9,
+      "yesterday_count": 6,
+      "confidence": "medium",
+      "platforms": [
+        "youtube"
+      ],
+      "sample_note": "오늘 9건, 어제 6건 기준"
     },
     {
       "keyword": "#trending",
@@ -30,17 +41,6 @@
       "sample_note": "오늘 8건, 어제 6건 기준"
     },
     {
-      "keyword": "dance",
-      "change": "+17%",
-      "today_count": 7,
-      "yesterday_count": 6,
-      "confidence": "medium",
-      "platforms": [
-        "youtube"
-      ],
-      "sample_note": "오늘 7건, 어제 6건 기준"
-    },
-    {
       "keyword": "버버리패딩",
       "change": "+20%",
       "today_count": 6,
@@ -50,28 +50,6 @@
         "naver"
       ],
       "sample_note": "오늘 6건, 어제 5건 기준"
-    },
-    {
-      "keyword": "#39;",
-      "change": "+67%",
-      "today_count": 5,
-      "yesterday_count": 3,
-      "confidence": "medium",
-      "platforms": [
-        "youtube"
-      ],
-      "sample_note": "오늘 5건, 어제 3건 기준"
-    },
-    {
-      "keyword": "trends",
-      "change": "+25%",
-      "today_count": 5,
-      "yesterday_count": 4,
-      "confidence": "medium",
-      "platforms": [
-        "youtube"
-      ],
-      "sample_note": "오늘 5건, 어제 4건 기준"
     },
     {
       "keyword": "hacks",
@@ -85,6 +63,17 @@
       "sample_note": "오늘 5건, 어제 4건 기준"
     },
     {
+      "keyword": "mashup",
+      "change": "+300%",
+      "today_count": 4,
+      "yesterday_count": 1,
+      "confidence": "low",
+      "platforms": [
+        "youtube"
+      ],
+      "sample_note": "오늘 4건, 어제 1건 기준"
+    },
+    {
       "keyword": "막스마라코트",
       "change": "+33%",
       "today_count": 4,
@@ -96,15 +85,26 @@
       "sample_note": "오늘 4건, 어제 3건 기준"
     },
     {
-      "keyword": "tutorial",
-      "change": "NEW",
+      "keyword": "트렌드",
+      "change": "+200%",
       "today_count": 3,
-      "yesterday_count": 0,
+      "yesterday_count": 1,
       "confidence": "low",
       "platforms": [
         "youtube"
       ],
-      "sample_note": "오늘 3건 (신규)"
+      "sample_note": "오늘 3건, 어제 1건 기준"
+    },
+    {
+      "keyword": "life",
+      "change": "+50%",
+      "today_count": 3,
+      "yesterday_count": 2,
+      "confidence": "low",
+      "platforms": [
+        "youtube"
+      ],
+      "sample_note": "오늘 3건, 어제 2건 기준"
     },
     {
       "keyword": "#video",
@@ -118,7 +118,7 @@
       "sample_note": "오늘 3건, 어제 1건 기준"
     },
     {
-      "keyword": "#shortsfeed",
+      "keyword": "#lifehack",
       "change": "+50%",
       "today_count": 3,
       "yesterday_count": 2,
@@ -129,7 +129,7 @@
       "sample_note": "오늘 3건, 어제 2건 기준"
     },
     {
-      "keyword": "#vlog",
+      "keyword": "lifehack",
       "change": "+50%",
       "today_count": 3,
       "yesterday_count": 2,
@@ -140,7 +140,7 @@
       "sample_note": "오늘 3건, 어제 2건 기준"
     },
     {
-      "keyword": "shortsfeed",
+      "keyword": "egg",
       "change": "+50%",
       "today_count": 3,
       "yesterday_count": 2,
@@ -149,50 +149,6 @@
         "youtube"
       ],
       "sample_note": "오늘 3건, 어제 2건 기준"
-    },
-    {
-      "keyword": "vlog",
-      "change": "+50%",
-      "today_count": 3,
-      "yesterday_count": 2,
-      "confidence": "low",
-      "platforms": [
-        "youtube"
-      ],
-      "sample_note": "오늘 3건, 어제 2건 기준"
-    },
-    {
-      "keyword": "트렌드",
-      "change": "+100%",
-      "today_count": 2,
-      "yesterday_count": 1,
-      "confidence": "low",
-      "platforms": [
-        "youtube"
-      ],
-      "sample_note": "오늘 2건, 어제 1건 기준"
-    },
-    {
-      "keyword": "코리아",
-      "change": "+100%",
-      "today_count": 2,
-      "yesterday_count": 1,
-      "confidence": "low",
-      "platforms": [
-        "youtube"
-      ],
-      "sample_note": "오늘 2건, 어제 1건 기준"
-    },
-    {
-      "keyword": "mashup",
-      "change": "+100%",
-      "today_count": 2,
-      "yesterday_count": 1,
-      "confidence": "low",
-      "platforms": [
-        "youtube"
-      ],
-      "sample_note": "오늘 2건, 어제 1건 기준"
     },
     {
       "keyword": "philippines",
@@ -226,9 +182,60 @@
         "youtube"
       ],
       "sample_note": "오늘 2건, 어제 1건 기준"
+    },
+    {
+      "keyword": "14th",
+      "change": "+100%",
+      "today_count": 2,
+      "yesterday_count": 1,
+      "confidence": "low",
+      "platforms": [
+        "youtube"
+      ],
+      "sample_note": "오늘 2건, 어제 1건 기준"
+    },
+    {
+      "keyword": "#song",
+      "change": "+100%",
+      "today_count": 2,
+      "yesterday_count": 1,
+      "confidence": "low",
+      "platforms": [
+        "youtube"
+      ],
+      "sample_note": "오늘 2건, 어제 1건 기준"
+    },
+    {
+      "keyword": "crazy",
+      "change": "+100%",
+      "today_count": 2,
+      "yesterday_count": 1,
+      "confidence": "low",
+      "platforms": [
+        "youtube"
+      ],
+      "sample_note": "오늘 2건, 어제 1건 기준"
+    },
+    {
+      "keyword": "song",
+      "change": "+100%",
+      "today_count": 2,
+      "yesterday_count": 1,
+      "confidence": "low",
+      "platforms": [
+        "youtube"
+      ],
+      "sample_note": "오늘 2건, 어제 1건 기준"
     }
   ],
   "declining": [
+    {
+      "keyword": "#viral",
+      "change": "-6%",
+      "today_count": 15,
+      "yesterday_count": 16,
+      "confidence": "high"
+    },
     {
       "keyword": "trend",
       "change": "-10%",
@@ -237,10 +244,10 @@
       "confidence": "medium"
     },
     {
-      "keyword": "요즘",
-      "change": "-25%",
-      "today_count": 3,
-      "yesterday_count": 4,
+      "keyword": "#trend",
+      "change": "-20%",
+      "today_count": 4,
+      "yesterday_count": 5,
       "confidence": "low"
     },
     {
@@ -252,6 +259,13 @@
     },
     {
       "keyword": "#lifehacks",
+      "change": "-50%",
+      "today_count": 2,
+      "yesterday_count": 4,
+      "confidence": "low"
+    },
+    {
+      "keyword": "hack",
       "change": "-25%",
       "today_count": 3,
       "yesterday_count": 4,
@@ -259,8 +273,8 @@
     },
     {
       "keyword": "lifehacks",
-      "change": "-25%",
-      "today_count": 3,
+      "change": "-50%",
+      "today_count": 2,
       "yesterday_count": 4,
       "confidence": "low"
     },
@@ -284,25 +298,9 @@
       "today_count": 2,
       "yesterday_count": 3,
       "confidence": "low"
-    },
-    {
-      "keyword": "comedy",
-      "change": "-33%",
-      "today_count": 2,
-      "yesterday_count": 3,
-      "confidence": "low"
-    },
-    {
-      "keyword": "#funny",
-      "change": "-33%",
-      "today_count": 2,
-      "yesterday_count": 3,
-      "confidence": "low"
     }
   ],
-  "new_entries": [
-    "tutorial"
-  ],
+  "new_entries": [],
   "cross_platform_hot": [
     {
       "keyword": "니트",
