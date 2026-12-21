@@ -2,21 +2,21 @@
   "date": "2026-12-21",
   "mode": "fashion",
   "compared_to": "2026-12-20",
-  "total_keywords_today": 569,
+  "total_keywords_today": 571,
   "total_keywords_yesterday": 543,
-  "data_days_available": 92,
+  "data_days_available": 91,
   "overall_confidence": "high",
   "rising": [
     {
-      "keyword": "outfit",
-      "change": "+44%",
-      "today_count": 13,
-      "yesterday_count": 9,
-      "confidence": "medium",
+      "keyword": "fashion",
+      "change": "+5%",
+      "today_count": 22,
+      "yesterday_count": 21,
+      "confidence": "high",
       "platforms": [
         "youtube"
       ],
-      "sample_note": "오늘 13건, 어제 9건 기준"
+      "sample_note": "오늘 22건, 어제 21건 기준"
     },
     {
       "keyword": "#shorts",
@@ -30,15 +30,37 @@
       "sample_note": "오늘 11건, 어제 9건 기준"
     },
     {
-      "keyword": "amp",
-      "change": "+14%",
-      "today_count": 8,
-      "yesterday_count": 7,
+      "keyword": "ootd",
+      "change": "+67%",
+      "today_count": 10,
+      "yesterday_count": 6,
       "confidence": "medium",
       "platforms": [
         "youtube"
       ],
-      "sample_note": "오늘 8건, 어제 7건 기준"
+      "sample_note": "오늘 10건, 어제 6건 기준"
+    },
+    {
+      "keyword": "outfit",
+      "change": "+11%",
+      "today_count": 10,
+      "yesterday_count": 9,
+      "confidence": "medium",
+      "platforms": [
+        "youtube"
+      ],
+      "sample_note": "오늘 10건, 어제 9건 기준"
+    },
+    {
+      "keyword": "#ootd",
+      "change": "+80%",
+      "today_count": 9,
+      "yesterday_count": 5,
+      "confidence": "medium",
+      "platforms": [
+        "youtube"
+      ],
+      "sample_note": "오늘 9건, 어제 5건 기준"
     },
     {
       "keyword": "무스탕",
@@ -52,18 +74,18 @@
       "sample_note": "오늘 8건, 어제 7건 기준"
     },
     {
-      "keyword": "ootd",
-      "change": "+17%",
-      "today_count": 7,
-      "yesterday_count": 6,
+      "keyword": "#데일리룩코디",
+      "change": "+20%",
+      "today_count": 6,
+      "yesterday_count": 5,
       "confidence": "medium",
       "platforms": [
         "youtube"
       ],
-      "sample_note": "오늘 7건, 어제 6건 기준"
+      "sample_note": "오늘 6건, 어제 5건 기준"
     },
     {
-      "keyword": "#ootd",
+      "keyword": "데일리룩코디",
       "change": "+20%",
       "today_count": 6,
       "yesterday_count": 5,
@@ -107,18 +129,51 @@
       "sample_note": "오늘 5건, 어제 4건 기준"
     },
     {
-      "keyword": "#outfit",
-      "change": "+67%",
-      "today_count": 5,
+      "keyword": "winter",
+      "change": "+33%",
+      "today_count": 4,
       "yesterday_count": 3,
-      "confidence": "medium",
+      "confidence": "low",
       "platforms": [
         "youtube"
       ],
-      "sample_note": "오늘 5건, 어제 3건 기준"
+      "sample_note": "오늘 4건, 어제 3건 기준"
     },
     {
-      "keyword": "winter",
+      "keyword": "룩북",
+      "change": "+33%",
+      "today_count": 4,
+      "yesterday_count": 3,
+      "confidence": "low",
+      "platforms": [
+        "youtube"
+      ],
+      "sample_note": "오늘 4건, 어제 3건 기준"
+    },
+    {
+      "keyword": "#ytshorts",
+      "change": "+100%",
+      "today_count": 4,
+      "yesterday_count": 2,
+      "confidence": "low",
+      "platforms": [
+        "youtube"
+      ],
+      "sample_note": "오늘 4건, 어제 2건 기준"
+    },
+    {
+      "keyword": "ytshorts",
+      "change": "+100%",
+      "today_count": 4,
+      "yesterday_count": 2,
+      "confidence": "low",
+      "platforms": [
+        "youtube"
+      ],
+      "sample_note": "오늘 4건, 어제 2건 기준"
+    },
+    {
+      "keyword": "#outfit",
       "change": "+33%",
       "today_count": 4,
       "yesterday_count": 3,
@@ -138,28 +193,6 @@
         "naver"
       ],
       "sample_note": "오늘 4건, 어제 3건 기준"
-    },
-    {
-      "keyword": "시작",
-      "change": "+200%",
-      "today_count": 3,
-      "yesterday_count": 1,
-      "confidence": "low",
-      "platforms": [
-        "youtube"
-      ],
-      "sample_note": "오늘 3건, 어제 1건 기준"
-    },
-    {
-      "keyword": "dream",
-      "change": "+200%",
-      "today_count": 3,
-      "yesterday_count": 1,
-      "confidence": "low",
-      "platforms": [
-        "youtube"
-      ],
-      "sample_note": "오늘 3건, 어제 1건 기준"
     },
     {
       "keyword": "plus",
@@ -193,39 +226,6 @@
         "youtube"
       ],
       "sample_note": "오늘 3건, 어제 1건 기준"
-    },
-    {
-      "keyword": "#trending",
-      "change": "+50%",
-      "today_count": 3,
-      "yesterday_count": 2,
-      "confidence": "low",
-      "platforms": [
-        "youtube"
-      ],
-      "sample_note": "오늘 3건, 어제 2건 기준"
-    },
-    {
-      "keyword": "elegant",
-      "change": "+100%",
-      "today_count": 2,
-      "yesterday_count": 1,
-      "confidence": "low",
-      "platforms": [
-        "youtube"
-      ],
-      "sample_note": "오늘 2건, 어제 1건 기준"
-    },
-    {
-      "keyword": "모음",
-      "change": "+100%",
-      "today_count": 2,
-      "yesterday_count": 1,
-      "confidence": "low",
-      "platforms": [
-        "youtube"
-      ],
-      "sample_note": "오늘 2건, 어제 1건 기준"
     }
   ],
   "declining": [
@@ -258,23 +258,9 @@
       "confidence": "medium"
     },
     {
-      "keyword": "#데일리룩코디",
-      "change": "-20%",
-      "today_count": 4,
-      "yesterday_count": 5,
-      "confidence": "low"
-    },
-    {
-      "keyword": "데일리룩코디",
-      "change": "-20%",
-      "today_count": 4,
-      "yesterday_count": 5,
-      "confidence": "low"
-    },
-    {
       "keyword": "자라",
-      "change": "-40%",
-      "today_count": 3,
+      "change": "-60%",
+      "today_count": 2,
       "yesterday_count": 5,
       "confidence": "low"
     },
@@ -286,10 +272,24 @@
       "confidence": "low"
     },
     {
+      "keyword": "look",
+      "change": "-25%",
+      "today_count": 3,
+      "yesterday_count": 4,
+      "confidence": "low"
+    },
+    {
       "keyword": "try",
       "change": "-25%",
       "today_count": 3,
       "yesterday_count": 4,
+      "confidence": "low"
+    },
+    {
+      "keyword": "겨울코디",
+      "change": "-33%",
+      "today_count": 2,
+      "yesterday_count": 3,
       "confidence": "low"
     },
     {
