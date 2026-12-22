@@ -1,26 +1,36 @@
 {
   "mode": "general",
   "week_range": {
-    "from": "2026-12-15",
-    "to": "2026-12-21"
+    "from": "2026-12-16",
+    "to": "2026-12-22"
   },
   "days_analyzed": 7,
   "confidence": "high",
   "top_rising": [
     {
       "keyword": "무스탕",
-      "growth": "+33%",
-      "total_mentions": 44
+      "growth": "+80%",
+      "total_mentions": 47
     },
     {
       "keyword": "버버리패딩",
-      "growth": "+100%",
-      "total_mentions": 31
+      "growth": "+133%",
+      "total_mentions": 35
     },
     {
       "keyword": "challenge",
-      "growth": "+200%",
-      "total_mentions": 29
+      "growth": "+100%",
+      "total_mentions": 33
+    },
+    {
+      "keyword": "funny",
+      "growth": "+25%",
+      "total_mentions": 33
+    },
+    {
+      "keyword": "diy",
+      "growth": "+75%",
+      "total_mentions": 30
     }
   ],
   "most_cross_platform": [
@@ -37,18 +47,18 @@
     "경량패딩",
     "에르노패딩",
     "퍼자켓",
-    "막스마라패딩",
-    "몽클레어패딩"
+    "몽클레어패딩",
+    "막스마라패딩"
   ],
   "top_keywords_overall": [
-    "#shorts",
     "#viral",
-    "trend",
+    "#shorts",
     "경량패딩",
     "에르노패딩",
     "퍼자켓",
-    "막스마라패딩",
     "몽클레어패딩",
+    "막스마라패딩",
+    "trend",
     "#trending",
     "패딩조끼"
   ]
