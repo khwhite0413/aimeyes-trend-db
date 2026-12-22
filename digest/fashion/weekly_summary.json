@@ -9,22 +9,22 @@
   "top_rising": [
     {
       "keyword": "fashion",
-      "growth": "+38%",
-      "total_mentions": 133
+      "growth": "+31%",
+      "total_mentions": 132
     },
     {
       "keyword": "outfit",
-      "growth": "+133%",
-      "total_mentions": 69
-    },
-    {
-      "keyword": "ootd",
-      "growth": "+38%",
-      "total_mentions": 50
+      "growth": "+100%",
+      "total_mentions": 67
     },
     {
       "keyword": "amp",
       "growth": "+20%",
+      "total_mentions": 49
+    },
+    {
+      "keyword": "ootd",
+      "growth": "+25%",
       "total_mentions": 49
     },
     {
@@ -39,6 +39,22 @@
       "platforms": [
         "naver",
         "youtube"
+      ],
+      "count": 2
+    },
+    {
+      "keyword": "재난문자",
+      "platforms": [
+        "google_trends",
+        "x_twitter"
+      ],
+      "count": 2
+    },
+    {
+      "keyword": "두번째 시그널",
+      "platforms": [
+        "google_trends",
+        "x_twitter"
       ],
       "count": 2
     },
@@ -75,7 +91,7 @@
     "막스마라패딩",
     "outfit",
     "#shorts",
-    "ootd",
-    "패딩조끼"
+    "패딩조끼",
+    "amp"
   ]
 }

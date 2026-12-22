@@ -18,18 +18,18 @@
       "total_mentions": 35
     },
     {
+      "keyword": "funny",
+      "growth": "+50%",
+      "total_mentions": 34
+    },
+    {
       "keyword": "challenge",
       "growth": "+100%",
       "total_mentions": 33
     },
     {
-      "keyword": "funny",
+      "keyword": "#funny",
       "growth": "+25%",
-      "total_mentions": 33
-    },
-    {
-      "keyword": "diy",
-      "growth": "+75%",
       "total_mentions": 30
     }
   ],
@@ -39,6 +39,22 @@
       "platforms": [
         "naver",
         "youtube"
+      ],
+      "count": 2
+    },
+    {
+      "keyword": "재난문자",
+      "platforms": [
+        "google_trends",
+        "x_twitter"
+      ],
+      "count": 2
+    },
+    {
+      "keyword": "두번째 시그널",
+      "platforms": [
+        "google_trends",
+        "x_twitter"
       ],
       "count": 2
     }
