@@ -8,9 +8,19 @@
   "confidence": "high",
   "top_rising": [
     {
-      "keyword": "ootd",
-      "growth": "+100%",
-      "total_mentions": 51
+      "keyword": "fashion",
+      "growth": "+12%",
+      "total_mentions": 135
+    },
+    {
+      "keyword": "퍼자켓",
+      "growth": "+8%",
+      "total_mentions": 85
+    },
+    {
+      "keyword": "outfit",
+      "growth": "+27%",
+      "total_mentions": 75
     },
     {
       "keyword": "무스탕",
@@ -18,24 +28,38 @@
       "total_mentions": 51
     },
     {
-      "keyword": "#fashion",
-      "growth": "+33%",
-      "total_mentions": 48
-    },
-    {
-      "keyword": "#ootd",
+      "keyword": "ootd",
       "growth": "+80%",
-      "total_mentions": 46
-    },
-    {
-      "keyword": "버버리패딩",
-      "growth": "+75%",
-      "total_mentions": 39
+      "total_mentions": 50
     }
   ],
   "most_cross_platform": [
     {
       "keyword": "니트",
+      "platforms": [
+        "naver",
+        "youtube"
+      ],
+      "count": 2
+    },
+    {
+      "keyword": "퍼자켓",
+      "platforms": [
+        "naver",
+        "youtube"
+      ],
+      "count": 2
+    },
+    {
+      "keyword": "패딩",
+      "platforms": [
+        "naver",
+        "youtube"
+      ],
+      "count": 2
+    },
+    {
+      "keyword": "원피스",
       "platforms": [
         "naver",
         "youtube"
@@ -49,30 +73,6 @@
         "x_twitter"
       ],
       "count": 2
-    },
-    {
-      "keyword": "원피스",
-      "platforms": [
-        "naver",
-        "youtube"
-      ],
-      "count": 2
-    },
-    {
-      "keyword": "두번째 시그널",
-      "platforms": [
-        "google_trends",
-        "x_twitter"
-      ],
-      "count": 2
-    },
-    {
-      "keyword": "패딩",
-      "platforms": [
-        "naver",
-        "youtube"
-      ],
-      "count": 2
     }
   ],
   "naver_shopping_hot": [
@@ -84,14 +84,14 @@
   ],
   "top_keywords_overall": [
     "fashion",
-    "경량패딩",
     "퍼자켓",
+    "경량패딩",
     "에르노패딩",
     "몽클레어패딩",
     "막스마라패딩",
     "outfit",
     "#shorts",
-    "amp",
+    "무스탕",
     "ootd"
   ]
 }
