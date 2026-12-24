@@ -1,0 +1,869 @@
+{
+  "platform": "google_trends",
+  "mode": "fashion",
+  "countries": {
+    "KR": {
+      "trending_fashion": [],
+      "all_trending": [
+        {
+          "rank": 1,
+          "keyword": "장동혁",
+          "traffic": "500+",
+          "related_news": [
+            {
+              "title": "배현진 ‘당원권 징계’ 무효... 장동혁 ‘윤리위 정치’ 타격",
+              "url": "https://www.chosun.com/politics/assembly/2026/12/24/B3NQQFUWVVEQZKPPCNMZIXMK2Y/"
+            },
+            {
+              "title": "’징계 무효’ 배현진 “장동혁 지도부, 일괄 사퇴하라“",
+              "url": "https://www.yonhapnewstv.co.kr/news/AKR20261224140117u3X"
+            },
+            {
+              "title": "배현진, ‘당원권 정지’ 무효…“장동혁 정치적 숙청에 사망선고”",
+              "url": "https://www.donga.com/news/Politics/article/all/20261224/135260607/1"
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "keyword": "삼성중공업",
+          "traffic": "500+",
+          "related_news": [
+            {
+              "title": "경기도, ‘글로벌 AI 허브’ 유치 희망 8개 시 맞춤형 정책자문",
+              "url": "https://gnews.gg.go.kr/briefing/brief_gongbo_view.do?BS_CODE=s017&number=72363"
+            },
+            {
+              "title": "고양시 ‘AI 허브’ 유치 위해 한국항공대·딥엑스·삼성중공업과 맞손",
+              "url": "https://www.mk.co.kr/news/society/12241996"
+            },
+            {
+              "title": "충청광역연합의회 고제열 의원 \"충청권 하나로 뭉쳐 글로벌 AI 허브 유치해야\"",
+              "url": "https://www.ccdn.co.kr/news/articleView.html?idxno=1119717"
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "keyword": "광주광역시",
+          "traffic": "500+",
+          "related_news": [
+            {
+              "title": "강진-광주고속도로 통행료 구간별 1천100~1천400원대",
+              "url": "https://www.yna.co.kr/view/AKR20261224063400054"
+            },
+            {
+              "title": "정의경 국토부 차관 인사말",
+              "url": "https://mobile.newsis.com/photo/NISI20261223_0021578249"
+            },
+            {
+              "title": "강진~광주 고속도로 개통…‘30분대’ 생활권",
+              "url": "https://news.kbs.co.kr/news/view.do?ncd=8746648"
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "keyword": "대구 fc",
+          "traffic": "100+",
+          "related_news": [
+            {
+              "title": "'K리그1 승격' 대구, 센터백 김강산과 2029년까지 재계약",
+              "url": "https://www.yna.co.kr/view/AKR20261223114300007"
+            },
+            {
+              "title": "대구FC 김강산, 2029년까지 대구FC와 함께한다",
+              "url": "https://www.imaeil.com/page/view/2026122314071488026"
+            },
+            {
+              "title": "[오피셜] '승격 일등공신 부주장' 김강산, 대구 재계약 체결 \"실력과 결과로 보답할 것\"",
+              "url": "https://www.mt.co.kr/sports/2026/12/23/2026122314105030917"
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "keyword": "강성형",
+          "traffic": "200+",
+          "related_news": [
+            {
+              "title": "‘조던 30점’ 현대건설, IBK기업은행 3-1 제압…2연패 탈출·4위 도약",
+              "url": "https://www.jemin.com/news/articleView.html?idxno=854674"
+            },
+            {
+              "title": "[사진]박성은 치어리더, 상큼 발랄 산타걸",
+              "url": "https://www.chosun.com/sports/sports_photo/2026/12/24/GM4GINDGMMZTOOBSMY2DOOJRHE/"
+            },
+            {
+              "title": "‘범실 12개’ 빅토리아에 마나베 감독 “사이드 공격수는 본인이 해결해야” [쿠키 현장]",
+              "url": "https://www.kukinews.com/article/view/kuk202612230220"
+            }
+          ]
+        },
+        {
+          "rank": 6,
+          "keyword": "chuyển khoản",
+          "traffic": "200+",
+          "related_news": [
+            {
+              "title": "Người đàn ông ở Cà Mau chuyển khoản 24.000.000 đồng vào tài khoản mang tên HANG NGOC D: Công an rà soát, xác minh giao dịch",
+              "url": "https://cafef.vn/nguoi-dan-ong-o-ca-mau-chuyen-khoan-24000000-dong-vao-tai-khoan-mang-ten-hang-ngoc-d-cong-an-ra-soat-xac-minh-giao-dich-188261223133559893.chn"
+            },
+            {
+              "title": "Vietcombank có thông báo quan trọng đến người thực hiện những lệnh chuyển tiền sau",
+              "url": "https://cafef.vn/vietcombank-co-thong-bao-quan-trong-den-nguoi-thuc-hien-nhung-lenh-chuyen-tien-sau-188261224110134493.chn"
+            },
+            {
+              "title": "Vietcombank phát thông báo khẩn: Ai chuyển tiền kiểu này cần chú ý!",
+              "url": "https://24hmoney.vn/news/vietcombank-phat-thong-bao-khan-ai-chuyen-tien-kieu-nay-can-chu-y-c4a2873999.html"
+            }
+          ]
+        },
+        {
+          "rank": 7,
+          "keyword": "kgm 렉스턴",
+          "traffic": "2000+",
+          "related_news": [
+            {
+              "title": "KGM, 렉스턴 PHEV 4390만원 승부수…\"글로벌 8만대 도전\"",
+              "url": "https://zdnet.co.kr/view/?no=20261223124756"
+            },
+            {
+              "title": "'내수 점유율 2%대' KGM이 렉스턴 PHEV에 거는 기대",
+              "url": "https://www.greened.kr/news/articleView.html?idxno=358552"
+            },
+            {
+              "title": "위츠, 출시 임박 EV 급속충전기 첫 공개",
+              "url": "https://www.newstown.co.kr/news/articleView.html?idxno=726656"
+            }
+          ]
+        },
+        {
+          "rank": 8,
+          "keyword": "장기 기증",
+          "traffic": "5000+",
+          "related_news": [
+            {
+              "title": "10살 아들의 영웅 40대 아빠, 장기기증으로 5명에게 새 삶",
+              "url": "https://www.yna.co.kr/view/AKR20261224047500530"
+            },
+            {
+              "title": "“우주 최강만큼 사랑해” 10살 아들 두고 5명에 새 삶 주고 떠난 ‘영웅 아빠’",
+              "url": "https://www.donga.com/news/Society/article/all/20261224/135260522/1"
+            },
+            {
+              "title": "“산타 할아버지, 아빠 만나게 해주세요”… 5명 살리고 떠난 46세 아빠",
+              "url": "https://biz.chosun.com/topics/topics_social/2026/12/24/6KAMGJH6NBGBDMLOJLPANMTILY/"
+            }
+          ]
+        },
+        {
+          "rank": 9,
+          "keyword": "박영수",
+          "traffic": "1000+",
+          "related_news": [
+            {
+              "title": "'가짜 수산업자 금품수수' 박영수 전 특검 벌금 1천만 원 확정",
+              "url": "https://imnews.imbc.com/news/2026/society/article/10002907_36918.html"
+            },
+            {
+              "title": "'가짜 수산업자 금품수수' 박영수 벌금형 확정…특검 사퇴 5년만(종합)",
+              "url": "https://www.yna.co.kr/view/AKR20261224062351004"
+            },
+            {
+              "title": "박영수 前특검, 포르쉐 무상 이용 벌금형 확정… “특검도 청탁금지법 대상”",
+              "url": "https://biz.chosun.com/topics/law_firm/2026/12/24/WS3D5SZIA5GO7BWVU7WCLZ6GUM/"
+            }
+          ]
+        },
+        {
+          "rank": 10,
+          "keyword": "경찰관",
+          "traffic": "2000+",
+          "related_news": [
+            {
+              "title": "[게시판] 스타벅스, 해양경찰관에 무료 커피…5천만원 기부도",
+              "url": "https://www.yna.co.kr/view/AKR20261224025900030"
+            },
+            {
+              "title": "스타벅스, 해양경찰관에 커피 나눔…유자녀 장학금 등 5000만원 기부",
+              "url": "https://www.etnews.com/20261224000130"
+            },
+            {
+              "title": "스타벅스, 해양경찰에 커피 나눔… 순직 해경 자녀 등에 5000만원 기부도",
+              "url": "https://biz.chosun.com/distribution/food/2026/12/24/FVGMGG4ZUJCNVIT7SUYJUHMDUU/"
+            }
+          ]
+        }
+      ],
+      "keyword_interest": [
+        {
+          "keyword": "무신사",
+          "interest_avg": 67,
+          "interest_max": 100,
+          "interest_latest": 90,
+          "rank": 1
+        },
+        {
+          "keyword": "지그재그",
+          "interest_avg": 6,
+          "interest_max": 21,
+          "interest_latest": 0,
+          "rank": 2
+        },
+        {
+          "keyword": "OOTD",
+          "interest_avg": 0,
+          "interest_max": 7,
+          "interest_latest": 0,
+          "rank": 3
+        },
+        {
+          "keyword": "데일리룩",
+          "interest_avg": 0,
+          "interest_max": 0,
+          "interest_latest": 0,
+          "rank": 4
+        },
+        {
+          "keyword": "계절코디",
+          "interest_avg": 0,
+          "interest_max": 0,
+          "interest_latest": 0,
+          "rank": 5
+        }
+      ],
+      "related_queries": [],
+      "monitoring_keywords": [
+        "Y2K패션",
+        "미니멀코어",
+        "레이어링",
+        "스트릿패션",
+        "빈티지코디",
+        "OOTD",
+        "무신사",
+        "지그재그",
+        "데일리룩",
+        "계절코디",
+        "패션하울",
+        "코디룩북",
+        "뉴트럴톤",
+        "콜라주레이어링"
+      ]
+    },
+    "US": {
+      "trending_fashion": [],
+      "all_trending": [
+        {
+          "rank": 1,
+          "keyword": "luka doncic",
+          "traffic": "5000+",
+          "related_news": [
+            {
+              "title": "Luka Doncic suffers thigh injury during Lakers game against Nuggets",
+              "url": "https://www.latimes.com/sports/lakers/story/2026-12-23/los-angeles-lakers-denver-nuggets-nba-game-recap"
+            },
+            {
+              "title": "Luka Dončić (quad) will not return Wednesday",
+              "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-24/luka-doncic-quad-will-not-return-wednesday"
+            },
+            {
+              "title": "Luka Dončić exits Lakers-Nuggets game with right leg injury",
+              "url": "https://www.nytimes.com/athletic/7887197/2026/12/23/luka-doncic-right-leg-injury-lakers-nuggets-nba/"
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "keyword": "bronny james",
+          "traffic": "200+",
+          "related_news": [
+            {
+              "title": "Lakers looking to get Bronny James reps after guard’s bout with flu",
+              "url": "https://sports.yahoo.com/nba/articles/lakers-looking-bronny-james-reps-034206664.html"
+            },
+            {
+              "title": "JJ Redick lays out development plan for ‘frustrated’ Bronny James",
+              "url": "https://sports.yahoo.com/nba/articles/jj-redick-lays-development-plan-041811141.html"
+            },
+            {
+              "title": "Bronny James is making Lakers regret drafting him after failed point guard experiment",
+              "url": "https://lakeshowlife.com/los-angeles-lakers-bronny-james-making-regret-drafting-after-failed-point-guard-experiment"
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "keyword": "ben sasse",
+          "traffic": "200+",
+          "related_news": [
+            {
+              "title": "My Father and Hero, Ben Sasse",
+              "url": "https://www.thefp.com/p/my-father-and-hero-ben-sasse"
+            },
+            {
+              "title": "Trump brags he put GOP impeachment supporters in ‘the Trump graveyard’",
+              "url": "https://www.ms.now/news/trump-brags-impeachment-supporters-graveyard"
+            },
+            {
+              "title": "Trump posts ‘vile’ gravestone with GOP senator’s name who has cancer",
+              "url": "https://www.the-independent.com/bulletin/news/trump-tombstone-ben-sasse-cancer-b3106619.html"
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "keyword": "kings game",
+          "traffic": "200+",
+          "related_news": [
+            {
+              "title": "Dallas Mavericks at Sacramento Kings - NBA Game Summary - Dec 23, 2026",
+              "url": "https://www.usatoday.com/sports/nba/event/2026/3019107/boxscore/?itm_source=oembed&itm_medium=sports&itm_campaign=scoreboard&site=USAT&itm_content=NBA&tile=3"
+            },
+            {
+              "title": "Kings expect Keegan Murray (ankle) to be out at least another week",
+              "url": "https://www.espn.com/nba/story/_/id/50870351/kings-expect-keegan-murray-ankle-another-week"
+            },
+            {
+              "title": "Pacific Notes: K. Murray, Lakers, Suns, Lendeborg",
+              "url": "https://www.hoopsrumors.com/2026/12/pacific-notes-k-murray-lakers-suns-lendeborg.html"
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "keyword": "did clint eastwood really pass away",
+          "traffic": "10000+",
+          "related_news": [
+            {
+              "title": "The six best Clint Eastwood films",
+              "url": "https://www.economist.com/culture/2026/12/23/the-six-best-clint-eastwood-films"
+            },
+            {
+              "title": "Clint Eastwood remembered in California home town as capable, unpretentious mayor",
+              "url": "https://www.yahoo.com/news/politics/articles/clint-eastwood-remembered-california-home-044355146.html"
+            },
+            {
+              "title": "Clint Eastwood’s Complicated Legacy Culminated in ‘Unforgiven’",
+              "url": "https://www.nytimes.com/2026/12/23/movies/clint-eastwood-unforgiven.html"
+            }
+          ]
+        },
+        {
+          "rank": 6,
+          "keyword": "general hospital",
+          "traffic": "200+",
+          "related_news": [
+            {
+              "title": "General Hospital Comings & Goings: Donna Recast — Is It Permanent?",
+              "url": "https://www.soapoperadigest.com/content/general-hospital-comings-goings-donna-recast-is-it-permanent/"
+            },
+            {
+              "title": "General Hospital’s Scarlett Spears Explains Why We Got a Surprise Donna Recast!",
+              "url": "https://soaps.sheknows.com/general-hospital/comings-and-goings/856286/what-happened-to-donna-recast/"
+            },
+            {
+              "title": "Who is the New Donna on General Hospital? Meet Ivy Bowen",
+              "url": "https://www.imdb.com/news/ni66165889/?ref_=nm_nwr_1"
+            }
+          ]
+        },
+        {
+          "rank": 7,
+          "keyword": "rockstar games gta vi",
+          "traffic": "1000+",
+          "related_news": [
+            {
+              "title": "‘Grand Theft Auto VI’ Review: A World of Choices Worth the Wait",
+              "url": "https://www.wsj.com/arts-culture/television/grand-theft-auto-vi-review-a-world-of-choices-worth-the-wait-airdigital-e38a779d"
+            },
+            {
+              "title": "GTA6, Avengers and the search for the truth",
+              "url": "https://www.ft.com/content/9865cde4-c706-46a2-9011-479e690d2c2b?syn-25a6b1a6=1"
+            },
+            {
+              "title": "The most impressive part of GTA 6, according to other game developers: \"This will probably be the last game of its kind\"",
+              "url": "https://www.gamesradar.com/games/grand-theft-auto/the-most-impressive-part-of-gta-6-according-to-other-game-developers-this-will-probably-be-the-last-game-of-its-kind/"
+            }
+          ]
+        },
+        {
+          "rank": 8,
+          "keyword": "ziaire williams",
+          "traffic": "200+",
+          "related_news": [
+            {
+              "title": "Lakers 109-108 Pacers (Dec 21, 2026) Game Recap",
+              "url": "https://www.espn.com/nba/recap/_/gameId/401910167"
+            },
+            {
+              "title": "Luka Doncic and Lakers edge Pacers in a thriller for their fifth straight win",
+              "url": "https://sports.yahoo.com/nba/articles/luka-doncic-lakers-edge-pacers-055439190.html"
+            },
+            {
+              "title": "NBA: Andrew Nembhard was fouled on last possession, but not by Jake LaRavia",
+              "url": "https://www.indystar.com/story/sports/nba/pacers/2026/12/22/nba-andrew-nembhard-was-fouled-on-pacers-final-possession-vs-lakers/93353931007/"
+            }
+          ]
+        },
+        {
+          "rank": 9,
+          "keyword": "helena bonham carter",
+          "traffic": "200+",
+          "related_news": [
+            {
+              "title": "Helena Bonham Carter steps out with rarely-seen son Billy, 23, in north London after debuting her 'pink rinse'",
+              "url": "https://www.dailymail.com/tvshowbiz/article-16390401/Helena-Bonham-Carter-steps-rarely-seen-son-Billy-23-north-London-debuting-pink-rinse.html"
+            },
+            {
+              "title": "Helena Bonham Carter’s Rarely Seen Son Billy, 23, Towers Over Her During Recent Outing",
+              "url": "https://www.instyle.com/helena-bonham-carter-son-billy-towers-over-rare-outing-12409943"
+            }
+          ]
+        },
+        {
+          "rank": 10,
+          "keyword": "yanic konan niederhauser",
+          "traffic": "200+",
+          "related_news": [
+            {
+              "title": "Clippers' Yanic Konan Niederhauser: Starting Wednesday",
+              "url": "https://www.cbssports.com/fantasy/basketball/news/clippers-yanic-konan-niederhauser-starting-wednesday/"
+            },
+            {
+              "title": "In his NHL debut, Carter George certainly looked the part between the pipes for the LA Kings",
+              "url": "https://lakingsinsider.com/2026/12/21/in-his-nhl-debut-carter-george-certainly-looked-the-part-between-the-pipes-for-the-la-kings/"
+            },
+            {
+              "title": "Expert Picks",
+              "url": "https://www.sportsline.com/nhl/game-forecast/NHL_20261220_LA@BUF/"
+            }
+          ]
+        }
+      ],
+      "keyword_interest": [
+        {
+          "keyword": "coquette",
+          "interest_avg": 48,
+          "interest_max": 100,
+          "interest_latest": 77,
+          "rank": 1
+        },
+        {
+          "keyword": "streetwear",
+          "interest_avg": 39,
+          "interest_max": 73,
+          "interest_latest": 43,
+          "rank": 2
+        },
+        {
+          "keyword": "OOTD",
+          "interest_avg": 34,
+          "interest_max": 100,
+          "interest_latest": 0,
+          "rank": 3
+        },
+        {
+          "keyword": "Amazon fashion",
+          "interest_avg": 34,
+          "interest_max": 97,
+          "interest_latest": 0,
+          "rank": 4
+        },
+        {
+          "keyword": "Y2K fashion",
+          "interest_avg": 15,
+          "interest_max": 100,
+          "interest_latest": 0,
+          "rank": 5
+        },
+        {
+          "keyword": "capsule wardrobe",
+          "interest_avg": 14,
+          "interest_max": 63,
+          "interest_latest": 0,
+          "rank": 6
+        },
+        {
+          "keyword": "quiet luxury",
+          "interest_avg": 2,
+          "interest_max": 22,
+          "interest_latest": 0,
+          "rank": 7
+        },
+        {
+          "keyword": "vintage fashion",
+          "interest_avg": 2,
+          "interest_max": 15,
+          "interest_latest": 0,
+          "rank": 8
+        },
+        {
+          "keyword": "mob wife aesthetic",
+          "interest_avg": 0,
+          "interest_max": 0,
+          "interest_latest": 0,
+          "rank": 9
+        },
+        {
+          "keyword": "thrift fashion",
+          "interest_avg": 0,
+          "interest_max": 42,
+          "interest_latest": 0,
+          "rank": 10
+        },
+        {
+          "keyword": "seasonal outfits",
+          "interest_avg": 0,
+          "interest_max": 22,
+          "interest_latest": 0,
+          "rank": 11
+        },
+        {
+          "keyword": "outfit lookbook",
+          "interest_avg": 0,
+          "interest_max": 0,
+          "interest_latest": 0,
+          "rank": 12
+        }
+      ],
+      "related_queries": [
+        {
+          "parent_keyword": "quiet luxury",
+          "query": "best quiet luxury bags",
+          "value": "70"
+        },
+        {
+          "parent_keyword": "quiet luxury",
+          "query": "loro piana",
+          "value": "40"
+        },
+        {
+          "parent_keyword": "coquette",
+          "query": "raul's coquette classic",
+          "value": "110"
+        },
+        {
+          "parent_keyword": "coquette",
+          "query": "ugg coquette crinkle",
+          "value": "90"
+        },
+        {
+          "parent_keyword": "coquette",
+          "query": "is the 64 coquette rare in gta 6",
+          "value": "80"
+        },
+        {
+          "parent_keyword": "coquette",
+          "query": "rauls coquette",
+          "value": "40"
+        },
+        {
+          "parent_keyword": "coquette",
+          "query": "ugg women's coquette",
+          "value": "40"
+        }
+      ],
+      "monitoring_keywords": [
+        "quiet luxury",
+        "mob wife aesthetic",
+        "coquette",
+        "streetwear",
+        "vintage fashion",
+        "capsule wardrobe",
+        "thrift fashion",
+        "OOTD",
+        "seasonal outfits",
+        "Amazon fashion",
+        "Y2K fashion",
+        "outfit lookbook"
+      ]
+    },
+    "JP": {
+      "trending_fashion": [],
+      "all_trending": [
+        {
+          "rank": 1,
+          "keyword": "dazn",
+          "traffic": "200+",
+          "related_news": [
+            {
+              "title": "Sports streamer DAZN explores sale, other options, sources say",
+              "url": "https://www.reuters.com/legal/transactional/sports-streamer-dazn-explores-sale-other-options-sources-say-2026-12-23/"
+            },
+            {
+              "title": "DAZN examines sale or IPO; merger and partnership also possible",
+              "url": "https://www.dukagjini.com/en/2026/12/dazn-examines-sale-or-ipo-merger-and-partnership-also-possible/"
+            },
+            {
+              "title": "Loss-Making DAZN Faces Restructuring Pressure, Weighs Business Sale and Disney Partnership",
+              "url": "https://finance.biggo.com/news/78415d6a-3999-48c8-8f68-afa19e1d3312"
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "keyword": "ジュマンジ",
+          "traffic": "500+",
+          "related_news": [
+            {
+              "title": "ドウェイン・ジョンソンのムキムキボディーに“心配性なママ”が入って大パニック 『ジュマンジ』最新作の本編映像解禁（オリコン）",
+              "url": "https://news.yahoo.co.jp/articles/ad147dc38cd034cff310fc39ebb3bc19ed5c2135"
+            },
+            {
+              "title": "ジュマンジ／オープンワールド (2026)：映画短評",
+              "url": "https://www.cinematoday.jp/movie/T0032445/review"
+            },
+            {
+              "title": "ドウェイン・ジョンソンらが「ジュマンジ」最終章を語る ジャック・ブラック「これはお別れ公演」【会見レポート】",
+              "url": "https://eiga.com/news/20261224/10/"
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "keyword": "サム・アルトマン",
+          "traffic": "100+",
+          "related_news": [
+            {
+              "title": "アルトマン氏「AIはすでにいくつかの重要な点で人間より賢い」--「質的な変化」に危機感",
+              "url": "https://news.yahoo.co.jp/articles/1d9f8ef2029dc844944387c329bd3aa13e3898d6"
+            },
+            {
+              "title": "制御脱する懸念拡大　開発者警告、規制進まず｜四国新聞WEB朝刊",
+              "url": "https://www.shikoku-np.co.jp/dg/article.aspx?id=K2026122300000011200"
+            },
+            {
+              "title": "サム・アルトマンCEO、AIの「賢さ」に上限を設ける連邦機関の新設を提案",
+              "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004364/"
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "keyword": "宇野昌磨",
+          "traffic": "200+",
+          "related_news": []
+        },
+        {
+          "rank": 5,
+          "keyword": "武田建",
+          "traffic": "100+",
+          "related_news": []
+        },
+        {
+          "rank": 6,
+          "keyword": "ヘンリー王子",
+          "traffic": "2000+",
+          "related_news": [
+            {
+              "title": "3人の\"ロイヤルメンバー\"から「拒絶」されたため...。ヘンリー＆メーガン夫妻が王室のクリスマスに呼ばれなかった理由",
+              "url": "https://news.yahoo.co.jp/articles/3e9fa924ed4fde4cc8baa5202de4e95b3a1835b0"
+            },
+            {
+              "title": "チャールズ国王、ヘンリー王子への和解メッセージを側近に阻止された？ 初の私邸収録クリスマス演説",
+              "url": "https://www.elle.com/jp/culture/celebgossip/a74776001/king-charles-records-christmas-broadcast-highgrove-wanted-olive-branch-to-harry-261223/"
+            },
+            {
+              "title": "チャールズ国王 ヘンリー王子夫妻との和解模索も側近が反対 クリスマス演説巡り",
+              "url": "https://article.auone.jp/65f25df3-2e7f-4294-bd49-91bd0bb2800c"
+            }
+          ]
+        },
+        {
+          "rank": 7,
+          "keyword": "レインボー池田",
+          "traffic": "200+",
+          "related_news": []
+        },
+        {
+          "rank": 8,
+          "keyword": "君島 十和子",
+          "traffic": "100+",
+          "related_news": [
+            {
+              "title": "60歳・君島十和子、体型維持のために食べているもの5選を紹介 意識して摂取→20代の頃からほぼ変わらぬ体型をキープ",
+              "url": "https://news.yahoo.co.jp/articles/c92cd863d6926f47774a3617b721a9d6b9a8ea0a"
+            },
+            {
+              "title": "“すっぴんが話題” 君島十和子(60)結婚31周年を祝う家族ショットに反響「肖像画みたい!」「年々若返ってますね」",
+              "url": "https://abema.tv/video/episode/89-116_s25_p17612"
+            },
+            {
+              "title": "「こんな顔だったっけ？」君島十和子〝結婚から31年〟近影に「還暦だなんて信じられない」",
+              "url": "https://nishispo.nishinippon.co.jp/article/1068228"
+            }
+          ]
+        },
+        {
+          "rank": 9,
+          "keyword": "ルッソ兄弟",
+          "traffic": "500+",
+          "related_news": [
+            {
+              "title": "シュリ役ライト 75日鍛えたのに戦闘シーンはカットされた (2026年12月19日掲載)",
+              "url": "https://news.livedoor.com/topics/detail/33100991/"
+            },
+            {
+              "title": "『アベンジャーズ／ドゥームズデイ』謎の3人組「ラトベリアの魔女」の正体とは？俳優とキャラクターの背景を解説",
+              "url": "https://hollywoodreporter.jp/movies/235849/"
+            },
+            {
+              "title": "『アベンジャーズ／ドゥームズデイ 完全版』を監督が否定 ─ 「当初3時間45分だったが2時間半に短縮された」説も否定",
+              "url": "https://theriver.jp/avengers-doomsday-no-directors-cut/"
+            }
+          ]
+        },
+        {
+          "rank": 10,
+          "keyword": "河北新報",
+          "traffic": "200+",
+          "related_news": [
+            {
+              "title": "「取り返しのつかないことした」宮城・小野田小の教頭を懲戒免職処分 県教委（河北新報）",
+              "url": "https://news.yahoo.co.jp/articles/ec653c029ef0d0e4770ac74457a58d7b8be7fe39"
+            },
+            {
+              "title": "女性の胸を触るなどわいせつ行為 加美町の小学校教頭を懲戒免職＜宮城＞",
+              "url": "https://tver.jp/episodes/epnghhey92"
+            },
+            {
+              "title": "胸を触るなどわいせつ行為 加美町の小学校の男性教頭を懲戒免職「取り返しのつかないことを」〈宮城〉",
+              "url": "https://www.fnn.jp/articles/-/1177520"
+            }
+          ]
+        }
+      ],
+      "keyword_interest": [
+        {
+          "keyword": "ユニクロコーデ",
+          "interest_avg": 24,
+          "interest_max": 100,
+          "interest_latest": 0,
+          "rank": 1
+        },
+        {
+          "keyword": "ミニマル",
+          "interest_avg": 21,
+          "interest_max": 100,
+          "interest_latest": 0,
+          "rank": 2
+        },
+        {
+          "keyword": "骨格診断",
+          "interest_avg": 11,
+          "interest_max": 100,
+          "interest_latest": 0,
+          "rank": 3
+        },
+        {
+          "keyword": "ストリート系",
+          "interest_avg": 10,
+          "interest_max": 53,
+          "interest_latest": 0,
+          "rank": 4
+        },
+        {
+          "keyword": "GUコーデ",
+          "interest_avg": 10,
+          "interest_max": 49,
+          "interest_latest": 0,
+          "rank": 5
+        },
+        {
+          "keyword": "韓国ファッション",
+          "interest_avg": 5,
+          "interest_max": 30,
+          "interest_latest": 0,
+          "rank": 6
+        },
+        {
+          "keyword": "古着コーデ",
+          "interest_avg": 0,
+          "interest_max": 16,
+          "interest_latest": 0,
+          "rank": 7
+        },
+        {
+          "keyword": "Y2Kファッション",
+          "interest_avg": 0,
+          "interest_max": 13,
+          "interest_latest": 0,
+          "rank": 8
+        },
+        {
+          "keyword": "着回しコーデ",
+          "interest_avg": 0,
+          "interest_max": 0,
+          "interest_latest": 0,
+          "rank": 9
+        },
+        {
+          "keyword": "季節コーデ",
+          "interest_avg": 0,
+          "interest_max": 0,
+          "interest_latest": 0,
+          "rank": 10
+        },
+        {
+          "keyword": "プチプラコーデ",
+          "interest_avg": 0,
+          "interest_max": 0,
+          "interest_latest": 0,
+          "rank": 11
+        }
+      ],
+      "related_queries": [
+        {
+          "parent_keyword": "韓国ファッション",
+          "query": "韓国 ストリート 女子",
+          "value": "500"
+        },
+        {
+          "parent_keyword": "韓国ファッション",
+          "query": "musinsa",
+          "value": "400"
+        },
+        {
+          "parent_keyword": "韓国ファッション",
+          "query": "ゾゾタウン",
+          "value": "130"
+        },
+        {
+          "parent_keyword": "韓国ファッション",
+          "query": "ファッション 系統",
+          "value": "80"
+        },
+        {
+          "parent_keyword": "韓国ファッション",
+          "query": "zara",
+          "value": "60"
+        },
+        {
+          "parent_keyword": "ストリート系",
+          "query": "ストリート 系 アイコン",
+          "value": "44450"
+        },
+        {
+          "parent_keyword": "ストリート系",
+          "query": "韓国 系 ファッション",
+          "value": "60"
+        }
+      ],
+      "monitoring_keywords": [
+        "韓国ファッション",
+        "ストリート系",
+        "古着コーデ",
+        "ミニマル",
+        "Y2Kファッション",
+        "着回しコーデ",
+        "GUコーデ",
+        "ユニクロコーデ",
+        "季節コーデ",
+        "プチプラコーデ",
+        "骨格診断"
+      ]
+    }
+  },
+  "collected_at": "2026-12-24T05:12:58.166897+00:00"
+}
