@@ -2,21 +2,54 @@
   "date": "2026-12-24",
   "mode": "general",
   "compared_to": "2026-12-23",
-  "total_keywords_today": 455,
+  "total_keywords_today": 453,
   "total_keywords_yesterday": 479,
-  "data_days_available": 92,
+  "data_days_available": 91,
   "overall_confidence": "high",
   "rising": [
     {
       "keyword": "#shorts",
-      "change": "+8%",
-      "today_count": 13,
+      "change": "+25%",
+      "today_count": 15,
       "yesterday_count": 12,
       "confidence": "high",
       "platforms": [
         "youtube"
       ],
-      "sample_note": "오늘 13건, 어제 12건 기준"
+      "sample_note": "오늘 15건, 어제 12건 기준"
+    },
+    {
+      "keyword": "dance",
+      "change": "+117%",
+      "today_count": 13,
+      "yesterday_count": 6,
+      "confidence": "medium",
+      "platforms": [
+        "youtube"
+      ],
+      "sample_note": "오늘 13건, 어제 6건 기준"
+    },
+    {
+      "keyword": "trend",
+      "change": "+20%",
+      "today_count": 12,
+      "yesterday_count": 10,
+      "confidence": "high",
+      "platforms": [
+        "youtube"
+      ],
+      "sample_note": "오늘 12건, 어제 10건 기준"
+    },
+    {
+      "keyword": "#trending",
+      "change": "+67%",
+      "today_count": 10,
+      "yesterday_count": 6,
+      "confidence": "medium",
+      "platforms": [
+        "youtube"
+      ],
+      "sample_note": "오늘 10건, 어제 6건 기준"
     },
     {
       "keyword": "무스탕",
@@ -30,26 +63,15 @@
       "sample_note": "오늘 10건, 어제 9건 기준"
     },
     {
-      "keyword": "#trending",
-      "change": "+50%",
-      "today_count": 9,
-      "yesterday_count": 6,
+      "keyword": "diy",
+      "change": "+20%",
+      "today_count": 6,
+      "yesterday_count": 5,
       "confidence": "medium",
       "platforms": [
         "youtube"
       ],
-      "sample_note": "오늘 9건, 어제 6건 기준"
-    },
-    {
-      "keyword": "dance",
-      "change": "+17%",
-      "today_count": 7,
-      "yesterday_count": 6,
-      "confidence": "medium",
-      "platforms": [
-        "youtube"
-      ],
-      "sample_note": "오늘 7건, 어제 6건 기준"
+      "sample_note": "오늘 6건, 어제 5건 기준"
     },
     {
       "keyword": "여자무스탕",
@@ -74,37 +96,15 @@
       "sample_note": "오늘 5건, 어제 4건 기준"
     },
     {
-      "keyword": "cake",
-      "change": "+33%",
+      "keyword": "#dance",
+      "change": "+100%",
       "today_count": 4,
-      "yesterday_count": 3,
-      "confidence": "low",
-      "platforms": [
-        "youtube"
-      ],
-      "sample_note": "오늘 4건, 어제 3건 기준"
-    },
-    {
-      "keyword": "#39;s",
-      "change": "+50%",
-      "today_count": 3,
       "yesterday_count": 2,
       "confidence": "low",
       "platforms": [
         "youtube"
       ],
-      "sample_note": "오늘 3건, 어제 2건 기준"
-    },
-    {
-      "keyword": "vs",
-      "change": "+50%",
-      "today_count": 3,
-      "yesterday_count": 2,
-      "confidence": "low",
-      "platforms": [
-        "youtube"
-      ],
-      "sample_note": "오늘 3건, 어제 2건 기준"
+      "sample_note": "오늘 4건, 어제 2건 기준"
     },
     {
       "keyword": "allah",
@@ -118,7 +118,7 @@
       "sample_note": "오늘 3건, 어제 2건 기준"
     },
     {
-      "keyword": "today",
+      "keyword": "#diy",
       "change": "+50%",
       "today_count": 3,
       "yesterday_count": 2,
@@ -129,7 +129,7 @@
       "sample_note": "오늘 3건, 어제 2건 기준"
     },
     {
-      "keyword": "right",
+      "keyword": "down",
       "change": "NEW",
       "today_count": 2,
       "yesterday_count": 0,
@@ -140,74 +140,7 @@
       "sample_note": "오늘 2건 (신규)"
     },
     {
-      "keyword": "#viralshorts",
-      "change": "+100%",
-      "today_count": 2,
-      "yesterday_count": 1,
-      "confidence": "low",
-      "platforms": [
-        "youtube"
-      ],
-      "sample_note": "오늘 2건, 어제 1건 기준"
-    },
-    {
-      "keyword": "#prayer",
-      "change": "+100%",
-      "today_count": 2,
-      "yesterday_count": 1,
-      "confidence": "low",
-      "platforms": [
-        "youtube"
-      ],
-      "sample_note": "오늘 2건, 어제 1건 기준"
-    },
-    {
-      "keyword": "#today",
-      "change": "+100%",
-      "today_count": 2,
-      "yesterday_count": 1,
-      "confidence": "low",
-      "platforms": [
-        "youtube"
-      ],
-      "sample_note": "오늘 2건, 어제 1건 기준"
-    },
-    {
-      "keyword": "prayer",
-      "change": "+100%",
-      "today_count": 2,
-      "yesterday_count": 1,
-      "confidence": "low",
-      "platforms": [
-        "youtube"
-      ],
-      "sample_note": "오늘 2건, 어제 1건 기준"
-    },
-    {
-      "keyword": "christmas",
-      "change": "+100%",
-      "today_count": 2,
-      "yesterday_count": 1,
-      "confidence": "low",
-      "platforms": [
-        "x_twitter",
-        "youtube"
-      ],
-      "sample_note": "오늘 2건, 어제 1건 기준"
-    },
-    {
-      "keyword": "recipe",
-      "change": "+100%",
-      "today_count": 2,
-      "yesterday_count": 1,
-      "confidence": "low",
-      "platforms": [
-        "youtube"
-      ],
-      "sample_note": "오늘 2건, 어제 1건 기준"
-    },
-    {
-      "keyword": "mathri",
+      "keyword": "독감",
       "change": "NEW",
       "today_count": 2,
       "yesterday_count": 0,
@@ -218,31 +151,97 @@
       "sample_note": "오늘 2건 (신규)"
     },
     {
-      "keyword": "올리비아로렌",
-      "change": "+100%",
+      "keyword": "#cover",
+      "change": "NEW",
       "today_count": 2,
-      "yesterday_count": 1,
+      "yesterday_count": 0,
       "confidence": "low",
       "platforms": [
-        "naver"
+        "youtube"
       ],
-      "sample_note": "오늘 2건, 어제 1건 기준"
+      "sample_note": "오늘 2건 (신규)"
+    },
+    {
+      "keyword": "#short",
+      "change": "NEW",
+      "today_count": 2,
+      "yesterday_count": 0,
+      "confidence": "low",
+      "platforms": [
+        "youtube"
+      ],
+      "sample_note": "오늘 2건 (신규)"
+    },
+    {
+      "keyword": "#boomclap",
+      "change": "NEW",
+      "today_count": 2,
+      "yesterday_count": 0,
+      "confidence": "low",
+      "platforms": [
+        "youtube"
+      ],
+      "sample_note": "오늘 2건 (신규)"
+    },
+    {
+      "keyword": "boom",
+      "change": "NEW",
+      "today_count": 2,
+      "yesterday_count": 0,
+      "confidence": "low",
+      "platforms": [
+        "youtube"
+      ],
+      "sample_note": "오늘 2건 (신규)"
+    },
+    {
+      "keyword": "clap",
+      "change": "NEW",
+      "today_count": 2,
+      "yesterday_count": 0,
+      "confidence": "low",
+      "platforms": [
+        "youtube"
+      ],
+      "sample_note": "오늘 2건 (신규)"
+    },
+    {
+      "keyword": "cover",
+      "change": "NEW",
+      "today_count": 2,
+      "yesterday_count": 0,
+      "confidence": "low",
+      "platforms": [
+        "youtube"
+      ],
+      "sample_note": "오늘 2건 (신규)"
+    },
+    {
+      "keyword": "boomclap",
+      "change": "NEW",
+      "today_count": 2,
+      "yesterday_count": 0,
+      "confidence": "low",
+      "platforms": [
+        "youtube"
+      ],
+      "sample_note": "오늘 2건 (신규)"
     }
   ],
   "declining": [
+    {
+      "keyword": "#viral",
+      "change": "-13%",
+      "today_count": 13,
+      "yesterday_count": 15,
+      "confidence": "high"
+    },
     {
       "keyword": "하프코트",
       "change": "-17%",
       "today_count": 5,
       "yesterday_count": 6,
       "confidence": "medium"
-    },
-    {
-      "keyword": "diy",
-      "change": "-20%",
-      "today_count": 4,
-      "yesterday_count": 5,
-      "confidence": "low"
     },
     {
       "keyword": "#comedy",
@@ -253,15 +252,15 @@
     },
     {
       "keyword": "#trend",
-      "change": "-50%",
-      "today_count": 2,
+      "change": "-25%",
+      "today_count": 3,
       "yesterday_count": 4,
       "confidence": "low"
     },
     {
       "keyword": "challenge",
-      "change": "-50%",
-      "today_count": 2,
+      "change": "-25%",
+      "today_count": 3,
       "yesterday_count": 4,
       "confidence": "low"
     },
@@ -288,8 +287,8 @@
     },
     {
       "keyword": "funny",
-      "change": "-50%",
-      "today_count": 2,
+      "change": "-25%",
+      "today_count": 3,
       "yesterday_count": 4,
       "confidence": "low"
     },
@@ -302,18 +301,17 @@
     }
   ],
   "new_entries": [
-    "right"
+    "down",
+    "독감",
+    "#cover",
+    "#short",
+    "#boomclap",
+    "boom",
+    "clap",
+    "cover",
+    "boomclap"
   ],
   "cross_platform_hot": [
-    {
-      "keyword": "니트",
-      "platform_count": 2,
-      "platforms": [
-        "naver",
-        "youtube"
-      ],
-      "total_count": 2
-    },
     {
       "keyword": "christmas",
       "platform_count": 2,

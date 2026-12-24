@@ -8,14 +8,9 @@
   "confidence": "high",
   "top_rising": [
     {
-      "keyword": "fashion",
-      "growth": "+6%",
-      "total_mentions": 137
-    },
-    {
       "keyword": "outfit",
-      "growth": "+67%",
-      "total_mentions": 79
+      "growth": "+89%",
+      "total_mentions": 81
     },
     {
       "keyword": "무스탕",
@@ -24,24 +19,21 @@
     },
     {
       "keyword": "ootd",
-      "growth": "+60%",
-      "total_mentions": 53
+      "growth": "+80%",
+      "total_mentions": 54
     },
     {
       "keyword": "#fashion",
-      "growth": "+12%",
-      "total_mentions": 52
+      "growth": "+25%",
+      "total_mentions": 53
+    },
+    {
+      "keyword": "#ootd",
+      "growth": "+80%",
+      "total_mentions": 49
     }
   ],
   "most_cross_platform": [
-    {
-      "keyword": "니트",
-      "platforms": [
-        "naver",
-        "youtube"
-      ],
-      "count": 2
-    },
     {
       "keyword": "christmas",
       "platforms": [
@@ -60,6 +52,14 @@
     },
     {
       "keyword": "원피스",
+      "platforms": [
+        "naver",
+        "youtube"
+      ],
+      "count": 2
+    },
+    {
+      "keyword": "니트",
       "platforms": [
         "naver",
         "youtube"
