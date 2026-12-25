@@ -1,36 +1,36 @@
 {
   "mode": "general",
   "week_range": {
-    "from": "2026-12-18",
-    "to": "2026-12-24"
+    "from": "2026-12-19",
+    "to": "2026-12-25"
   },
   "days_analyzed": 7,
   "confidence": "high",
   "top_rising": [
     {
-      "keyword": "trend",
-      "growth": "+9%",
-      "total_mentions": 75
+      "keyword": "#shorts",
+      "growth": "+7%",
+      "total_mentions": 94
     },
     {
-      "keyword": "무스탕",
-      "growth": "+67%",
-      "total_mentions": 56
+      "keyword": "trend",
+      "growth": "+40%",
+      "total_mentions": 78
     },
     {
       "keyword": "dance",
-      "growth": "+160%",
-      "total_mentions": 51
+      "growth": "+133%",
+      "total_mentions": 60
+    },
+    {
+      "keyword": "무스탕",
+      "growth": "+29%",
+      "total_mentions": 59
     },
     {
       "keyword": "#trending",
-      "growth": "+25%",
-      "total_mentions": 51
-    },
-    {
-      "keyword": "버버리패딩",
-      "growth": "+75%",
-      "total_mentions": 42
+      "growth": "+67%",
+      "total_mentions": 53
     }
   ],
   "most_cross_platform": [
@@ -70,8 +70,8 @@
   "naver_shopping_hot": [
     "경량패딩",
     "퍼자켓",
-    "몽클레어패딩",
     "에르노패딩",
+    "몽클레어패딩",
     "막스마라패딩"
   ],
   "top_keywords_overall": [
@@ -79,11 +79,11 @@
     "#shorts",
     "경량패딩",
     "퍼자켓",
-    "몽클레어패딩",
     "에르노패딩",
+    "몽클레어패딩",
     "막스마라패딩",
     "trend",
-    "무스탕",
-    "dance"
+    "dance",
+    "무스탕"
   ]
 }

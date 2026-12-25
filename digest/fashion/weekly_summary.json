@@ -1,36 +1,36 @@
 {
   "mode": "fashion",
   "week_range": {
-    "from": "2026-12-18",
-    "to": "2026-12-24"
+    "from": "2026-12-19",
+    "to": "2026-12-25"
   },
   "days_analyzed": 7,
   "confidence": "high",
   "top_rising": [
     {
       "keyword": "outfit",
-      "growth": "+89%",
-      "total_mentions": 81
+      "growth": "+60%",
+      "total_mentions": 88
     },
     {
       "keyword": "무스탕",
-      "growth": "+67%",
-      "total_mentions": 56
+      "growth": "+29%",
+      "total_mentions": 59
     },
     {
       "keyword": "ootd",
       "growth": "+80%",
-      "total_mentions": 54
+      "total_mentions": 58
     },
     {
       "keyword": "#fashion",
-      "growth": "+25%",
-      "total_mentions": 53
+      "growth": "+67%",
+      "total_mentions": 55
     },
     {
       "keyword": "#ootd",
-      "growth": "+80%",
-      "total_mentions": 49
+      "growth": "+125%",
+      "total_mentions": 53
     }
   ],
   "most_cross_platform": [
@@ -78,20 +78,20 @@
   "naver_shopping_hot": [
     "경량패딩",
     "퍼자켓",
-    "몽클레어패딩",
     "에르노패딩",
+    "몽클레어패딩",
     "막스마라패딩"
   ],
   "top_keywords_overall": [
     "fashion",
+    "outfit",
     "퍼자켓",
     "경량패딩",
-    "몽클레어패딩",
     "에르노패딩",
+    "몽클레어패딩",
     "막스마라패딩",
-    "outfit",
-    "#shorts",
     "무스탕",
-    "ootd"
+    "ootd",
+    "#shorts"
   ]
 }

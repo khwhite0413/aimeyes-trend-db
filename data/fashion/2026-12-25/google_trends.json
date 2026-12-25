@@ -1,0 +1,917 @@
+{
+  "platform": "google_trends",
+  "mode": "fashion",
+  "countries": {
+    "KR": {
+      "trending_fashion": [],
+      "all_trending": [
+        {
+          "rank": 1,
+          "keyword": "김민",
+          "traffic": "500+",
+          "related_news": [
+            {
+              "title": "제야의 종 타종 행사에 배우 김민·사패산 시민 영웅 참여",
+              "url": "https://imnews.imbc.com/news/2026/society/article/10002937_36918.html"
+            },
+            {
+              "title": "[잇슈 컬처] 김민·정준호·김우진, 보신각 ‘제야의 종’ 울린다",
+              "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8748125"
+            },
+            {
+              "title": "터널서 불 끈 의용소방대, 400억 기부 병원 이사장…‘제야의 종’ 친다",
+              "url": "https://www.donga.com/news/Society/article/all/20261224/135262078/1"
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "keyword": "덤프 트럭",
+          "traffic": "500+",
+          "related_news": [
+            {
+              "title": "안산 아파트공사장서 하역작업하던 트럭운전자 자재에 깔려 사망",
+              "url": "https://www.yna.co.kr/view/AKR20261224159500061"
+            },
+            {
+              "title": "안산 아파트 공사장에서 자재에 깔린 60대 남성 사망",
+              "url": "https://imnews.imbc.com/news/2026/society/article/10003027_36918.html"
+            },
+            {
+              "title": "안전관리 ‘우수’ 평가받은 GS건설, 8일 만에 현장 사망사고",
+              "url": "https://www.greened.kr/news/articleView.html?idxno=358666"
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "keyword": "이재호",
+          "traffic": "100+",
+          "related_news": [
+            {
+              "title": "인천경찰청, 이재호 연수구청장 ‘수의계약 청탁 의혹’ 수사 착수",
+              "url": "https://news.kbs.co.kr/news/view.do?ncd=8747513"
+            },
+            {
+              "title": "짝사랑",
+              "url": "https://www.kodominnews.com/news/articleView.html?idxno=87859"
+            },
+            {
+              "title": "연수구청장 수의계약 특혜 의혹…수사 촉구 결의안 6대 8로 부결 [자치의정브리핑 쇼츠]",
+              "url": "https://www.jachiuijeong.co.kr/ko-kr/articles/9344"
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "keyword": "코엑스",
+          "traffic": "100+",
+          "related_news": [
+            {
+              "title": "주류 침체 장기화에…온라인 접점 넓히는 전통주업체들",
+              "url": "https://it.chosun.com/news/articleView.html?idxno=3000000004144"
+            },
+            {
+              "title": "술 덜 마시는 시대, 전통주는 어디에 있나",
+              "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003296453"
+            },
+            {
+              "title": "회식 줄고 취향 소비 확산…달라진 연말 주류 시장",
+              "url": "https://m.dailian.co.kr/news/view/1730230/"
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "keyword": "광화문 크리스마스 마켓",
+          "traffic": "100+",
+          "related_news": [
+            {
+              "title": "서울 도심 곳곳 크리스마스 축제…대형트리·빛초롱·산타마을",
+              "url": "https://www.yna.co.kr/view/AKR20261224055500004"
+            },
+            {
+              "title": "서울 곳곳 성탄절 맞이 행사…뚝섬·광화문에 성탄 마켓",
+              "url": "https://news.kbs.co.kr/news/view.do?ncd=8747420"
+            },
+            {
+              "title": "222m 외벽에 리본이 풀렸다…한 해의 마지막은 '서울라이트DDP'와 함께",
+              "url": "https://mediahub.seoul.go.kr/archives/2020428"
+            }
+          ]
+        },
+        {
+          "rank": 6,
+          "keyword": "영화",
+          "traffic": "500+",
+          "related_news": [
+            {
+              "title": "차인표, 24년차 윤경호에 \"신인인 줄\"…'무례' 갑론을박 [Oh!쎈 이슈]",
+              "url": "https://www.chosun.com/entertainments/broadcast/2026/12/25/GU4GGYRTGA4WENRSHBSTQOBZME/"
+            },
+            {
+              "title": "황정민·염정아 vs 해리 포터…크리스마스 OTT 대전 [양추리]",
+              "url": "https://www.mk.co.kr/news/hot-issues/12241552"
+            },
+            {
+              "title": "[TF리뷰] '크로스2', 속편도 비껴가지 못한 '넷플릭스 코미디 잔혹사' - 연예 | 기사",
+              "url": "https://news.tf.co.kr/read/entertain/2405059.htm"
+            }
+          ]
+        },
+        {
+          "rank": 7,
+          "keyword": "티맵",
+          "traffic": "100+",
+          "related_news": [
+            {
+              "title": "골드만삭스, 티맵모빌리티 경영권 인수…10년 만에 韓 바이아웃 성사",
+              "url": "https://www.investchosun.com/site/data/html_dir/2026/12/24/2026122480151.html"
+            },
+            {
+              "title": "골드만삭스, 티맵모빌리티 6천억원에 경영권 인수…SK스퀘어 2대주주로",
+              "url": "https://www.jemin.com/news/articleView.html?idxno=855123"
+            },
+            {
+              "title": "[유미의 시선] 6000억 확보한 SK스퀘어, AI 반도체 소부장 사냥 본격화",
+              "url": "https://v.daum.net/v/UqLeK46bQs"
+            }
+          ]
+        },
+        {
+          "rank": 8,
+          "keyword": "달성군",
+          "traffic": "1000+",
+          "related_news": [
+            {
+              "title": "대구시민단체 \"2차 공공기관 이전, 지역과 실질적 상생해야\"",
+              "url": "https://www.yna.co.kr/view/AKR20261224118300053"
+            },
+            {
+              "title": "대구 달성군, 새마을금고중앙회 등 공공기관 4곳 유치 추진",
+              "url": "https://stock.mk.co.kr/news/view/1223564"
+            },
+            {
+              "title": "\"사람 좀 더 들온다고 뭐 바뀌겠습니꺼\" 공공기관 2차 이전, 시큰둥한 지역 민심 [르포]",
+              "url": "https://www.hankookilbo.com/news/article/A2026122413060003223"
+            }
+          ]
+        },
+        {
+          "rank": 9,
+          "keyword": "교사",
+          "traffic": "200+",
+          "related_news": [
+            {
+              "title": "교사 42% \"교육활동 침해 경험\"…피해 교사 8%만 교권보호위로",
+              "url": "https://www.yna.co.kr/view/AKR20261224058100530"
+            },
+            {
+              "title": "교사 42% “악성민원 등 피해 경험”…절반이상이 보복성 신고 두려워 무대응",
+              "url": "https://www.donga.com/news/Society/article/all/20261224/135262080/1"
+            },
+            {
+              "title": "[김용성의 한라시론] 교권 보호, 교사 개인 역량 아닌 ‘시스템’으로 지원해야",
+              "url": "https://m.ihalla.com/article.php?aid=1798048800794342099"
+            }
+          ]
+        },
+        {
+          "rank": 10,
+          "keyword": "안동시",
+          "traffic": "100+",
+          "related_news": [
+            {
+              "title": "안동시, 인사발표",
+              "url": "https://www.dailydgnews.com/news/article.html?no=273661"
+            },
+            {
+              "title": "[인사] 상주시의회 2027년 상반기 인사 심의 결과",
+              "url": "https://www.ktnnews.co.kr/135562"
+            },
+            {
+              "title": "연수구, 통합돌봄 첫해 512명 지원…서비스 1,853건 연계",
+              "url": "https://www.newstown.co.kr/news/articleView.html?idxno=726724"
+            }
+          ]
+        }
+      ],
+      "keyword_interest": [
+        {
+          "keyword": "무신사",
+          "interest_avg": 65,
+          "interest_max": 100,
+          "interest_latest": 52,
+          "rank": 1
+        },
+        {
+          "keyword": "지그재그",
+          "interest_avg": 5,
+          "interest_max": 19,
+          "interest_latest": 0,
+          "rank": 2
+        },
+        {
+          "keyword": "OOTD",
+          "interest_avg": 0,
+          "interest_max": 9,
+          "interest_latest": 0,
+          "rank": 3
+        },
+        {
+          "keyword": "데일리룩",
+          "interest_avg": 0,
+          "interest_max": 0,
+          "interest_latest": 0,
+          "rank": 4
+        },
+        {
+          "keyword": "계절코디",
+          "interest_avg": 0,
+          "interest_max": 0,
+          "interest_latest": 0,
+          "rank": 5
+        }
+      ],
+      "related_queries": [],
+      "monitoring_keywords": [
+        "Y2K패션",
+        "미니멀코어",
+        "레이어링",
+        "스트릿패션",
+        "빈티지코디",
+        "OOTD",
+        "무신사",
+        "지그재그",
+        "데일리룩",
+        "계절코디",
+        "패션하울",
+        "코디룩북",
+        "뉴트럴톤",
+        "콜라주레이어링"
+      ]
+    },
+    "US": {
+      "trending_fashion": [],
+      "all_trending": [
+        {
+          "rank": 1,
+          "keyword": "marshawn lynch",
+          "traffic": "500+",
+          "related_news": [
+            {
+              "title": "James Cook shuts down questions about Bills controversy in a hurry",
+              "url": "https://www.syracuse.com/buffalo-bills/2026/12/buffalo-bills-james-cook-addresses-frustration-rumors-involving-josh-allen-and-joe-brady.html"
+            },
+            {
+              "title": "James Cook III can set record for consecutive games with rushing TD",
+              "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/james-cook-iii-can-set-record-for-consecutive-games-with-rushing-td"
+            },
+            {
+              "title": "Marshawn Lynch Goes on NSFW Rant About Bills HC Joe Brady Amid James Cook Drama",
+              "url": "https://sports.yahoo.com/nfl/articles/marshawn-lynch-goes-nsfw-rant-220033393.html"
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "keyword": "nfl standings eagles",
+          "traffic": "20000+",
+          "related_news": [
+            {
+              "title": "What awaits Nick Sirianni after most tumultuous season under his watch?",
+              "url": "https://www.espn.com/nfl/story/_/id/50857703/eagles-coach-nick-sirianni-most-tumultuous-season-2026"
+            },
+            {
+              "title": "Palmer: Hurts likely starts for Eagles in 2027",
+              "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-24/palmer-hurts-likely-starts-for-eagles-in-2027"
+            },
+            {
+              "title": "Whether Nick Sirianni deserves to be fired from Eagles is a different question than whether he will be",
+              "url": "https://sports.yahoo.com/nfl/article/whether-nick-sirianni-deserves-to-be-fired-from-eagles-is-a-different-question-than-whether-he-will-be-190606143.html"
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "keyword": "texans nfl standings",
+          "traffic": "10000+",
+          "related_news": [
+            {
+              "title": "NFL Week 16 uniforms: Bears debut Rivalries, Vikings rock 'Winter Warrior' look",
+              "url": "https://www.espn.com/nfl/story/_/id/50860890/nfl-week-16-uniforms"
+            },
+            {
+              "title": "Chicago Bears' new uniforms to make on-field debut Christmas Day",
+              "url": "https://www.nbcchicago.com/news/local/chicago-bears-new-uniforms-to-make-on-field-debut-christmas-day/4031722/"
+            },
+            {
+              "title": "Chicago Bears Christmas Uniforms Today: Rivalry Jerseys vs. Packers",
+              "url": "https://news.sportslogos.net/2026/12/24/chicago-bears-debuting-nike-rivalries-uniforms-against-green-bay-packers-on-christmas/football/"
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "keyword": "nfl draft order",
+          "traffic": "2000+",
+          "related_news": [
+            {
+              "title": "2027 NFL mock draft 3.0: 3 QBs land in top 5, including Arch Manning with the Saints",
+              "url": "https://sports.yahoo.com/nfl/article/2027-nfl-mock-draft-30-3-qbs-land-in-top-5-including-arch-manning-with-the-saints-053632866.html"
+            },
+            {
+              "title": "2027 NFL Draft: Quarterback Rankings",
+              "url": "https://www.pff.com/news/2027-nfl-draft-quarterback-rankings"
+            },
+            {
+              "title": "NFL Draft 2027: mejores jugadores disponibles por posición",
+              "url": "https://espndeportes.espn.com/futbol-americano/nota/_/id/17648717/nfl-draft-2027-mejores-jugadores-disponibles-posicion"
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "keyword": "pope leo",
+          "traffic": "200+",
+          "related_news": [
+            {
+              "title": "Pope Leo, on Christmas Eve, appeals for unity in 'complicated' world",
+              "url": "https://www.reuters.com/world/pope-leo-christmas-eve-appeals-unity-complicated-world-2026-12-24/"
+            },
+            {
+              "title": "Pope Calls for Peace During Christmas Eve Mass",
+              "url": "https://www.nytimes.com/2026/12/24/world/europe/pope-leo-christmas-eve-mass.html"
+            },
+            {
+              "title": "At Christmas, Pope Leo leans into pro-human message",
+              "url": "https://www.ncronline.org/christmas-pope-leo-leans-pro-human-message"
+            }
+          ]
+        },
+        {
+          "rank": 6,
+          "keyword": "billie jean king",
+          "traffic": "200+",
+          "related_news": [
+            {
+              "title": "U.S. to host Billie Jean King Cup final 8 starting in 2027",
+              "url": "https://www.espn.com/tennis/story/_/id/50848146/us-host-billie-jean-king-cup-final-8-starting-2027"
+            },
+            {
+              "title": "Women’s tennis’ Billie Jean King Cup moves to U.S., ending China deal a year early - The Athletic",
+              "url": "https://www.nytimes.com/athletic/7880525/2026/12/21/tennis-billie-jean-king-cup-us-china-deal/"
+            },
+            {
+              "title": "Billie Jean King Cup Finals 2027: United States to host event from next year",
+              "url": "https://www.bbc.com/sport/tennis/articles/c6877g28vw4qo"
+            }
+          ]
+        },
+        {
+          "rank": 7,
+          "keyword": "devin ratray",
+          "traffic": "200+",
+          "related_news": [
+            {
+              "title": "Devin Ratray Shares Nostalgic 'Home Alone' Photo Honoring Late Co-Stars O'Hara and Heard",
+              "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/devin-ratray-shares-nostalgic-home-162911236.html"
+            },
+            {
+              "title": "Devin Ratray Shares Nostalgic 'Home Alone' Photo Honoring Late Co-Stars O'Hara and Heard",
+              "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/devin-ratray-shares-nostalgic-home-162911236.html"
+            },
+            {
+              "title": "Home Alone's Devin Ratray, 49, looks completely different after franchise return admission",
+              "url": "https://www.themirror.com/entertainment/celebrity-news/gallery/home-alones-devin-ratray-49-2133478?service=responsive&pageNumber=2"
+            }
+          ]
+        },
+        {
+          "rank": 8,
+          "keyword": "newsom chiquita canyon state emergency",
+          "traffic": "2000+",
+          "related_news": [
+            {
+              "title": "Gov. Newsom declares state of emergency in response to Chiquita Canyon Landfill explosion",
+              "url": "https://abc7.com/story/gov-gavin-newsom-declares-state-emergency-response-chiquita-canyon-landfill-explosion/20194178/"
+            },
+            {
+              "title": "Emergency declared at smoldering Chiquita Canyon landfill outside L.A.",
+              "url": "https://www.latimes.com/environment/story/2026-12-24/newsom-declares-state-of-emergency-at-la-countys-smoldering-landfill"
+            },
+            {
+              "title": "Judge denies more free hotel time for residents near Chiquita landfill",
+              "url": "https://www.dailynews.com/2026/12/23/judge-denies-more-free-hotel-time-for-residents-near-chiquita-landfill/"
+            }
+          ]
+        },
+        {
+          "rank": 9,
+          "keyword": "will anderson jr.",
+          "traffic": "2000+",
+          "related_news": [
+            {
+              "title": "Big numbers, big performances and a chance at Pro Bowl honors",
+              "url": "https://www.houstontexans.com/news/texans-pro-bowl-vote-2027-anderson-stroud-fairbairn"
+            },
+            {
+              "title": "Cold weather, bold fashion: Will Anderson Jr. leads NFL Week 16 arrivals",
+              "url": "https://www.espn.com/nfl/story/_/id/50875482/nfl-fashion-arrivals-week-16"
+            },
+            {
+              "title": "Houston Texans edge rusher Will Anderson Jr. is finding joy in giving this holiday season",
+              "url": "https://www.sfchronicle.com/sports/article/houston-texans-edge-rusher-will-anderson-jr-is-22586297.php"
+            }
+          ]
+        },
+        {
+          "rank": 10,
+          "keyword": "tom brady",
+          "traffic": "500+",
+          "related_news": [
+            {
+              "title": "Tom Brady’s 3 Lookalike Kids Nearly Towered Over Him in Matching Christmas Pajamas",
+              "url": "https://www.instyle.com/tom-brady-3-kids-coordinated-christmas-pajamas-12352267"
+            },
+            {
+              "title": "Tom Brady Mixes Work with Skiing in New Christmas Eve Photos: ‘Powder and Production Meetings’",
+              "url": "https://people.com/tom-brady-mixes-work-with-skiing-new-christmas-eve-photos-12413992"
+            },
+            {
+              "title": "‘Does That Not Make Sense?’ — Super Bowl Champion Pinpoints AFC Team Where Bill Belichick Might Find a Tom Brady-Esque Situation",
+              "url": "https://sports.yahoo.com/nfl/articles/does-not-sense-super-bowl-030455377.html"
+            }
+          ]
+        }
+      ],
+      "keyword_interest": [
+        {
+          "keyword": "coquette",
+          "interest_avg": 50,
+          "interest_max": 100,
+          "interest_latest": 53,
+          "rank": 1
+        },
+        {
+          "keyword": "streetwear",
+          "interest_avg": 40,
+          "interest_max": 86,
+          "interest_latest": 40,
+          "rank": 2
+        },
+        {
+          "keyword": "OOTD",
+          "interest_avg": 25,
+          "interest_max": 56,
+          "interest_latest": 23,
+          "rank": 3
+        },
+        {
+          "keyword": "Amazon fashion",
+          "interest_avg": 22,
+          "interest_max": 100,
+          "interest_latest": 37,
+          "rank": 4
+        },
+        {
+          "keyword": "Y2K fashion",
+          "interest_avg": 12,
+          "interest_max": 100,
+          "interest_latest": 0,
+          "rank": 5
+        },
+        {
+          "keyword": "capsule wardrobe",
+          "interest_avg": 11,
+          "interest_max": 82,
+          "interest_latest": 31,
+          "rank": 6
+        },
+        {
+          "keyword": "vintage fashion",
+          "interest_avg": 3,
+          "interest_max": 16,
+          "interest_latest": 6,
+          "rank": 7
+        },
+        {
+          "keyword": "quiet luxury",
+          "interest_avg": 2,
+          "interest_max": 21,
+          "interest_latest": 8,
+          "rank": 8
+        },
+        {
+          "keyword": "mob wife aesthetic",
+          "interest_avg": 0,
+          "interest_max": 0,
+          "interest_latest": 0,
+          "rank": 9
+        },
+        {
+          "keyword": "thrift fashion",
+          "interest_avg": 0,
+          "interest_max": 35,
+          "interest_latest": 0,
+          "rank": 10
+        },
+        {
+          "keyword": "seasonal outfits",
+          "interest_avg": 0,
+          "interest_max": 0,
+          "interest_latest": 0,
+          "rank": 11
+        },
+        {
+          "keyword": "outfit lookbook",
+          "interest_avg": 0,
+          "interest_max": 0,
+          "interest_latest": 0,
+          "rank": 12
+        }
+      ],
+      "related_queries": [
+        {
+          "parent_keyword": "quiet luxury",
+          "query": "demellier bag",
+          "value": "300"
+        },
+        {
+          "parent_keyword": "quiet luxury",
+          "query": "quiet luxury aesthetic",
+          "value": "70"
+        },
+        {
+          "parent_keyword": "coquette",
+          "query": "ugg coquette crinkle",
+          "value": "130"
+        },
+        {
+          "parent_keyword": "coquette",
+          "query": "is the 64 coquette rare in gta 6",
+          "value": "60"
+        },
+        {
+          "parent_keyword": "coquette",
+          "query": "ugg women's coquette",
+          "value": "60"
+        },
+        {
+          "parent_keyword": "coquette",
+          "query": "coquette makeup",
+          "value": "50"
+        },
+        {
+          "parent_keyword": "coquette",
+          "query": "coquette outfits",
+          "value": "40"
+        }
+      ],
+      "monitoring_keywords": [
+        "quiet luxury",
+        "mob wife aesthetic",
+        "coquette",
+        "streetwear",
+        "vintage fashion",
+        "capsule wardrobe",
+        "thrift fashion",
+        "OOTD",
+        "seasonal outfits",
+        "Amazon fashion",
+        "Y2K fashion",
+        "outfit lookbook"
+      ]
+    },
+    "JP": {
+      "trending_fashion": [],
+      "all_trending": [
+        {
+          "rank": 1,
+          "keyword": "マイナポータル 情報漏洩",
+          "traffic": "500+",
+          "related_news": [
+            {
+              "title": "マイナポータルに不正アクセス サービス一部停止で影響大 困る利用者 見通し立たず",
+              "url": "https://news.tv-asahi.co.jp/news_economy/articles/900207285.html"
+            },
+            {
+              "title": "入園再申請呼びかけ 18・19日オンライン手続き保護者に 那覇 マイナポータル影響",
+              "url": "https://www.okinawatimes.co.jp/articles/-/1995556"
+            },
+            {
+              "title": "社会保険の電子申請ができない場合はどうする？日本年金機構がe-Govを利用した代替方法を案内",
+              "url": "https://sogyotecho.jp/news/20261224nenkin/"
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "keyword": "本田風智",
+          "traffic": "100+",
+          "related_news": [
+            {
+              "title": "【TOP】 本田風智選手 京都サンガF.C. より期限付き移籍加入のお知らせ",
+              "url": "https://tochigi-city.com/new/2026/12/25/honda-fuchi/"
+            },
+            {
+              "title": "本田風智選手 栃木シティへ期限付き移籍のお知らせ",
+              "url": "https://www.sanga-fc.jp/news/detail/22257"
+            },
+            {
+              "title": "【移籍情報】栃木シティが京都から本田風智を期限付き移籍で獲得！ 今季はJ1で6試合に出場 | Jリーグ（DAZN News）",
+              "url": "https://news.yahoo.co.jp/articles/43e6cffe35288318ded4d07ef1b734bac2b2eecc"
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "keyword": "中部電力",
+          "traffic": "100+",
+          "related_news": [
+            {
+              "title": "中部電社長、役員人事で午後に臨時記者会見（共同通信）",
+              "url": "https://news.yahoo.co.jp/articles/82db1ace67e92d1ffb7f9c5979d7559927207eb5"
+            },
+            {
+              "title": "中部電、役員人事で会見",
+              "url": "https://www.fukuishimbun.co.jp/articles/-/2781548"
+            },
+            {
+              "title": "中部電、役員人事で会見",
+              "url": "https://www.chugoku-np.co.jp/articles/-/945533"
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "keyword": "シウマイ弁当",
+          "traffic": "200+",
+          "related_news": [
+            {
+              "title": "崎陽軒 シウマイ弁当値上げへ",
+              "url": "https://news.yahoo.co.jp/pickup/6607551"
+            },
+            {
+              "title": "「シウマイ弁当」１２１０円に 崎陽軒、２７年２月に１２４品値上げへ",
+              "url": "https://www.kanaloco.jp/news/economy/article-1331983.html"
+            },
+            {
+              "title": "「シウマイ弁当」が1210円に…崎陽軒、124品目の値上げ実施へ (2026年12月25日掲載)",
+              "url": "https://news.livedoor.com/topics/detail/33153088/"
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "keyword": "ホームレス",
+          "traffic": "100+",
+          "related_news": [
+            {
+              "title": "深刻「見えないホームレス」問題",
+              "url": "https://news.yahoo.co.jp/pickup/6607546"
+            },
+            {
+              "title": "見えない貧困、支援の手は 路上生活者「最少」、増える「一歩手前」の人々",
+              "url": "https://www.asahi.com/articles/DA3S16614552.html"
+            },
+            {
+              "title": "ネカフェに暮らし生活保護を受けても7度「飛んだ」…「見えないホームレス」だった29歳男性の現在地（AERA DIGITAL）",
+              "url": "https://topics.smt.docomo.ne.jp/article/dot/nation/dot-300177?page=2"
+            }
+          ]
+        },
+        {
+          "rank": 6,
+          "keyword": "丸亀製麺 カツ丼",
+          "traffic": "5000+",
+          "related_news": [
+            {
+              "title": "「カツ丼を知らないの？」と怒りの投稿、『丸亀製麺』で“丸こげカツ丼”提供、運営が認めた「品質基準を満たすものでは…」",
+              "url": "https://news.yahoo.co.jp/articles/3a759b8b3f1e19277ce023a0eedc4688f135855c"
+            },
+            {
+              "title": "『丸亀製麺』で相次いた「焦げたカツ丼」「洗剤付きの器具で調理」と外国人従業員の関連を疑うSNS指摘、運営会社は「品質基準を満たすものではない」",
+              "url": "https://www.jprime.jp/articles/photo/45458"
+            },
+            {
+              "title": "丸亀製麺店舗で「丸焦げのカツ丼」SNS拡散 運営会社が見解「品質基準は…」 (2026年12月25日掲載)",
+              "url": "https://news.livedoor.com/topics/detail/33150639/"
+            }
+          ]
+        },
+        {
+          "rank": 7,
+          "keyword": "龍啓之助",
+          "traffic": "5000+",
+          "related_news": [
+            {
+              "title": "真相・ニュースの現場から：汚職に問われた医者一族の星 「高貴に恭しく」と説いた裏で",
+              "url": "https://mainichi.jp/articles/20261222/k00/00m/040/273000c"
+            },
+            {
+              "title": "福島県立医大の元教授、収賄容疑で書類送検…付属病院で使う「人工関節」選定の見返りに現金１４００万円受け取った疑い",
+              "url": "https://www.yomiuri.co.jp/national/incident/20261225-GYT1T00097/"
+            },
+            {
+              "title": "手術で使用の見返りに現金受け取りか、52歳男と67歳男を書類送検（福島民友新聞）",
+              "url": "https://news.yahoo.co.jp/articles/b703eb6af840cf09b42e053d1bb0f602b6f5aa59"
+            }
+          ]
+        },
+        {
+          "rank": 8,
+          "keyword": "フラット35",
+          "traffic": "500+",
+          "related_news": [
+            {
+              "title": "利上げ 若者の住宅ローン事情変化",
+              "url": "https://news.yahoo.co.jp/pickup/6607547"
+            },
+            {
+              "title": "【速報】フラット35金利引き下げ最大1.5％に",
+              "url": "https://www.47news.jp/15432151.html"
+            },
+            {
+              "title": "フラット35金利引き下げ 低金利の10年固定型も提供 住宅ローン対策パッケージ",
+              "url": "https://www.sankei.com/article/20261225-FM5V7A26GZJSBFYRNM6KPFTMZE/?outputType=asynd"
+            }
+          ]
+        },
+        {
+          "rank": 9,
+          "keyword": "羽鳥 慎一",
+          "traffic": "2000+",
+          "related_news": [
+            {
+              "title": "長嶋一茂、きょう生放送『モーニングショー』を欠席 羽鳥慎一アナが冒頭で報告（オリコン）",
+              "url": "https://news.yahoo.co.jp/articles/c7a7fe5a9de7265d56c4402610c53b5d54aea611"
+            },
+            {
+              "title": "長嶋一茂が「モーニングショー」を欠席　理由説明なし",
+              "url": "https://topics.smt.docomo.ne.jp/article/sanspo/entertainment/sanspo-_entertainment_geino_3DMNHXPOR5AKHNXG56TWDRLCWI"
+            },
+            {
+              "title": "長嶋一茂が「モーニングショー」欠席　MC羽鳥慎一が報告　理由は説明されず",
+              "url": "https://www.nikkansports.com/entertainment/news/202612250000202.html"
+            }
+          ]
+        },
+        {
+          "rank": 10,
+          "keyword": "豊田寛",
+          "traffic": "200+",
+          "related_news": [
+            {
+              "title": "阪神戦力外の29歳、現役引退を決断 切り札から1年…1軍で無安打、明かした第2の人生（Full-Count）",
+              "url": "https://news.yahoo.co.jp/articles/7506fe31444ef91825cf179ec8d4181f22666052"
+            },
+            {
+              "title": "自身の写真の前で記念撮影する高橋光成",
+              "url": "https://www.sponichi.co.jp/baseball/news/2026/12/25/gazo/20261225s10001173113000p.html"
+            },
+            {
+              "title": "【虎のソナタ】助っ人144発コンビ誕生にたまげた 今季限りで引退、豊田氏の広報部での活躍期待（1/2ページ）",
+              "url": "https://www.sanspo.com/article/20261225-PLUFKDXVJNJRJHC6TH4UCDSOQQ/"
+            }
+          ]
+        }
+      ],
+      "keyword_interest": [
+        {
+          "keyword": "ユニクロコーデ",
+          "interest_avg": 35,
+          "interest_max": 100,
+          "interest_latest": 23,
+          "rank": 1
+        },
+        {
+          "keyword": "ミニマル",
+          "interest_avg": 22,
+          "interest_max": 100,
+          "interest_latest": 28,
+          "rank": 2
+        },
+        {
+          "keyword": "GUコーデ",
+          "interest_avg": 17,
+          "interest_max": 82,
+          "interest_latest": 29,
+          "rank": 3
+        },
+        {
+          "keyword": "骨格診断",
+          "interest_avg": 11,
+          "interest_max": 100,
+          "interest_latest": 9,
+          "rank": 4
+        },
+        {
+          "keyword": "ストリート系",
+          "interest_avg": 10,
+          "interest_max": 64,
+          "interest_latest": 17,
+          "rank": 5
+        },
+        {
+          "keyword": "韓国ファッション",
+          "interest_avg": 6,
+          "interest_max": 57,
+          "interest_latest": 11,
+          "rank": 6
+        },
+        {
+          "keyword": "古着コーデ",
+          "interest_avg": 0,
+          "interest_max": 64,
+          "interest_latest": 0,
+          "rank": 7
+        },
+        {
+          "keyword": "Y2Kファッション",
+          "interest_avg": 0,
+          "interest_max": 12,
+          "interest_latest": 0,
+          "rank": 8
+        },
+        {
+          "keyword": "着回しコーデ",
+          "interest_avg": 0,
+          "interest_max": 0,
+          "interest_latest": 0,
+          "rank": 9
+        },
+        {
+          "keyword": "季節コーデ",
+          "interest_avg": 0,
+          "interest_max": 0,
+          "interest_latest": 0,
+          "rank": 10
+        },
+        {
+          "keyword": "プチプラコーデ",
+          "interest_avg": 0,
+          "interest_max": 0,
+          "interest_latest": 0,
+          "rank": 11
+        }
+      ],
+      "related_queries": [
+        {
+          "parent_keyword": "韓国ファッション",
+          "query": "韓国 ファッション 通販 おすすめ",
+          "value": "250"
+        },
+        {
+          "parent_keyword": "韓国ファッション",
+          "query": "韓国 ファッション 特徴",
+          "value": "190"
+        },
+        {
+          "parent_keyword": "韓国ファッション",
+          "query": "musinsa",
+          "value": "70"
+        },
+        {
+          "parent_keyword": "韓国ファッション",
+          "query": "ムシンサ",
+          "value": "60"
+        },
+        {
+          "parent_keyword": "韓国ファッション",
+          "query": "マーティン キム",
+          "value": "60"
+        },
+        {
+          "parent_keyword": "ストリート系",
+          "query": "ストリート 系 アウター",
+          "value": "60"
+        },
+        {
+          "parent_keyword": "ストリート系",
+          "query": "ストリート 系 ファッション ブランド",
+          "value": "60"
+        },
+        {
+          "parent_keyword": "ストリート系",
+          "query": "ストリート 系 女",
+          "value": "40"
+        }
+      ],
+      "monitoring_keywords": [
+        "韓国ファッション",
+        "ストリート系",
+        "古着コーデ",
+        "ミニマル",
+        "Y2Kファッション",
+        "着回しコーデ",
+        "GUコーデ",
+        "ユニクロコーデ",
+        "季節コーデ",
+        "プチプラコーデ",
+        "骨格診断"
+      ]
+    }
+  },
+  "collected_at": "2026-12-25T04:57:26.430837+00:00"
+}
