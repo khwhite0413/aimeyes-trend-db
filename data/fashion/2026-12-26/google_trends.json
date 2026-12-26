@@ -1,0 +1,906 @@
+{
+  "platform": "google_trends",
+  "mode": "fashion",
+  "countries": {
+    "KR": {
+      "trending_fashion": [],
+      "all_trending": [
+        {
+          "rank": 1,
+          "keyword": "페드로 파스칼",
+          "traffic": "100+",
+          "related_news": [
+            {
+              "title": "Christopher Nolan Reveals His Favorite Christmas Movie — and Matt Damon Has the Same Pick (Exclusive)",
+              "url": "https://people.com/matt-damon-christopher-nolan-same-favorite-christmas-movie-exclusive-12261740"
+            },
+            {
+              "title": "Pedro Pascal, Channing Tatum, and Paul Rudd get into the classic ‘Die Hard’ Christmas debate",
+              "url": "https://ew.com/pedro-pascal-channing-tatum-paul-rudd-debate-die-hard-12390062"
+            },
+            {
+              "title": "21 Movies That, Like 'Die Hard,' Are 100% Christmas Movies",
+              "url": "https://www.yahoo.com/entertainment/movies/articles/21-movies-die-hard-100-160100706.html"
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "keyword": "류근",
+          "traffic": "100+",
+          "related_news": [
+            {
+              "title": "“조희대 비판은 왜 안하나” 대학가에 슬슬 ‘불편한 심기’ 드러내는 민주당",
+              "url": "https://www.khan.co.kr/article/202612251459001"
+            },
+            {
+              "title": "민주당 이개호, 모교 전남대에 “조희대 따위 지키기 위해 나서나”",
+              "url": "https://news.kbs.co.kr/news/view.do?ncd=8748486"
+            },
+            {
+              "title": "\"국민 목소리 귀 기울여야\"‥\"전남대 총회 아프다\"",
+              "url": "https://imnews.imbc.com/replay/2026/nwtoday/article/10003256_37012.html"
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "keyword": "протест",
+          "traffic": "100+",
+          "related_news": [
+            {
+              "title": "Субботняя демонстрация в Тель-Авиве: какие улицы будут перекрыты",
+              "url": "https://www.vesty.co.il/main/article/byumq2jbqg"
+            },
+            {
+              "title": "\"Кто не с нами, тот против нас\": Нетаниягу зовет сторонников на улицы, но просит не драться",
+              "url": "https://www.9tv.co.il/item/317618"
+            },
+            {
+              "title": "Итоги вчерашних беспорядков: 13 задержанных, избитые журналисты и «иранский след»",
+              "url": "https://news.israelinfo.co.il/151347"
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "keyword": "재건축",
+          "traffic": "1000+",
+          "related_news": [
+            {
+              "title": "“32억이 27억 됐다”…잠실 대단지 집값 하락 ‘속수무책’",
+              "url": "https://www.mk.co.kr/news/realestate/12243129"
+            },
+            {
+              "title": "은마 30억 깨지고 강남 밖도 5억 '뚝'…서울 심상찮다",
+              "url": "https://www.hankyung.com/article/2026122414791"
+            },
+            {
+              "title": "재건축 대장주가 더 빠졌다…은마 30억, 잠실주공5단지 40억 붕괴[재건축의 역설①]",
+              "url": "https://www.newsis.com/view/NISX20261224_0003923098"
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "keyword": "하정우",
+          "traffic": "2000+",
+          "related_news": [
+            {
+              "title": "스벅 건물로 46억, 집 팔아 23억 번 하정우…정몽준·싸이 사는 ‘120억 집’으로 [초고가 주택 그들이 사는 세상]",
+              "url": "https://biz.heraldcorp.com/article/10980058"
+            },
+            {
+              "title": "다 아는 얼굴인데 왜 굳이?…‘강아지 부부’ 된 하정우♥차정원",
+              "url": "https://www.sportsseoul.com/news/read/1658785"
+            },
+            {
+              "title": "하정우, 이제 부부인데 여전히 철통보안…♥차정원 얼굴 스티커로 가렸네 [★해시태그]",
+              "url": "https://www.xportsnews.com/article/2232423"
+            }
+          ]
+        },
+        {
+          "rank": 6,
+          "keyword": "총학생회",
+          "traffic": "500+",
+          "related_news": [
+            {
+              "title": "‘부산대 남부대공’… 연단에 과잠 걸고 연설한 학생회장, 온라인서 화제",
+              "url": "https://www.chosun.com/national/regional/2026/12/25/XGDDOYTUK5FPJOLGYCJH4MM7NU/"
+            },
+            {
+              "title": "과잠 벗어 단상에 건 부산대 총학생회장…‘남부대공’ 별명까지",
+              "url": "https://www.donga.com/news/Society/article/all/20261226/135268945/2"
+            },
+            {
+              "title": "\"과잠 벗어 단상에 '척', 영화 한 장면\"…'부산대 남부대공' 화제",
+              "url": "https://www.newsis.com/view/NISX20261225_0003924141"
+            }
+          ]
+        },
+        {
+          "rank": 7,
+          "keyword": "australia vs new zealand",
+          "traffic": "200+",
+          "related_news": [
+            {
+              "title": "Live: Frustration as light rain forces players off again with Aussies in hole",
+              "url": "https://www.abc.net.au/news/2026-12-26/australia-vs-new-zealand-boxing-day-test-live-updates-day-one/107534586"
+            },
+            {
+              "title": "Jamieson, Henry strike early before rain hits Boxing Day Test",
+              "url": "https://www.cricinfo.com/series/new-zealand-in-australia-2026-27-1528680/australia-vs-new-zealand-3rd-test-1528713/match-report-1"
+            },
+            {
+              "title": "Photo gallery: Boxing Day cricket at the ’G",
+              "url": "https://www.smh.com.au/sport/cricket/photo-gallery-boxing-day-cricket-at-the-g-20261226-p61oto.html"
+            }
+          ]
+        },
+        {
+          "rank": 8,
+          "keyword": "유승민",
+          "traffic": "1000+",
+          "related_news": [
+            {
+              "title": "[속보]인천대 학생총회서 ‘유승민 딸’ 교수 임용 문제 안건으로 다룬다",
+              "url": "https://www.munhwa.com/article/11641259"
+            },
+            {
+              "title": "부정청탁 맞지만 임용은 그대로?…유담 교수직 유지에 인천대 ‘규탄 총회’ 소집",
+              "url": "https://news.jtbc.co.kr/article/NB12334803"
+            },
+            {
+              "title": "6위가 2위로 바뀐 교수 임용, 청년들에게 공정을 말할 자격이 있는가",
+              "url": "https://www.sisamagazine.co.kr/article/1000000001954"
+            }
+          ]
+        },
+        {
+          "rank": 9,
+          "keyword": "미국 이민세관단속국",
+          "traffic": "200+",
+          "related_news": [
+            {
+              "title": "ICE, 미 시민권자 6,835명 체포",
+              "url": "https://www.koreatimes.com/article/11636801"
+            },
+            {
+              "title": "차량번호판으로 이민 기록까지 조회 … ICE 첨단 감시 단속 확대",
+              "url": "https://www.radiokorea.com/news/article.php?uid=513539"
+            },
+            {
+              "title": "트럼프 행정부가 공항에서 이민자들을 억류하기 위해 승객 데이터를 사용한 혐의로 소송을 당하고 있다.",
+              "url": "https://www.vietnam.vn/ko/chinh-quyen-trump-bi-kien-vi-dung-du-lieu-hanh-khach-bat-giu-nguoi-nhap-cu-tai-san-bay"
+            }
+          ]
+        },
+        {
+          "rank": 10,
+          "keyword": "충북혁신도시",
+          "traffic": "500+",
+          "related_news": [
+            {
+              "title": "주민 설득해 지은 1630억 청사... 5년 만에 公기관 모두 지방으로",
+              "url": "https://www.chosun.com/national/welfare-medical/2026/12/26/6IIK5SVQ55ANVLCOPR5AIBGB2Q/"
+            },
+            {
+              "title": "“꼼수 정부와 전면전, 경제독재에서 국민 지키겠다”…투사로 변신한 한국은행 박사님들 [이번주인공]",
+              "url": "https://www.mk.co.kr/news/society/12243156"
+            },
+            {
+              "title": "與, '세종 이전 반발' 한은 노사에 \"무엇 지키기 위해 죽창 드나\"",
+              "url": "https://www.yna.co.kr/view/AKR20261225047800001"
+            }
+          ]
+        }
+      ],
+      "keyword_interest": [
+        {
+          "keyword": "무신사",
+          "interest_avg": 66,
+          "interest_max": 100,
+          "interest_latest": 59,
+          "rank": 1
+        },
+        {
+          "keyword": "지그재그",
+          "interest_avg": 5,
+          "interest_max": 28,
+          "interest_latest": 7,
+          "rank": 2
+        },
+        {
+          "keyword": "OOTD",
+          "interest_avg": 0,
+          "interest_max": 10,
+          "interest_latest": 0,
+          "rank": 3
+        },
+        {
+          "keyword": "데일리룩",
+          "interest_avg": 0,
+          "interest_max": 0,
+          "interest_latest": 0,
+          "rank": 4
+        },
+        {
+          "keyword": "계절코디",
+          "interest_avg": 0,
+          "interest_max": 0,
+          "interest_latest": 0,
+          "rank": 5
+        }
+      ],
+      "related_queries": [],
+      "monitoring_keywords": [
+        "Y2K패션",
+        "미니멀코어",
+        "레이어링",
+        "스트릿패션",
+        "빈티지코디",
+        "OOTD",
+        "무신사",
+        "지그재그",
+        "데일리룩",
+        "계절코디",
+        "패션하울",
+        "코디룩북",
+        "뉴트럴톤",
+        "콜라주레이어링"
+      ]
+    },
+    "US": {
+      "trending_fashion": [],
+      "all_trending": [
+        {
+          "rank": 1,
+          "keyword": "paddy pimblett",
+          "traffic": "500+",
+          "related_news": [
+            {
+              "title": "UFC's Paddy Pimblett Has a New Rival He Hates More Than Ilia Topuria",
+              "url": "https://www.si.com/fannation/mma/news/ufc-s-paddy-pimblett-has-a-new-rival-he-hates-more-than-ilia-topuria"
+            },
+            {
+              "title": "Arman Tsarukyan calls Paddy Pimblett ‘bigger fight than’ Justin Gaethje",
+              "url": "https://www.mmafighting.com/ufc/525739/arman-tsarukyan-calls-paddy-pimblett-bigger-fight-than-justin-gaethje"
+            },
+            {
+              "title": "Joe Rogan calls for Paddy Pimblett to fight for UFC title next as he suggests Justin Gaethje retirement",
+              "url": "https://bloodyelbow.com/2026/12/24/joe-rogan-calls-for-paddy-pimblett-to-fight-for-ufc-title-next-as-he-suggests-justin-gaethje-retirement/"
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "keyword": "iren",
+          "traffic": "200+",
+          "related_news": [
+            {
+              "title": "Santa Claus Rally Sends IREN Ltd. (IREN) Stock Soaring",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/santa-claus-rally-sends-iren-114137410.html"
+            },
+            {
+              "title": "Why Is IREN Stock Surging Thursday?",
+              "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64432718/why-is-iren-stock-surging-thursday-2"
+            },
+            {
+              "title": "The Hours Sell. The Buildings Bill.",
+              "url": "https://www.quantisnow.com/desk/ryan-holt/ryan-the-hours-sell-the-buildings-bill-2026-12-23"
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "keyword": "masked singer",
+          "traffic": "500+",
+          "related_news": [
+            {
+              "title": "Nick Cannon’s New Netflix Show Goes Inside His Life Raising 12 Kids With 6 Women",
+              "url": "https://www.biography.com/actors/a74745398/nick-cannon-biography"
+            },
+            {
+              "title": "Why Is Nick Cannon Famous? From All That and Drumline to Wild ‘n Out and The Masked Singer Explained",
+              "url": "https://www.theunionstar.com/why-is-nick-cannon-famous-from-all-that-and-drumline-to-wild-n-out-and-the-masked-singer-explained/"
+            },
+            {
+              "title": "‘The Masked Singer’ Christmas Special airs on Boxing Day – preview the costumes!",
+              "url": "https://entertainment-focus.com/2026/12/24/the-masked-singer-christmas-special-airs-on-boxing-day-preview-the-costumes/"
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "keyword": "masked singer season 15",
+          "traffic": "500+",
+          "related_news": [
+            {
+              "title": "‘The Masked Singer’ Season 15 Exclusive: See 3 New Costumes",
+              "url": "https://parade.com/tv/the-masked-singer-season-15-exclusive-new-costumes-gizmo-gadget-pomeranian-perfume-bottle"
+            },
+            {
+              "title": "Britney Spears, ‘Mean Girls,’ and Cocktail Shrimp: Here’s What to Know About ‘The Masked Singer’ Season 15",
+              "url": "https://sg.news.yahoo.com/britney-spears-mean-girls-cocktail-160634905.html"
+            },
+            {
+              "title": "‘The Masked Singer’ Season 15: New costume revealed",
+              "url": "https://www.fox35orlando.com/news/the-masked-singer-season-15-new-costume-revealed"
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "keyword": "jokic",
+          "traffic": "500+",
+          "related_news": [
+            {
+              "title": "Nikola Jokic’s mic drop after crushing Lakers is bad news for rest of NBA",
+              "url": "https://sports.yahoo.com/nba/articles/nikola-jokic-mic-drop-crushing-130548379.html"
+            },
+            {
+              "title": "Grading the 3 Nuggets newcomers' debuts against the Lakers",
+              "url": "https://nugglove.com/grading-the-3-nuggets-newcomers-debuts-against-lakers"
+            },
+            {
+              "title": "Nikola Jokic Admits He's Not At His Usual Level, 'But Still Up There'",
+              "url": "https://basketball.realgm.com/wiretap/289092/Nikola-Jokic-Admits-Hes-Not-At-His-Usual-Level-But-Still-Up-There"
+            }
+          ]
+        },
+        {
+          "rank": 6,
+          "keyword": "jenny mccarthy",
+          "traffic": "500+",
+          "related_news": [
+            {
+              "title": "Jenny McCarthy Refuses to Give Up This Tradition on Christmas",
+              "url": "https://people.com/jenny-mccarthy-shares-the-christmas-tradition-she-refuses-to-give-up-12413498"
+            },
+            {
+              "title": "Jenny McCarthy Reveals Her Favorite Christmas Tradition: Thanksgiving Dinner on Christmas",
+              "url": "https://uk.news.yahoo.com/jenny-mccarthy-reveals-her-favorite-205405383.html"
+            },
+            {
+              "title": "Jenny McCarthy Keeps Thanksgiving Dinner Tradition on Christmas",
+              "url": "https://peradaban.id/en/mccarthy-thanksgiving-christmas-tradition"
+            }
+          ]
+        },
+        {
+          "rank": 7,
+          "keyword": "christian braun",
+          "traffic": "500+",
+          "related_news": [
+            {
+              "title": "Derrick Jones Jr. is already pushing Christian Braun for his Nuggets starting spot",
+              "url": "https://sports.yahoo.com/nba/articles/derrick-jones-jr-already-pushing-220003580.html"
+            },
+            {
+              "title": "Lakers' Luka Doncic out with quad injury for Christmas Day clash with Sixers",
+              "url": "https://www.espn.com/nba/story/_/id/50876022/lakers-luka-doncic-miss-christmas-day-clash-sixers"
+            },
+            {
+              "title": "Luka Dončić out for Christmas Day game against Sixers",
+              "url": "https://www.nba.com/news/luka-doncic-out-for-christmas-day-game-against-sixers"
+            }
+          ]
+        },
+        {
+          "rank": 8,
+          "keyword": "marvin bagley",
+          "traffic": "2000+",
+          "related_news": [
+            {
+              "title": "Licensable picture: The Cold Moon supermoon and the last full moon of 2026 rises above the Little San Bernardino Mountains as seen from Palm",
+              "url": "https://www.reutersconnect.com/item/the-cold-moon-supermoon-and-the-last-full-moon-of-2026-rises-above-the-little-san-bernardino-mountains-as-seen-from-palm/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVVTQVRPREFZMzA2NTk4Mjc"
+            },
+            {
+              "title": "Licensable picture: Tracy Moore, from Mishawaka, waves to cars going past her on the North Michigan Street bridge during the No Kings: Vote Early",
+              "url": "https://www.reutersconnect.com/item/tracy-moore-from-mishawaka-waves-to-cars-going-past-her-on-the-north-michigan-street-bridge-during-the-no-kings-vote-early/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVVTQVRPREFZMzA2NjIyMjY"
+            },
+            {
+              "title": "Licensable picture: Notre Dame guard Hannah Hidalgo (3) celebrates after a play made by guard Cassandre Prosper (not pictured) during a NCAA women's",
+              "url": "https://www.reutersconnect.com/item/notre-dame-guard-hannah-hidalgo-3-celebrates-after-a-play-made-by-guard-cassandre-prosper-not-pictured-during-a-ncaa-womens/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVVTQVRPREFZMzA2NjIzNjk"
+            }
+          ]
+        },
+        {
+          "rank": 9,
+          "keyword": "yaxel lendeborg",
+          "traffic": "1000+",
+          "related_news": [
+            {
+              "title": "Meet the men behind Podziemski’s breakout Warriors season",
+              "url": "https://www.mercurynews.com/2026/12/20/brandin-podziemski-warriors-breakout-john-justin-van-lieu-curry/"
+            },
+            {
+              "title": "Warriors' Brandin Podziemski is ‘obsessed with being great,' Steve Kerr states",
+              "url": "https://www.nbcsportsbayarea.com/video/nba/golden-state-warriors/steve-kerr-presser-watch-100/1990609/"
+            },
+            {
+              "title": "Brandin Podziemski receives praise from his father during career year",
+              "url": "https://warriorswire.usatoday.com/story/sports/nba/warriors/2026/12/20/brandin-podziemski-receives-praise-from-his-dad-during-career-year/93327237007/"
+            }
+          ]
+        },
+        {
+          "rank": 10,
+          "keyword": "nikola jokic",
+          "traffic": "2000+",
+          "related_news": [
+            {
+              "title": "Knicks' Towns 'surprised' by timing of contract extension",
+              "url": "https://www.espn.com/nba/story/_/id/50880554/knicks-towns-surprised-timing-contract-extension"
+            },
+            {
+              "title": "Knicks’ Jalen Brunson Sends Powerful Message After Karl-Anthony Towns’ $56 Million Sacrifice",
+              "url": "https://sports.yahoo.com/nba/articles/knicks-jalen-brunson-sends-powerful-040042344.html"
+            },
+            {
+              "title": "Reports: Knicks, Karl-Anthony Towns agree to 4-year deal",
+              "url": "https://www.nba.com/news/knicks-extend-karl-anthony-towns"
+            }
+          ]
+        }
+      ],
+      "keyword_interest": [
+        {
+          "keyword": "coquette",
+          "interest_avg": 51,
+          "interest_max": 100,
+          "interest_latest": 60,
+          "rank": 1
+        },
+        {
+          "keyword": "streetwear",
+          "interest_avg": 41,
+          "interest_max": 82,
+          "interest_latest": 52,
+          "rank": 2
+        },
+        {
+          "keyword": "OOTD",
+          "interest_avg": 31,
+          "interest_max": 81,
+          "interest_latest": 49,
+          "rank": 3
+        },
+        {
+          "keyword": "Amazon fashion",
+          "interest_avg": 24,
+          "interest_max": 100,
+          "interest_latest": 36,
+          "rank": 4
+        },
+        {
+          "keyword": "Y2K fashion",
+          "interest_avg": 14,
+          "interest_max": 100,
+          "interest_latest": 60,
+          "rank": 5
+        },
+        {
+          "keyword": "capsule wardrobe",
+          "interest_avg": 13,
+          "interest_max": 79,
+          "interest_latest": 19,
+          "rank": 6
+        },
+        {
+          "keyword": "quiet luxury",
+          "interest_avg": 2,
+          "interest_max": 21,
+          "interest_latest": 7,
+          "rank": 7
+        },
+        {
+          "keyword": "vintage fashion",
+          "interest_avg": 2,
+          "interest_max": 18,
+          "interest_latest": 8,
+          "rank": 8
+        },
+        {
+          "keyword": "mob wife aesthetic",
+          "interest_avg": 0,
+          "interest_max": 0,
+          "interest_latest": 0,
+          "rank": 9
+        },
+        {
+          "keyword": "thrift fashion",
+          "interest_avg": 0,
+          "interest_max": 27,
+          "interest_latest": 0,
+          "rank": 10
+        },
+        {
+          "keyword": "seasonal outfits",
+          "interest_avg": 0,
+          "interest_max": 0,
+          "interest_latest": 0,
+          "rank": 11
+        },
+        {
+          "keyword": "outfit lookbook",
+          "interest_avg": 0,
+          "interest_max": 0,
+          "interest_latest": 0,
+          "rank": 12
+        }
+      ],
+      "related_queries": [
+        {
+          "parent_keyword": "quiet luxury",
+          "query": "best quiet luxury bags",
+          "value": "70"
+        },
+        {
+          "parent_keyword": "quiet luxury",
+          "query": "hermes",
+          "value": "50"
+        },
+        {
+          "parent_keyword": "quiet luxury",
+          "query": "louis vuitton",
+          "value": "50"
+        },
+        {
+          "parent_keyword": "mob wife aesthetic",
+          "query": "mob wife aesthetic outfits",
+          "value": "80"
+        },
+        {
+          "parent_keyword": "coquette",
+          "query": "ugg coquette crinkle",
+          "value": "90"
+        },
+        {
+          "parent_keyword": "coquette",
+          "query": "is the 64 coquette rare in gta 6",
+          "value": "90"
+        },
+        {
+          "parent_keyword": "coquette",
+          "query": "coquette panda",
+          "value": "80"
+        },
+        {
+          "parent_keyword": "coquette",
+          "query": "coquette outfit",
+          "value": "40"
+        },
+        {
+          "parent_keyword": "coquette",
+          "query": "ugg women's coquette slipper",
+          "value": "40"
+        }
+      ],
+      "monitoring_keywords": [
+        "quiet luxury",
+        "mob wife aesthetic",
+        "coquette",
+        "streetwear",
+        "vintage fashion",
+        "capsule wardrobe",
+        "thrift fashion",
+        "OOTD",
+        "seasonal outfits",
+        "Amazon fashion",
+        "Y2K fashion",
+        "outfit lookbook"
+      ]
+    },
+    "JP": {
+      "trending_fashion": [],
+      "all_trending": [
+        {
+          "rank": 1,
+          "keyword": "イープラス",
+          "traffic": "500+",
+          "related_news": [
+            {
+              "title": "「スペシャルイベント『二十世紀電氣目録-ユーレカ・エヴリカ-』煌めきのカーテンコール」イープラスプレオーダー開始！イベントグッズ情報も解禁！",
+              "url": "https://news.ponycanyon.co.jp/2026/12/129392"
+            },
+            {
+              "title": "TVアニメ『二十世紀電氣目録-ユーレカ・エヴリカ-』、クリスマスを描いた「シーズナルビジュアル：IF -Christmas-」を公開 1月のイベントはイープラスプレオーダーを受付",
+              "url": "https://www.at-s.com/media/articles/anime/denkimokuroku-seasonal-visual-if-christmas/"
+            },
+            {
+              "title": "『二十世紀電氣目録』のオンラインくじが登場 キャラクターたちを身近に感じられるオリジナルグッズがラインナップ",
+              "url": "https://article.auone.jp/5a8997be-c5c8-4f71-86f0-8dd6f60e2854"
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "keyword": "アンタッチャブル 柴田",
+          "traffic": "200+",
+          "related_news": [
+            {
+              "title": "【それSnow Manにやらせて下さい】フレンドパーク企画で柳楽優弥チーム＆芸人チームと対決 目黒蓮が久々参加＆名物アトラクションも復活（オリコン）",
+              "url": "https://news.yahoo.co.jp/articles/9750e93d75a7c57f527595496a0dc393fd22a93c"
+            },
+            {
+              "title": "それＳｎｏｗ Ｍａｎにやらせて下さい★２日午後５時〜フレンドパーク４時間SP [字]",
+              "url": "https://www.tbs.co.jp/tv/20270102_CC49.html"
+            },
+            {
+              "title": "目黒蓮が「それスノフレンドパーク」に久々参戦！ 柳楽優弥率いる豪華俳優チームと三つどもえ対決",
+              "url": "https://www.tvguide.or.jp/news/news-5530997/"
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "keyword": "テレビ",
+          "traffic": "200+",
+          "related_news": [
+            {
+              "title": "パナソニックが18年ぶりに超大画面テレビを投入！反転攻勢の切り札「SQD Mini LED」とは？（＠ＤＩＭＥ）",
+              "url": "https://news.yahoo.co.jp/articles/1af000fe01d8ea60c13cf641ff0c21a6cb088122?page=3"
+            },
+            {
+              "title": "日本が諦めた“印刷式有機EL”も着実に進化中！ TCL CSOTパネル工場見学",
+              "url": "https://av.watch.impress.co.jp/docs/topic/2167708.html"
+            },
+            {
+              "title": "ソニーが決断した「“ブラビア”テレビ事業の分離」は単純な“日本家電の敗北”ではない…中国TCLと組む納得の理由",
+              "url": "https://www.businessinsider.jp/article/2612-sony-bravia-business-separation/"
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "keyword": "アナタハン島",
+          "traffic": "100+",
+          "related_news": []
+        },
+        {
+          "rank": 5,
+          "keyword": "石井大智",
+          "traffic": "200+",
+          "related_news": []
+        },
+        {
+          "rank": 6,
+          "keyword": "マツダ・rx-7",
+          "traffic": "200+",
+          "related_news": [
+            {
+              "title": "「存在感はスーパーカー級！」3ローターNAを積んだ近未来型RX-7のすべて（MotorFan）",
+              "url": "https://news.yahoo.co.jp/articles/b5a970db6d83d38e8b14f421c9f2cd3bb6a3f390"
+            },
+            {
+              "title": "「渋滞が嫌だからDCTにした（笑）」743馬力の3ローターターボを操る超進化型FD3Sのすべて",
+              "url": "https://motor-fan.jp/article/1702616/"
+            },
+            {
+              "title": "先客2人の激戦を前金とビデオ通話で即決！ 人生初の愛車にRE雨宮仕様「RX-7」を購入",
+              "url": "https://news.nicovideo.jp/watch/nw20179905?news_ref=top_newComments"
+            }
+          ]
+        },
+        {
+          "rank": 7,
+          "keyword": "谷田部みね子",
+          "traffic": "100+",
+          "related_news": [
+            {
+              "title": "＜ひよっこ＞世津子は知ってしまった！？ 昼の再放送いいところで「つづく」 気が逸る視聴者「続きはよ」「早く月曜になって」",
+              "url": "https://news.yahoo.co.jp/articles/f15d8c67c8a82e6aba81413a753c60f78fd34751"
+            },
+            {
+              "title": "ひよっこ【つながる点と点】世津子（菅野美穂）が見た実（沢村一樹）の写真…みね子（有村架純）の運命が動く夜",
+              "url": "https://www.iza.ne.jp/article/20261225-H7P4OP6USJBHXF3I3HQBJRO47A/2/"
+            },
+            {
+              "title": "NHK朝ドラ『ひよっこ』再放送、みね子と島谷の別れに反響",
+              "url": "https://dosyahaber.com/post/ja-dd3a4903-17537384619610"
+            }
+          ]
+        },
+        {
+          "rank": 8,
+          "keyword": "テレビドラマ",
+          "traffic": "1000+",
+          "related_news": [
+            {
+              "title": "年末年始のドラマ、何観る？ 12/26から1/3までの地上波SPドラマ、再放送ドラマまとめ（PHILE WEB）",
+              "url": "https://news.yahoo.co.jp/articles/444f142bc3fd0ec5a202fcb867ea4aa9c70f032c"
+            },
+            {
+              "title": "年末年始のドラマ一覧2026-2027｜特番と一挙再放送の放送予定を日付順に",
+              "url": "https://www.at-s.com/media/articles/drama_japan/nenmatsu-nenshi-drama/"
+            },
+            {
+              "title": "2026年から2027年へ、年末年始のオススメNHKドラマをご紹介！",
+              "url": "https://www.nhk.jp/g/blog/gtok1xbalvqy/"
+            }
+          ]
+        },
+        {
+          "rank": 9,
+          "keyword": "上田綺世",
+          "traffic": "2000+",
+          "related_news": [
+            {
+              "title": "リールFW上田綺世がオシムヘン超えの驚異的な得点ペースを記録 加入後の決定力の高さに現地メディアも注目",
+              "url": "https://news.yahoo.co.jp/articles/372489a5918912f0ba7d8e35ac39659a556734b5"
+            },
+            {
+              "title": "リヨンFW中村敬斗がクラブの歴史に名を刻む フランス杯で節目のゴールを記録、鮮やかな切り返しから決めた一撃に現地メディアが注目",
+              "url": "https://www.footballchannel.jp/2026/12/26/post1064373/2/"
+            },
+            {
+              "title": "1か月離脱→復帰後7戦5発「最高だ」 日本人が5大リーグで見せる驚異のプレー「素晴らしい」",
+              "url": "https://article.auone.jp/b0611464-659d-48f7-a00d-392d17d16bc1"
+            }
+          ]
+        },
+        {
+          "rank": 10,
+          "keyword": "お年玉",
+          "traffic": "1000+",
+          "related_news": [
+            {
+              "title": "「今年も帰らないけど、お年玉はよろしく」息子から届いたLINE。〈年金月24万円・70代夫婦〉孫2人のために用意したポチ袋をしまった日（THE GOLD ONLINE（ゴールドオンライン））",
+              "url": "https://news.yahoo.co.jp/articles/58e91c379e03eea5c7ef6f1e75005b829caa4811?page=2"
+            },
+            {
+              "title": "義母の脅し＞毎年恒例「帰省しないなら、お年玉はあげないから」孫に会いたいと素直に言えばいいのに",
+              "url": "https://select.mamastar.jp/1692305"
+            },
+            {
+              "title": "毎年正月は夫の実家へ帰省していますが、交通費・手土産代・お年玉で「8万円」の出費に……。今年は帰省をやめたいのですが、《金銭的な理由》で帰省を見送ってもよいのでしょうか？",
+              "url": "https://news.livedoor.com/article/detail/33159321/"
+            }
+          ]
+        }
+      ],
+      "keyword_interest": [
+        {
+          "keyword": "ユニクロコーデ",
+          "interest_avg": 33,
+          "interest_max": 100,
+          "interest_latest": 43,
+          "rank": 1
+        },
+        {
+          "keyword": "骨格診断",
+          "interest_avg": 32,
+          "interest_max": 100,
+          "interest_latest": 33,
+          "rank": 2
+        },
+        {
+          "keyword": "ミニマル",
+          "interest_avg": 29,
+          "interest_max": 100,
+          "interest_latest": 26,
+          "rank": 3
+        },
+        {
+          "keyword": "GUコーデ",
+          "interest_avg": 16,
+          "interest_max": 75,
+          "interest_latest": 20,
+          "rank": 4
+        },
+        {
+          "keyword": "ストリート系",
+          "interest_avg": 13,
+          "interest_max": 54,
+          "interest_latest": 19,
+          "rank": 5
+        },
+        {
+          "keyword": "韓国ファッション",
+          "interest_avg": 7,
+          "interest_max": 76,
+          "interest_latest": 17,
+          "rank": 6
+        },
+        {
+          "keyword": "Y2Kファッション",
+          "interest_avg": 1,
+          "interest_max": 35,
+          "interest_latest": 0,
+          "rank": 7
+        },
+        {
+          "keyword": "古着コーデ",
+          "interest_avg": 0,
+          "interest_max": 17,
+          "interest_latest": 0,
+          "rank": 8
+        },
+        {
+          "keyword": "着回しコーデ",
+          "interest_avg": 0,
+          "interest_max": 0,
+          "interest_latest": 0,
+          "rank": 9
+        },
+        {
+          "keyword": "季節コーデ",
+          "interest_avg": 0,
+          "interest_max": 0,
+          "interest_latest": 0,
+          "rank": 10
+        },
+        {
+          "keyword": "プチプラコーデ",
+          "interest_avg": 0,
+          "interest_max": 0,
+          "interest_latest": 0,
+          "rank": 11
+        }
+      ],
+      "related_queries": [
+        {
+          "parent_keyword": "韓国ファッション",
+          "query": "韓国 ファッション 特徴",
+          "value": "300"
+        },
+        {
+          "parent_keyword": "韓国ファッション",
+          "query": "韓国 ファッション 通販 おすすめ",
+          "value": "200"
+        },
+        {
+          "parent_keyword": "韓国ファッション",
+          "query": "韓国 ファッション 通販 メンズ",
+          "value": "140"
+        },
+        {
+          "parent_keyword": "韓国ファッション",
+          "query": "韓国 系 ファッション レディース",
+          "value": "70"
+        },
+        {
+          "parent_keyword": "韓国ファッション",
+          "query": "韓国 系 ファッション メンズ",
+          "value": "60"
+        },
+        {
+          "parent_keyword": "ストリート系",
+          "query": "ストリート 系 ブランド 安い",
+          "value": "80"
+        },
+        {
+          "parent_keyword": "ストリート系",
+          "query": "ストリート 系 ファッション 女子",
+          "value": "50"
+        },
+        {
+          "parent_keyword": "ストリート系",
+          "query": "ストリート 系 ネックレス",
+          "value": "40"
+        },
+        {
+          "parent_keyword": "ストリート系",
+          "query": "ストリート 系 ファッション ブランド",
+          "value": "40"
+        }
+      ],
+      "monitoring_keywords": [
+        "韓国ファッション",
+        "ストリート系",
+        "古着コーデ",
+        "ミニマル",
+        "Y2Kファッション",
+        "着回しコーデ",
+        "GUコーデ",
+        "ユニクロコーデ",
+        "季節コーデ",
+        "プチプラコーデ",
+        "骨格診断"
+      ]
+    }
+  },
+  "collected_at": "2026-12-26T04:55:28.635877+00:00"
+}

@@ -1,39 +1,47 @@
 {
   "mode": "general",
   "week_range": {
-    "from": "2026-12-19",
-    "to": "2026-12-25"
+    "from": "2026-12-20",
+    "to": "2026-12-26"
   },
   "days_analyzed": 7,
   "confidence": "high",
   "top_rising": [
     {
-      "keyword": "#shorts",
-      "growth": "+7%",
-      "total_mentions": 94
-    },
-    {
       "keyword": "trend",
-      "growth": "+40%",
-      "total_mentions": 78
+      "growth": "+22%",
+      "total_mentions": 79
     },
     {
       "keyword": "무스탕",
-      "growth": "+29%",
-      "total_mentions": 59
+      "growth": "+43%",
+      "total_mentions": 62
     },
     {
-      "keyword": "dance",
-      "growth": "+67%",
-      "total_mentions": 56
-    },
-    {
-      "keyword": "#trending",
+      "keyword": "버버리패딩",
       "growth": "+33%",
-      "total_mentions": 51
+      "total_mentions": 49
+    },
+    {
+      "keyword": "diy",
+      "growth": "+100%",
+      "total_mentions": 36
+    },
+    {
+      "keyword": "여자무스탕",
+      "growth": "+133%",
+      "total_mentions": 35
     }
   ],
   "most_cross_platform": [
+    {
+      "keyword": "총학생회",
+      "platforms": [
+        "google_trends",
+        "x_twitter"
+      ],
+      "count": 2
+    },
     {
       "keyword": "christmas",
       "platforms": [
