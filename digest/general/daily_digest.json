@@ -2,11 +2,22 @@
   "date": "2026-12-26",
   "mode": "general",
   "compared_to": "2026-12-25",
-  "total_keywords_today": 468,
+  "total_keywords_today": 464,
   "total_keywords_yesterday": 459,
-  "data_days_available": 92,
+  "data_days_available": 91,
   "overall_confidence": "high",
   "rising": [
+    {
+      "keyword": "#shorts",
+      "change": "+7%",
+      "today_count": 16,
+      "yesterday_count": 15,
+      "confidence": "high",
+      "platforms": [
+        "youtube"
+      ],
+      "sample_note": "오늘 16건, 어제 15건 기준"
+    },
     {
       "keyword": "무스탕",
       "change": "+11%",
@@ -17,6 +28,17 @@
         "naver"
       ],
       "sample_note": "오늘 10건, 어제 9건 기준"
+    },
+    {
+      "keyword": "#trending",
+      "change": "+12%",
+      "today_count": 9,
+      "yesterday_count": 8,
+      "confidence": "medium",
+      "platforms": [
+        "youtube"
+      ],
+      "sample_note": "오늘 9건, 어제 8건 기준"
     },
     {
       "keyword": "여자무스탕",
@@ -42,14 +64,14 @@
     },
     {
       "keyword": "diy",
-      "change": "+50%",
-      "today_count": 6,
+      "change": "+25%",
+      "today_count": 5,
       "yesterday_count": 4,
       "confidence": "medium",
       "platforms": [
         "youtube"
       ],
-      "sample_note": "오늘 6건, 어제 4건 기준"
+      "sample_note": "오늘 5건, 어제 4건 기준"
     },
     {
       "keyword": "2026년",
@@ -61,6 +83,17 @@
         "youtube"
       ],
       "sample_note": "오늘 4건, 어제 3건 기준"
+    },
+    {
+      "keyword": "trends",
+      "change": "+300%",
+      "today_count": 4,
+      "yesterday_count": 1,
+      "confidence": "low",
+      "platforms": [
+        "youtube"
+      ],
+      "sample_note": "오늘 4건, 어제 1건 기준"
     },
     {
       "keyword": "#tiktok",
@@ -96,6 +129,39 @@
       "sample_note": "오늘 3건, 어제 2건 기준"
     },
     {
+      "keyword": "hus",
+      "change": "NEW",
+      "today_count": 3,
+      "yesterday_count": 0,
+      "confidence": "low",
+      "platforms": [
+        "youtube"
+      ],
+      "sample_note": "오늘 3건 (신규)"
+    },
+    {
+      "keyword": "kpop",
+      "change": "NEW",
+      "today_count": 3,
+      "yesterday_count": 0,
+      "confidence": "low",
+      "platforms": [
+        "youtube"
+      ],
+      "sample_note": "오늘 3건 (신규)"
+    },
+    {
+      "keyword": "comedy",
+      "change": "+200%",
+      "today_count": 3,
+      "yesterday_count": 1,
+      "confidence": "low",
+      "platforms": [
+        "youtube"
+      ],
+      "sample_note": "오늘 3건, 어제 1건 기준"
+    },
+    {
       "keyword": "#ytshorts",
       "change": "+50%",
       "today_count": 3,
@@ -129,7 +195,7 @@
       "sample_note": "오늘 2건, 어제 1건 기준"
     },
     {
-      "keyword": "#trend",
+      "keyword": "#trends",
       "change": "+100%",
       "today_count": 2,
       "yesterday_count": 1,
@@ -140,7 +206,7 @@
       "sample_note": "오늘 2건, 어제 1건 기준"
     },
     {
-      "keyword": "kpop",
+      "keyword": "최신가요",
       "change": "NEW",
       "today_count": 2,
       "yesterday_count": 0,
@@ -151,73 +217,7 @@
       "sample_note": "오늘 2건 (신규)"
     },
     {
-      "keyword": "ranking",
-      "change": "+100%",
-      "today_count": 2,
-      "yesterday_count": 1,
-      "confidence": "low",
-      "platforms": [
-        "youtube"
-      ],
-      "sample_note": "오늘 2건, 어제 1건 기준"
-    },
-    {
-      "keyword": "funniest",
-      "change": "+100%",
-      "today_count": 2,
-      "yesterday_count": 1,
-      "confidence": "low",
-      "platforms": [
-        "youtube"
-      ],
-      "sample_note": "오늘 2건, 어제 1건 기준"
-    },
-    {
-      "keyword": "filter",
-      "change": "+100%",
-      "today_count": 2,
-      "yesterday_count": 1,
-      "confidence": "low",
-      "platforms": [
-        "youtube"
-      ],
-      "sample_note": "오늘 2건, 어제 1건 기준"
-    },
-    {
-      "keyword": "part",
-      "change": "+100%",
-      "today_count": 2,
-      "yesterday_count": 1,
-      "confidence": "low",
-      "platforms": [
-        "youtube"
-      ],
-      "sample_note": "오늘 2건, 어제 1건 기준"
-    },
-    {
-      "keyword": "udhayanidhi",
-      "change": "NEW",
-      "today_count": 2,
-      "yesterday_count": 0,
-      "confidence": "low",
-      "platforms": [
-        "youtube"
-      ],
-      "sample_note": "오늘 2건 (신규)"
-    },
-    {
-      "keyword": "ke",
-      "change": "+100%",
-      "today_count": 2,
-      "yesterday_count": 1,
-      "confidence": "low",
-      "platforms": [
-        "youtube"
-      ],
-      "sample_note": "오늘 2건, 어제 1건 기준"
-    },
-    {
-      "keyword": "scout",
+      "keyword": "실시간",
       "change": "NEW",
       "today_count": 2,
       "yesterday_count": 0,
@@ -230,13 +230,6 @@
   ],
   "declining": [
     {
-      "keyword": "#shorts",
-      "change": "-7%",
-      "today_count": 14,
-      "yesterday_count": 15,
-      "confidence": "high"
-    },
-    {
       "keyword": "trend",
       "change": "-21%",
       "today_count": 11,
@@ -244,18 +237,11 @@
       "confidence": "high"
     },
     {
-      "keyword": "#viral",
-      "change": "-8%",
-      "today_count": 11,
-      "yesterday_count": 12,
-      "confidence": "high"
-    },
-    {
       "keyword": "dance",
-      "change": "-60%",
-      "today_count": 4,
+      "change": "-40%",
+      "today_count": 6,
       "yesterday_count": 10,
-      "confidence": "low"
+      "confidence": "medium"
     },
     {
       "keyword": "huss",
@@ -266,8 +252,8 @@
     },
     {
       "keyword": "#dance",
-      "change": "-75%",
-      "today_count": 1,
+      "change": "-50%",
+      "today_count": 2,
       "yesterday_count": 4,
       "confidence": "low"
     },
@@ -298,11 +284,33 @@
       "today_count": 2,
       "yesterday_count": 3,
       "confidence": "low"
+    },
+    {
+      "keyword": "lifehacks",
+      "change": "-33%",
+      "today_count": 2,
+      "yesterday_count": 3,
+      "confidence": "low"
+    },
+    {
+      "keyword": "トレンド",
+      "change": "-33%",
+      "today_count": 2,
+      "yesterday_count": 3,
+      "confidence": "low"
     }
   ],
   "new_entries": [
+    "hus",
     "kpop",
-    "udhayanidhi"
+    "최신가요",
+    "실시간",
+    "인기차트",
+    "멜론차트",
+    "노래모음",
+    "플레이리스트",
+    "멜론",
+    "종합차트"
   ],
   "cross_platform_hot": []
 }
