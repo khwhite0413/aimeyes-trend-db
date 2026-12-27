@@ -1,36 +1,36 @@
 {
   "mode": "fashion",
   "week_range": {
-    "from": "2026-12-20",
-    "to": "2026-12-26"
+    "from": "2026-12-21",
+    "to": "2026-12-27"
   },
   "days_analyzed": 7,
   "confidence": "high",
   "top_rising": [
     {
       "keyword": "outfit",
-      "growth": "+67%",
-      "total_mentions": 91
-    },
-    {
-      "keyword": "ootd",
-      "growth": "+67%",
-      "total_mentions": 64
+      "growth": "+40%",
+      "total_mentions": 96
     },
     {
       "keyword": "무스탕",
-      "growth": "+43%",
-      "total_mentions": 62
-    },
-    {
-      "keyword": "#ootd",
-      "growth": "+100%",
-      "total_mentions": 60
+      "growth": "+25%",
+      "total_mentions": 65
     },
     {
       "keyword": "#fashion",
-      "growth": "+60%",
-      "total_mentions": 55
+      "growth": "+17%",
+      "total_mentions": 57
+    },
+    {
+      "keyword": "버버리패딩",
+      "growth": "+33%",
+      "total_mentions": 51
+    },
+    {
+      "keyword": "여자무스탕",
+      "growth": "+75%",
+      "total_mentions": 39
     }
   ],
   "most_cross_platform": [
@@ -43,7 +43,7 @@
       "count": 2
     },
     {
-      "keyword": "퍼자켓",
+      "keyword": "코트",
       "platforms": [
         "naver",
         "youtube"
@@ -51,7 +51,7 @@
       "count": 2
     },
     {
-      "keyword": "원피스",
+      "keyword": "퍼자켓",
       "platforms": [
         "naver",
         "youtube"
