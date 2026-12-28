@@ -2,11 +2,22 @@
   "date": "2026-12-28",
   "mode": "general",
   "compared_to": "2026-12-27",
-  "total_keywords_today": 483,
+  "total_keywords_today": 476,
   "total_keywords_yesterday": 512,
-  "data_days_available": 92,
+  "data_days_available": 91,
   "overall_confidence": "high",
   "rising": [
+    {
+      "keyword": "#viral",
+      "change": "+7%",
+      "today_count": 15,
+      "yesterday_count": 14,
+      "confidence": "high",
+      "platforms": [
+        "youtube"
+      ],
+      "sample_note": "오늘 15건, 어제 14건 기준"
+    },
     {
       "keyword": "무스탕",
       "change": "+10%",
@@ -31,17 +42,50 @@
     },
     {
       "keyword": "dance",
-      "change": "+17%",
-      "today_count": 7,
+      "change": "+33%",
+      "today_count": 8,
       "yesterday_count": 6,
       "confidence": "medium",
       "platforms": [
         "youtube"
       ],
-      "sample_note": "오늘 7건, 어제 6건 기준"
+      "sample_note": "오늘 8건, 어제 6건 기준"
     },
     {
-      "keyword": "survival",
+      "keyword": "diy",
+      "change": "+50%",
+      "today_count": 6,
+      "yesterday_count": 4,
+      "confidence": "medium",
+      "platforms": [
+        "youtube"
+      ],
+      "sample_note": "오늘 6건, 어제 4건 기준"
+    },
+    {
+      "keyword": "요즘",
+      "change": "+67%",
+      "today_count": 5,
+      "yesterday_count": 3,
+      "confidence": "medium",
+      "platforms": [
+        "youtube"
+      ],
+      "sample_note": "오늘 5건, 어제 3건 기준"
+    },
+    {
+      "keyword": "#diy",
+      "change": "+25%",
+      "today_count": 5,
+      "yesterday_count": 4,
+      "confidence": "medium",
+      "platforms": [
+        "youtube"
+      ],
+      "sample_note": "오늘 5건, 어제 4건 기준"
+    },
+    {
+      "keyword": "#lifehack",
       "change": "+300%",
       "today_count": 4,
       "yesterday_count": 1,
@@ -52,7 +96,18 @@
       "sample_note": "오늘 4건, 어제 1건 기준"
     },
     {
-      "keyword": "#trend",
+      "keyword": "lifehack",
+      "change": "+300%",
+      "today_count": 4,
+      "yesterday_count": 1,
+      "confidence": "low",
+      "platforms": [
+        "youtube"
+      ],
+      "sample_note": "오늘 4건, 어제 1건 기준"
+    },
+    {
+      "keyword": "유행하는",
       "change": "+50%",
       "today_count": 3,
       "yesterday_count": 2,
@@ -63,7 +118,7 @@
       "sample_note": "오늘 3건, 어제 2건 기준"
     },
     {
-      "keyword": "#fyp",
+      "keyword": "hack",
       "change": "+200%",
       "today_count": 3,
       "yesterday_count": 1,
@@ -74,40 +129,7 @@
       "sample_note": "오늘 3건, 어제 1건 기준"
     },
     {
-      "keyword": "#camping",
-      "change": "+200%",
-      "today_count": 3,
-      "yesterday_count": 1,
-      "confidence": "low",
-      "platforms": [
-        "youtube"
-      ],
-      "sample_note": "오늘 3건, 어제 1건 기준"
-    },
-    {
-      "keyword": "#outdoors",
-      "change": "+200%",
-      "today_count": 3,
-      "yesterday_count": 1,
-      "confidence": "low",
-      "platforms": [
-        "youtube"
-      ],
-      "sample_note": "오늘 3건, 어제 1건 기준"
-    },
-    {
-      "keyword": "camping",
-      "change": "+200%",
-      "today_count": 3,
-      "yesterday_count": 1,
-      "confidence": "low",
-      "platforms": [
-        "youtube"
-      ],
-      "sample_note": "오늘 3건, 어제 1건 기준"
-    },
-    {
-      "keyword": "outdoors",
+      "keyword": "survival",
       "change": "+200%",
       "today_count": 3,
       "yesterday_count": 1,
@@ -204,28 +226,6 @@
         "youtube"
       ],
       "sample_note": "오늘 2건, 어제 1건 기준"
-    },
-    {
-      "keyword": "jasmin",
-      "change": "+100%",
-      "today_count": 2,
-      "yesterday_count": 1,
-      "confidence": "low",
-      "platforms": [
-        "youtube"
-      ],
-      "sample_note": "오늘 2건, 어제 1건 기준"
-    },
-    {
-      "keyword": "james",
-      "change": "+100%",
-      "today_count": 2,
-      "yesterday_count": 1,
-      "confidence": "low",
-      "platforms": [
-        "youtube"
-      ],
-      "sample_note": "오늘 2건, 어제 1건 기준"
     }
   ],
   "declining": [
@@ -238,16 +238,23 @@
     },
     {
       "keyword": "#trending",
-      "change": "-17%",
-      "today_count": 10,
+      "change": "-8%",
+      "today_count": 11,
       "yesterday_count": 12,
       "confidence": "high"
     },
     {
       "keyword": "challenge",
-      "change": "-60%",
-      "today_count": 2,
+      "change": "-20%",
+      "today_count": 4,
       "yesterday_count": 5,
+      "confidence": "low"
+    },
+    {
+      "keyword": "2026년",
+      "change": "-25%",
+      "today_count": 3,
+      "yesterday_count": 4,
       "confidence": "low"
     },
     {
@@ -258,9 +265,16 @@
       "confidence": "low"
     },
     {
+      "keyword": "#tiktok",
+      "change": "-25%",
+      "today_count": 3,
+      "yesterday_count": 4,
+      "confidence": "low"
+    },
+    {
       "keyword": "#recipe",
-      "change": "-50%",
-      "today_count": 2,
+      "change": "-25%",
+      "today_count": 3,
       "yesterday_count": 4,
       "confidence": "low"
     },
@@ -272,28 +286,14 @@
       "confidence": "low"
     },
     {
-      "keyword": "#ytshorts",
-      "change": "-67%",
-      "today_count": 1,
-      "yesterday_count": 3,
-      "confidence": "low"
-    },
-    {
-      "keyword": "ytshorts",
-      "change": "-67%",
-      "today_count": 1,
-      "yesterday_count": 3,
-      "confidence": "low"
-    },
-    {
-      "keyword": "ki",
+      "keyword": "12월",
       "change": "-33%",
       "today_count": 2,
       "yesterday_count": 3,
       "confidence": "low"
     },
     {
-      "keyword": "하프코트",
+      "keyword": "#lifehacks",
       "change": "-33%",
       "today_count": 2,
       "yesterday_count": 3,
