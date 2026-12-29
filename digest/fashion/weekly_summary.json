@@ -1,36 +1,36 @@
 {
   "mode": "fashion",
   "week_range": {
-    "from": "2026-12-22",
-    "to": "2026-12-28"
+    "from": "2026-12-23",
+    "to": "2026-12-29"
   },
   "days_analyzed": 7,
   "confidence": "high",
   "top_rising": [
     {
-      "keyword": "outfit",
-      "growth": "+8%",
-      "total_mentions": 98
-    },
-    {
       "keyword": "무스탕",
       "growth": "+22%",
-      "total_mentions": 68
+      "total_mentions": 70
     },
     {
       "keyword": "버버리패딩",
       "growth": "+29%",
-      "total_mentions": 54
+      "total_mentions": 56
     },
     {
-      "keyword": "haul",
-      "growth": "+14%",
-      "total_mentions": 43
+      "keyword": "에고이스트",
+      "growth": "+125%",
+      "total_mentions": 47
     },
     {
       "keyword": "여자무스탕",
-      "growth": "+75%",
-      "total_mentions": 42
+      "growth": "+60%",
+      "total_mentions": 46
+    },
+    {
+      "keyword": "haul",
+      "growth": "+60%",
+      "total_mentions": 44
     }
   ],
   "most_cross_platform": [
@@ -63,14 +63,6 @@
       "platforms": [
         "naver",
         "youtube"
-      ],
-      "count": 2
-    },
-    {
-      "keyword": "재난문자",
-      "platforms": [
-        "google_trends",
-        "x_twitter"
       ],
       "count": 2
     }

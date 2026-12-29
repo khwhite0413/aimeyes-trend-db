@@ -1,36 +1,36 @@
 {
   "mode": "general",
   "week_range": {
-    "from": "2026-12-22",
-    "to": "2026-12-28"
+    "from": "2026-12-23",
+    "to": "2026-12-29"
   },
   "days_analyzed": 7,
   "confidence": "high",
   "top_rising": [
     {
       "keyword": "#shorts",
-      "growth": "+55%",
-      "total_mentions": 104
+      "growth": "+50%",
+      "total_mentions": 111
+    },
+    {
+      "keyword": "#viral",
+      "growth": "+13%",
+      "total_mentions": 98
     },
     {
       "keyword": "trend",
-      "growth": "+9%",
-      "total_mentions": 82
+      "growth": "+30%",
+      "total_mentions": 84
     },
     {
       "keyword": "무스탕",
       "growth": "+22%",
-      "total_mentions": 68
+      "total_mentions": 70
     },
     {
       "keyword": "#trending",
-      "growth": "+83%",
-      "total_mentions": 62
-    },
-    {
-      "keyword": "dance",
-      "growth": "+60%",
-      "total_mentions": 54
+      "growth": "+67%",
+      "total_mentions": 66
     }
   ],
   "most_cross_platform": [
@@ -49,22 +49,6 @@
         "youtube"
       ],
       "count": 2
-    },
-    {
-      "keyword": "재난문자",
-      "platforms": [
-        "google_trends",
-        "x_twitter"
-      ],
-      "count": 2
-    },
-    {
-      "keyword": "두번째 시그널",
-      "platforms": [
-        "google_trends",
-        "x_twitter"
-      ],
-      "count": 2
     }
   ],
   "naver_shopping_hot": [
@@ -77,12 +61,12 @@
   "top_keywords_overall": [
     "#shorts",
     "#viral",
+    "trend",
     "경량패딩",
     "에르노패딩",
     "퍼자켓",
     "몽클레어패딩",
     "막스마라패딩",
-    "trend",
     "무스탕",
     "#trending"
   ]
