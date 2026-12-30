@@ -35,9 +35,17 @@
   ],
   "most_cross_platform": [
     {
-      "keyword": "클스마스",
+      "keyword": "2027년",
       "platforms": [
-        "x_twitter",
+        "google_trends",
+        "youtube"
+      ],
+      "count": 2
+    },
+    {
+      "keyword": "니트",
+      "platforms": [
+        "naver",
         "youtube"
       ],
       "count": 2
@@ -47,14 +55,6 @@
       "platforms": [
         "x_twitter",
         "youtube"
-      ],
-      "count": 2
-    },
-    {
-      "keyword": "mbc 방송연예대상",
-      "platforms": [
-        "google_trends",
-        "x_twitter"
       ],
       "count": 2
     },
