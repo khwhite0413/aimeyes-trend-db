@@ -1,69 +1,80 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "mode": "fashion",
-  "compared_to": "2026-12-29",
-  "total_keywords_today": 506,
-  "total_keywords_yesterday": 487,
-  "data_days_available": 91,
+  "compared_to": "2026-12-30",
+  "total_keywords_today": 500,
+  "total_keywords_yesterday": 506,
+  "data_days_available": 92,
   "overall_confidence": "high",
   "rising": [
     {
-      "keyword": "버버리패딩",
-      "change": "+11%",
-      "today_count": 10,
-      "yesterday_count": 9,
-      "confidence": "medium",
-      "platforms": [
-        "naver"
-      ],
-      "sample_note": "오늘 10건, 어제 9건 기준"
-    },
-    {
-      "keyword": "에고이스트",
-      "change": "+11%",
-      "today_count": 10,
-      "yesterday_count": 9,
-      "confidence": "medium",
-      "platforms": [
-        "naver"
-      ],
-      "sample_note": "오늘 10건, 어제 9건 기준"
-    },
-    {
-      "keyword": "haul",
-      "change": "+12%",
+      "keyword": "outfit",
+      "change": "+29%",
       "today_count": 9,
-      "yesterday_count": 8,
+      "yesterday_count": 7,
       "confidence": "medium",
       "platforms": [
         "youtube"
       ],
-      "sample_note": "오늘 9건, 어제 8건 기준"
-    },
-    {
-      "keyword": "trends",
-      "change": "+25%",
-      "today_count": 5,
-      "yesterday_count": 4,
-      "confidence": "medium",
-      "platforms": [
-        "youtube"
-      ],
-      "sample_note": "오늘 5건, 어제 4건 기준"
-    },
-    {
-      "keyword": "코디",
-      "change": "+25%",
-      "today_count": 5,
-      "yesterday_count": 4,
-      "confidence": "medium",
-      "platforms": [
-        "youtube"
-      ],
-      "sample_note": "오늘 5건, 어제 4건 기준"
+      "sample_note": "오늘 9건, 어제 7건 기준"
     },
     {
       "keyword": "winter",
+      "change": "+50%",
+      "today_count": 6,
+      "yesterday_count": 4,
+      "confidence": "medium",
+      "platforms": [
+        "youtube"
+      ],
+      "sample_note": "오늘 6건, 어제 4건 기준"
+    },
+    {
+      "keyword": "#ootd",
+      "change": "+50%",
+      "today_count": 6,
+      "yesterday_count": 4,
+      "confidence": "medium",
+      "platforms": [
+        "youtube"
+      ],
+      "sample_note": "오늘 6건, 어제 4건 기준"
+    },
+    {
+      "keyword": "ootd",
+      "change": "+50%",
+      "today_count": 6,
+      "yesterday_count": 4,
+      "confidence": "medium",
+      "platforms": [
+        "youtube"
+      ],
+      "sample_note": "오늘 6건, 어제 4건 기준"
+    },
+    {
+      "keyword": "#shorts",
+      "change": "+100%",
+      "today_count": 6,
+      "yesterday_count": 3,
+      "confidence": "medium",
+      "platforms": [
+        "youtube"
+      ],
+      "sample_note": "오늘 6건, 어제 3건 기준"
+    },
+    {
+      "keyword": "패션",
+      "change": "+67%",
+      "today_count": 5,
+      "yesterday_count": 3,
+      "confidence": "medium",
+      "platforms": [
+        "youtube"
+      ],
+      "sample_note": "오늘 5건, 어제 3건 기준"
+    },
+    {
+      "keyword": "look",
       "change": "+33%",
       "today_count": 4,
       "yesterday_count": 3,
@@ -74,63 +85,62 @@
       "sample_note": "오늘 4건, 어제 3건 기준"
     },
     {
-      "keyword": "trend",
-      "change": "+33%",
-      "today_count": 4,
-      "yesterday_count": 3,
+      "keyword": "vs",
+      "change": "+200%",
+      "today_count": 3,
+      "yesterday_count": 1,
       "confidence": "low",
       "platforms": [
         "youtube"
       ],
-      "sample_note": "오늘 4건, 어제 3건 기준"
+      "sample_note": "오늘 3건, 어제 1건 기준"
     },
     {
-      "keyword": "#fyp",
-      "change": "+33%",
-      "today_count": 4,
-      "yesterday_count": 3,
+      "keyword": "가방",
+      "change": "+200%",
+      "today_count": 3,
+      "yesterday_count": 1,
       "confidence": "low",
       "platforms": [
         "youtube"
       ],
-      "sample_note": "오늘 4건, 어제 3건 기준"
+      "sample_note": "오늘 3건, 어제 1건 기준"
     },
     {
-      "keyword": "여성패딩바지",
-      "change": "+33%",
-      "today_count": 4,
-      "yesterday_count": 3,
-      "confidence": "low",
-      "platforms": [
-        "naver"
-      ],
-      "sample_note": "오늘 4건, 어제 3건 기준"
-    },
-    {
-      "keyword": "뉴발란스패딩",
+      "keyword": "#fashion",
       "change": "+50%",
       "today_count": 3,
       "yesterday_count": 2,
       "confidence": "low",
       "platforms": [
-        "naver"
+        "youtube"
       ],
       "sample_note": "오늘 3건, 어제 2건 기준"
     },
     {
-      "keyword": "2027년",
+      "keyword": "#outfit",
+      "change": "+50%",
+      "today_count": 3,
+      "yesterday_count": 2,
+      "confidence": "low",
+      "platforms": [
+        "youtube"
+      ],
+      "sample_note": "오늘 3건, 어제 2건 기준"
+    },
+    {
+      "keyword": "지는",
       "change": "+100%",
       "today_count": 2,
       "yesterday_count": 1,
       "confidence": "low",
       "platforms": [
-        "google_trends",
         "youtube"
       ],
       "sample_note": "오늘 2건, 어제 1건 기준"
     },
     {
-      "keyword": "꾸안꾸",
+      "keyword": "트렌드",
       "change": "NEW",
       "today_count": 2,
       "yesterday_count": 0,
@@ -141,63 +151,7 @@
       "sample_note": "오늘 2건 (신규)"
     },
     {
-      "keyword": "스타일",
-      "change": "+100%",
-      "today_count": 2,
-      "yesterday_count": 1,
-      "confidence": "low",
-      "platforms": [
-        "youtube"
-      ],
-      "sample_note": "오늘 2건, 어제 1건 기준"
-    },
-    {
-      "keyword": "연말",
-      "change": "+100%",
-      "today_count": 2,
-      "yesterday_count": 1,
-      "confidence": "low",
-      "platforms": [
-        "youtube"
-      ],
-      "sample_note": "오늘 2건, 어제 1건 기준"
-    },
-    {
-      "keyword": "니트",
-      "change": "+100%",
-      "today_count": 2,
-      "yesterday_count": 1,
-      "confidence": "low",
-      "platforms": [
-        "naver",
-        "youtube"
-      ],
-      "sample_note": "오늘 2건, 어제 1건 기준"
-    },
-    {
-      "keyword": "que",
-      "change": "+100%",
-      "today_count": 2,
-      "yesterday_count": 1,
-      "confidence": "low",
-      "platforms": [
-        "youtube"
-      ],
-      "sample_note": "오늘 2건, 어제 1건 기준"
-    },
-    {
-      "keyword": "#edit",
-      "change": "+100%",
-      "today_count": 2,
-      "yesterday_count": 1,
-      "confidence": "low",
-      "platforms": [
-        "youtube"
-      ],
-      "sample_note": "오늘 2건, 어제 1건 기준"
-    },
-    {
-      "keyword": "#trend",
+      "keyword": "세련된",
       "change": "NEW",
       "today_count": 2,
       "yesterday_count": 0,
@@ -208,7 +162,7 @@
       "sample_note": "오늘 2건 (신규)"
     },
     {
-      "keyword": "edit",
+      "keyword": "#style",
       "change": "+100%",
       "today_count": 2,
       "yesterday_count": 1,
@@ -219,7 +173,18 @@
       "sample_note": "오늘 2건, 어제 1건 기준"
     },
     {
-      "keyword": "trying",
+      "keyword": "yoonchae",
+      "change": "NEW",
+      "today_count": 2,
+      "yesterday_count": 0,
+      "confidence": "low",
+      "platforms": [
+        "youtube"
+      ],
+      "sample_note": "오늘 2건 (신규)"
+    },
+    {
+      "keyword": "outfits",
       "change": "+100%",
       "today_count": 2,
       "yesterday_count": 1,
@@ -228,93 +193,118 @@
         "youtube"
       ],
       "sample_note": "오늘 2건, 어제 1건 기준"
+    },
+    {
+      "keyword": "#winter",
+      "change": "+100%",
+      "today_count": 2,
+      "yesterday_count": 1,
+      "confidence": "low",
+      "platforms": [
+        "youtube"
+      ],
+      "sample_note": "오늘 2건, 어제 1건 기준"
+    },
+    {
+      "keyword": "favourite",
+      "change": "+100%",
+      "today_count": 2,
+      "yesterday_count": 1,
+      "confidence": "low",
+      "platforms": [
+        "youtube"
+      ],
+      "sample_note": "오늘 2건, 어제 1건 기준"
+    },
+    {
+      "keyword": "hijab",
+      "change": "NEW",
+      "today_count": 2,
+      "yesterday_count": 0,
+      "confidence": "low",
+      "platforms": [
+        "youtube"
+      ],
+      "sample_note": "오늘 2건 (신규)"
     }
   ],
   "declining": [
     {
       "keyword": "fashion",
-      "change": "-25%",
-      "today_count": 12,
-      "yesterday_count": 16,
+      "change": "-17%",
+      "today_count": 10,
+      "yesterday_count": 12,
       "confidence": "high"
     },
     {
-      "keyword": "outfit",
-      "change": "-36%",
-      "today_count": 7,
-      "yesterday_count": 11,
+      "keyword": "haul",
+      "change": "-11%",
+      "today_count": 8,
+      "yesterday_count": 9,
       "confidence": "medium"
     },
     {
-      "keyword": "여자무스탕",
-      "change": "-12%",
-      "today_count": 7,
-      "yesterday_count": 8,
+      "keyword": "christmas",
+      "change": "-29%",
+      "today_count": 5,
+      "yesterday_count": 7,
       "confidence": "medium"
     },
     {
-      "keyword": "style",
-      "change": "-33%",
-      "today_count": 4,
-      "yesterday_count": 6,
-      "confidence": "low"
-    },
-    {
-      "keyword": "#ootd",
-      "change": "-33%",
-      "today_count": 4,
-      "yesterday_count": 6,
+      "keyword": "trends",
+      "change": "-40%",
+      "today_count": 3,
+      "yesterday_count": 5,
       "confidence": "low"
     },
     {
       "keyword": "#ファッション",
-      "change": "-17%",
-      "today_count": 5,
-      "yesterday_count": 6,
-      "confidence": "medium"
-    },
-    {
-      "keyword": "ootd",
-      "change": "-33%",
-      "today_count": 4,
-      "yesterday_count": 6,
-      "confidence": "low"
-    },
-    {
-      "keyword": "ファッション",
-      "change": "-17%",
-      "today_count": 5,
-      "yesterday_count": 6,
-      "confidence": "medium"
-    },
-    {
-      "keyword": "amp",
       "change": "-20%",
       "today_count": 4,
       "yesterday_count": 5,
       "confidence": "low"
     },
     {
-      "keyword": "#fashion",
-      "change": "-60%",
-      "today_count": 2,
+      "keyword": "ファッション",
+      "change": "-20%",
+      "today_count": 4,
       "yesterday_count": 5,
+      "confidence": "low"
+    },
+    {
+      "keyword": "#fyp",
+      "change": "-50%",
+      "today_count": 2,
+      "yesterday_count": 4,
+      "confidence": "low"
+    },
+    {
+      "keyword": "#haul",
+      "change": "-25%",
+      "today_count": 3,
+      "yesterday_count": 4,
+      "confidence": "low"
+    },
+    {
+      "keyword": "하울",
+      "change": "-33%",
+      "today_count": 2,
+      "yesterday_count": 3,
+      "confidence": "low"
+    },
+    {
+      "keyword": "#christmas",
+      "change": "-33%",
+      "today_count": 2,
+      "yesterday_count": 3,
       "confidence": "low"
     }
   ],
   "new_entries": [
-    "꾸안꾸"
+    "트렌드",
+    "세련된"
   ],
   "cross_platform_hot": [
-    {
-      "keyword": "2027년",
-      "platform_count": 2,
-      "platforms": [
-        "google_trends",
-        "youtube"
-      ],
-      "total_count": 2
-    },
     {
       "keyword": "니트",
       "platform_count": 2,
