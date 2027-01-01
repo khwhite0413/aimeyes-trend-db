@@ -2,21 +2,32 @@
   "date": "2027-01-01",
   "mode": "general",
   "compared_to": "2026-12-31",
-  "total_keywords_today": 437,
+  "total_keywords_today": 457,
   "total_keywords_yesterday": 443,
-  "data_days_available": 92,
+  "data_days_available": 91,
   "overall_confidence": "high",
   "rising": [
     {
-      "keyword": "#viral",
-      "change": "+6%",
-      "today_count": 18,
-      "yesterday_count": 17,
+      "keyword": "#shorts",
+      "change": "+5%",
+      "today_count": 21,
+      "yesterday_count": 20,
       "confidence": "high",
       "platforms": [
         "youtube"
       ],
-      "sample_note": "오늘 18건, 어제 17건 기준"
+      "sample_note": "오늘 21건, 어제 20건 기준"
+    },
+    {
+      "keyword": "#trending",
+      "change": "+18%",
+      "today_count": 13,
+      "yesterday_count": 11,
+      "confidence": "high",
+      "platforms": [
+        "youtube"
+      ],
+      "sample_note": "오늘 13건, 어제 11건 기준"
     },
     {
       "keyword": "dance",
@@ -41,37 +52,48 @@
       "sample_note": "오늘 11건, 어제 10건 기준"
     },
     {
-      "keyword": "trend",
-      "change": "+25%",
-      "today_count": 10,
-      "yesterday_count": 8,
-      "confidence": "medium",
-      "platforms": [
-        "youtube"
-      ],
-      "sample_note": "오늘 10건, 어제 8건 기준"
-    },
-    {
-      "keyword": "#dance",
-      "change": "+17%",
-      "today_count": 7,
-      "yesterday_count": 6,
-      "confidence": "medium",
-      "platforms": [
-        "youtube"
-      ],
-      "sample_note": "오늘 7건, 어제 6건 기준"
-    },
-    {
       "keyword": "diy",
-      "change": "+17%",
-      "today_count": 7,
+      "change": "+50%",
+      "today_count": 9,
       "yesterday_count": 6,
       "confidence": "medium",
       "platforms": [
         "youtube"
       ],
-      "sample_note": "오늘 7건, 어제 6건 기준"
+      "sample_note": "오늘 9건, 어제 6건 기준"
+    },
+    {
+      "keyword": "#lifehack",
+      "change": "+40%",
+      "today_count": 7,
+      "yesterday_count": 5,
+      "confidence": "medium",
+      "platforms": [
+        "youtube"
+      ],
+      "sample_note": "오늘 7건, 어제 5건 기준"
+    },
+    {
+      "keyword": "lifehack",
+      "change": "+40%",
+      "today_count": 7,
+      "yesterday_count": 5,
+      "confidence": "medium",
+      "platforms": [
+        "youtube"
+      ],
+      "sample_note": "오늘 7건, 어제 5건 기준"
+    },
+    {
+      "keyword": "#diy",
+      "change": "+40%",
+      "today_count": 7,
+      "yesterday_count": 5,
+      "confidence": "medium",
+      "platforms": [
+        "youtube"
+      ],
+      "sample_note": "오늘 7건, 어제 5건 기준"
     },
     {
       "keyword": "#fyp",
@@ -85,59 +107,15 @@
       "sample_note": "오늘 6건, 어제 5건 기준"
     },
     {
-      "keyword": "#lifehack",
-      "change": "+20%",
-      "today_count": 6,
-      "yesterday_count": 5,
-      "confidence": "medium",
-      "platforms": [
-        "youtube"
-      ],
-      "sample_note": "오늘 6건, 어제 5건 기준"
-    },
-    {
-      "keyword": "lifehack",
-      "change": "+20%",
-      "today_count": 6,
-      "yesterday_count": 5,
-      "confidence": "medium",
-      "platforms": [
-        "youtube"
-      ],
-      "sample_note": "오늘 6건, 어제 5건 기준"
-    },
-    {
-      "keyword": "#diy",
-      "change": "+20%",
-      "today_count": 6,
-      "yesterday_count": 5,
-      "confidence": "medium",
-      "platforms": [
-        "youtube"
-      ],
-      "sample_note": "오늘 6건, 어제 5건 기준"
-    },
-    {
-      "keyword": "2026년",
-      "change": "+25%",
-      "today_count": 5,
-      "yesterday_count": 4,
-      "confidence": "medium",
-      "platforms": [
-        "youtube"
-      ],
-      "sample_note": "오늘 5건, 어제 4건 기준"
-    },
-    {
       "keyword": "trends",
-      "change": "+25%",
-      "today_count": 5,
+      "change": "+50%",
+      "today_count": 6,
       "yesterday_count": 4,
       "confidence": "medium",
       "platforms": [
         "youtube"
       ],
-      "sample_note": "오늘 5건, 어제 4건 기준"
+      "sample_note": "오늘 6건, 어제 4건 기준"
     },
     {
       "keyword": "여성패딩바지",
@@ -151,6 +129,17 @@
       "sample_note": "오늘 5건, 어제 4건 기준"
     },
     {
+      "keyword": "요즘",
+      "change": "+33%",
+      "today_count": 4,
+      "yesterday_count": 3,
+      "confidence": "low",
+      "platforms": [
+        "youtube"
+      ],
+      "sample_note": "오늘 4건, 어제 3건 기준"
+    },
+    {
       "keyword": "satisfying",
       "change": "+33%",
       "today_count": 4,
@@ -162,18 +151,18 @@
       "sample_note": "오늘 4건, 어제 3건 기준"
     },
     {
-      "keyword": "#trend",
-      "change": "+33%",
+      "keyword": "idea",
+      "change": "+100%",
       "today_count": 4,
-      "yesterday_count": 3,
+      "yesterday_count": 2,
       "confidence": "low",
       "platforms": [
         "youtube"
       ],
-      "sample_note": "오늘 4건, 어제 3건 기준"
+      "sample_note": "오늘 4건, 어제 2건 기준"
     },
     {
-      "keyword": "12월",
+      "keyword": "many",
       "change": "+50%",
       "today_count": 3,
       "yesterday_count": 2,
@@ -184,7 +173,7 @@
       "sample_note": "오늘 3건, 어제 2건 기준"
     },
     {
-      "keyword": "idea",
+      "keyword": "know",
       "change": "+50%",
       "today_count": 3,
       "yesterday_count": 2,
@@ -206,6 +195,17 @@
       "sample_note": "오늘 3건, 어제 2건 기준"
     },
     {
+      "keyword": "#viralvideo",
+      "change": "+200%",
+      "today_count": 3,
+      "yesterday_count": 1,
+      "confidence": "low",
+      "platforms": [
+        "youtube"
+      ],
+      "sample_note": "오늘 3건, 어제 1건 기준"
+    },
+    {
       "keyword": "youtubeshorts",
       "change": "+50%",
       "today_count": 3,
@@ -217,7 +217,7 @@
       "sample_note": "오늘 3건, 어제 2건 기준"
     },
     {
-      "keyword": "最新tiktokメドレー",
+      "keyword": "paratha",
       "change": "+50%",
       "today_count": 3,
       "yesterday_count": 2,
@@ -230,17 +230,10 @@
   ],
   "declining": [
     {
-      "keyword": "#shorts",
-      "change": "-5%",
-      "today_count": 19,
-      "yesterday_count": 20,
-      "confidence": "high"
-    },
-    {
-      "keyword": "#trending",
-      "change": "-18%",
-      "today_count": 9,
-      "yesterday_count": 11,
+      "keyword": "trend",
+      "change": "-38%",
+      "today_count": 5,
+      "yesterday_count": 8,
       "confidence": "medium"
     },
     {
@@ -258,9 +251,16 @@
       "confidence": "low"
     },
     {
-      "keyword": "#tiktok",
-      "change": "-25%",
-      "today_count": 3,
+      "keyword": "#funny",
+      "change": "-50%",
+      "today_count": 2,
+      "yesterday_count": 4,
+      "confidence": "low"
+    },
+    {
+      "keyword": "funny",
+      "change": "-50%",
+      "today_count": 2,
       "yesterday_count": 4,
       "confidence": "low"
     },
@@ -279,21 +279,21 @@
       "confidence": "low"
     },
     {
-      "keyword": "#yt",
-      "change": "-33%",
-      "today_count": 2,
-      "yesterday_count": 3,
-      "confidence": "low"
-    },
-    {
-      "keyword": "yt",
-      "change": "-33%",
-      "today_count": 2,
+      "keyword": "#trend",
+      "change": "-67%",
+      "today_count": 1,
       "yesterday_count": 3,
       "confidence": "low"
     },
     {
       "keyword": "#cooking",
+      "change": "-67%",
+      "today_count": 1,
+      "yesterday_count": 3,
+      "confidence": "low"
+    },
+    {
+      "keyword": "cooking",
       "change": "-67%",
       "today_count": 1,
       "yesterday_count": 3,
