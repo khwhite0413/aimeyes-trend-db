@@ -1,27 +1,27 @@
 {
-  "run_date": "2026-10-03",
-  "run_timestamp": "2026-10-03T17:51:29.157518+00:00",
-  "mode": "fashion",
+  "run_date": "2027-01-02",
+  "run_timestamp": "2027-01-02T05:13:28.041294+00:00",
+  "mode": "general",
   "results": {
     "youtube": {
       "status": "success",
-      "items": 102
+      "items": 105
     },
     "google_trends": {
       "status": "success",
-      "items": 113
+      "items": 59
     },
     "x_twitter": {
       "status": "success",
-      "items": 194
+      "items": 227
     },
     "naver": {
       "status": "success",
-      "items": 24
+      "items": 12
     },
     "pinterest": {
       "status": "success",
-      "items": 36
+      "items": 21
     }
   }
 }

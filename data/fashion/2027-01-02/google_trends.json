@@ -1,0 +1,924 @@
+{
+  "platform": "google_trends",
+  "mode": "fashion",
+  "countries": {
+    "KR": {
+      "trending_fashion": [],
+      "all_trending": [
+        {
+          "rank": 1,
+          "keyword": "한화솔루션",
+          "traffic": "100+",
+          "related_news": []
+        },
+        {
+          "rank": 2,
+          "keyword": "청년",
+          "traffic": "200+",
+          "related_news": [
+            {
+              "title": "[신년사] 김윤철 합천군수 \"민선 9기 약속 실천…변화와 성과로 보답\"",
+              "url": "https://www.yna.co.kr/view/AKR20261229149000052"
+            },
+            {
+              "title": "[신년사]최기영 봉화군수",
+              "url": "https://m.ekn.kr/view.php?key=20261230024589426"
+            },
+            {
+              "title": "합천군, 제야 군민대종 타종행사 열어… 33번 종소리로 새해 맞아",
+              "url": "https://view.asiae.co.kr/article/2027010120413734357"
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "keyword": "최정훈",
+          "traffic": "5000+",
+          "related_news": [
+            {
+              "title": "사고 낸 이서진, 한지민 앞 무릎 꿇고 ‘사죄’..뒷목까지 잡혔다 “경고음 무시” (‘그사친’)",
+              "url": "https://www.koreadaily.com/article/20270101160724047"
+            },
+            {
+              "title": "'10세 연하' 최정훈♥ 한지민, 감탄한 결혼식 \"우와 로맨틱해\"",
+              "url": "https://www.mt.co.kr/entertainment/2027/01/02/2027010207102727780"
+            },
+            {
+              "title": "‘그냥사람친구’, 벨기에 초콜릿 건 사진 콘테스트",
+              "url": "https://enter.etoday.co.kr/news/view/307485"
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "keyword": "정전",
+          "traffic": "100+",
+          "related_news": [
+            {
+              "title": "인천 논현동 일대 정전…5천여세대 한때 불편",
+              "url": "https://www.yna.co.kr/view/AKR20270102041000065"
+            },
+            {
+              "title": "​인천 남동구 일대 정전…아파트 등 490호 전기 끊겨",
+              "url": "https://news.kbs.co.kr/news/view.do?ncd=8754447"
+            },
+            {
+              "title": "인천 남동구 논현동 일대 정전… 엘리베이터 갇힘 신고 잇따라",
+              "url": "https://www.incheonilbo.com/news/articleView.html?idxno=1340626"
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "keyword": "moab",
+          "traffic": "1000+",
+          "related_news": [
+            {
+              "title": "New US-Israeli attacks target Iran’s top leaders and suspected chemical weapons sites: Live updates",
+              "url": "https://www.cnn.com/2027/01/01/world/live-news/us-iran-strikes"
+            },
+            {
+              "title": "Iran war live: Trump says Iran’s supreme leader may be dead after US strike",
+              "url": "https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran"
+            },
+            {
+              "title": "US and Israel Launch Joint Operations Three Weeks After Eisenkot Takes Office",
+              "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008920259"
+            }
+          ]
+        },
+        {
+          "rank": 6,
+          "keyword": "국채",
+          "traffic": "200+",
+          "related_news": [
+            {
+              "title": "이란 공격설·관세에 미국 국채금리 급등‥27년 만에 연말 최고치 전망",
+              "url": "https://imnews.imbc.com/news/2027/world/article/10004588_36925.html"
+            },
+            {
+              "title": "주식 포기하고 베팅한 안전자산의 배신…'6년째 하락' 국채, 속타는 서학개미",
+              "url": "https://www.etnews.com/20270101000061"
+            },
+            {
+              "title": "중동 전운에 유가·금리 동반 급등…美 10년물 금리 27년 만에 최고",
+              "url": "https://www.sedaily.com/article/20133451"
+            }
+          ]
+        },
+        {
+          "rank": 7,
+          "keyword": "불",
+          "traffic": "2000+",
+          "related_news": [
+            {
+              "title": "경기 평택시 노래방서 불…대피 중 1명 추락",
+              "url": "https://news.kbs.co.kr/news/view.do?ncd=8754425"
+            },
+            {
+              "title": "평택 유흥음식점서 새벽 화재…대피하던 주민 1명 추락·4명 연기 흡입",
+              "url": "https://www.kyeonggi.com/article/20270102580033"
+            },
+            {
+              "title": "평택 노래방서 불…5명 다쳐",
+              "url": "https://www.incheonilbo.com/news/articleView.html?idxno=1340621"
+            }
+          ]
+        },
+        {
+          "rank": 8,
+          "keyword": "자산",
+          "traffic": "5000+",
+          "related_news": [
+            {
+              "title": "청년층 투자도 양극화…상·하위층 보유액 51배 차이",
+              "url": "https://www.busan.com/view/busan/view.php?code=2026123116041543605"
+            },
+            {
+              "title": "“출발부터 다르네”...청년층 주식 투자도 양극화",
+              "url": "https://www.mk.co.kr/news/business/12246978"
+            },
+            {
+              "title": "‘부동산 상위 1%’ 기준가 34억원으로↑… 중위가격은 1000만원↓",
+              "url": "https://www.segye.com/newsView/20261227503015"
+            }
+          ]
+        },
+        {
+          "rank": 9,
+          "keyword": "이수정",
+          "traffic": "200+",
+          "related_news": [
+            {
+              "title": "'교수 해임' 이수정 \"9분 만에 삭제한 글로 27년 인생 박탈\"",
+              "url": "https://www.hankyung.com/article/2027010150407"
+            },
+            {
+              "title": "‘이재명 아들 병역 면제’ 허위 글 올린 이수정, 경기대서 해임",
+              "url": "https://www.khan.co.kr/article/202612301914001"
+            },
+            {
+              "title": "\"9분 만에 삭제한 글 하나로 내 인생 박탈\"...해임 통보받은 이수정, 결국 칼 빼들었다",
+              "url": "https://www.fnnews.com/news/202701012224110925"
+            }
+          ]
+        },
+        {
+          "rank": 10,
+          "keyword": "강성연",
+          "traffic": "200+",
+          "related_news": [
+            {
+              "title": "'재혼' 강성연, 훌쩍 큰 두 아들 사이에서 밝은 미소",
+              "url": "https://www.newsis.com/view/NISX20261230_0003929429"
+            },
+            {
+              "title": "“결국 지나가는 거였다” 강성연, ♥의사 남편에 기댄 채 환한 미소",
+              "url": "https://sports.donga.com/ent/article/all/20261230/135288655/1"
+            },
+            {
+              "title": "'의사♥' 강성연, 건강이상 근황..\"지독한 염증수치와 싸워\" 수척해진 얼굴",
+              "url": "https://www.koreadaily.com/article/20261224153146001"
+            }
+          ]
+        }
+      ],
+      "keyword_interest": [
+        {
+          "keyword": "무신사",
+          "interest_avg": 66,
+          "interest_max": 100,
+          "interest_latest": 72,
+          "rank": 1
+        },
+        {
+          "keyword": "지그재그",
+          "interest_avg": 5,
+          "interest_max": 18,
+          "interest_latest": 0,
+          "rank": 2
+        },
+        {
+          "keyword": "Y2K패션",
+          "interest_avg": 0,
+          "interest_max": 0,
+          "interest_latest": 0,
+          "rank": 3
+        },
+        {
+          "keyword": "미니멀코어",
+          "interest_avg": 0,
+          "interest_max": 0,
+          "interest_latest": 0,
+          "rank": 4
+        },
+        {
+          "keyword": "레이어링",
+          "interest_avg": 0,
+          "interest_max": 100,
+          "interest_latest": 0,
+          "rank": 5
+        },
+        {
+          "keyword": "스트릿패션",
+          "interest_avg": 0,
+          "interest_max": 0,
+          "interest_latest": 0,
+          "rank": 6
+        },
+        {
+          "keyword": "빈티지코디",
+          "interest_avg": 0,
+          "interest_max": 0,
+          "interest_latest": 0,
+          "rank": 7
+        },
+        {
+          "keyword": "OOTD",
+          "interest_avg": 0,
+          "interest_max": 5,
+          "interest_latest": 0,
+          "rank": 8
+        },
+        {
+          "keyword": "데일리룩",
+          "interest_avg": 0,
+          "interest_max": 0,
+          "interest_latest": 0,
+          "rank": 9
+        },
+        {
+          "keyword": "계절코디",
+          "interest_avg": 0,
+          "interest_max": 0,
+          "interest_latest": 0,
+          "rank": 10
+        }
+      ],
+      "related_queries": [],
+      "monitoring_keywords": [
+        "Y2K패션",
+        "미니멀코어",
+        "레이어링",
+        "스트릿패션",
+        "빈티지코디",
+        "OOTD",
+        "무신사",
+        "지그재그",
+        "데일리룩",
+        "계절코디",
+        "패션하울",
+        "코디룩북",
+        "뉴트럴톤",
+        "콜라주레이어링"
+      ]
+    },
+    "US": {
+      "trending_fashion": [],
+      "all_trending": [
+        {
+          "rank": 1,
+          "keyword": "justin timberlake",
+          "traffic": "2000+",
+          "related_news": [
+            {
+              "title": "Robbie Williams Defends Justin Timberlake After Docuseries Backlash: 'Have We Lost Our Minds?'",
+              "url": "https://www.complex.com/music/a/will-lavin/robbie-williams-defends-justin-timberlake-apple-tv-docuseries"
+            },
+            {
+              "title": "Jessica Biel Wants Justin Timberlake to ‘Pick Up the Phone and Thank’ Britney Spears for Defending Him",
+              "url": "https://starmagazine.com/jessica-biel-wants-justin-timberlake-to-pick-up-the-phone-and-thank-britney-spears-for-defending-him/"
+            },
+            {
+              "title": "Robbie Williams Wants to Match the Justin Timberlake Album That ‘Bombed.’ It Charted 39 Spots Above His U.S. Best",
+              "url": "https://www.yahoo.com/entertainment/music/new-albums/articles/robbie-williams-wants-match-justin-000056100.html"
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "keyword": "landman season 3",
+          "traffic": "2000+",
+          "related_news": [
+            {
+              "title": "Billy Bob Thornton Officially Reunites With Ali Larter in New Look at Taylor Sheridan’s ‘Landman’ Season 3",
+              "url": "https://www.imdb.com/news/ni66168037/?ref_=nmnw_art_perm"
+            },
+            {
+              "title": "When does Landman season 3 come out? Early 2027, but Paramount+ has not set a date",
+              "url": "https://www.nacionale.com/en/articles/when-does-landman-season-3-come-out-release-date-early-2027-paramount-plus"
+            },
+            {
+              "title": "Why 'Landman' Season 3 Is Taking Longer Than Expected and When Billy Bob Thornton Could Return",
+              "url": "https://www.wideopencountry.com/why-landman-season-3-is-taking-longer-than-expected/"
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "keyword": "綾瀬はるか",
+          "traffic": "200+",
+          "related_news": [
+            {
+              "title": "綾瀬はるか＆ジェシー 結婚発表 １１歳差婚「成長した姿をお届けできるように」…【コメント全文】",
+              "url": "https://news.yahoo.co.jp/pickup/6608544"
+            },
+            {
+              "title": "綾瀬はるかとSixTONESジェシーが結婚！　23年に映画で共演　24年に交際報道",
+              "url": "https://www.nikkansports.com/entertainment/news/202701020000507.html"
+            },
+            {
+              "title": "結婚発表》「『売れ残りだ』みたいなことを言う人はいます」綾瀬はるかが29歳で直面した“古い考え” 阿川佐和子に明かした「結婚と仕事」観（文春オンライン",
+              "url": "https://topics.smt.docomo.ne.jp/article/bunshun/entertainment/bunshun-95209?utm_source=dnews&utm_medium=article&utm_campaign=contentsmatch2"
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "keyword": "payton pritchard",
+          "traffic": "500+",
+          "related_news": [
+            {
+              "title": "Celtics 134-120 Cavaliers (Dec 28, 2026) Game Recap",
+              "url": "https://www.espn.com/nba/recap/_/gameId/401910208"
+            },
+            {
+              "title": "NBA season live updates: Anthony Davis traded to Warriors in season's first blockbuster - The Athletic",
+              "url": "https://www.nytimes.com/athletic/live-blogs/nba-news-games-schedule-scores-live-updates-2026/DF56Fwa9zsmf/"
+            },
+            {
+              "title": "Keys to the Game: Celtics 134, Cavaliers 120 | Boston Celtics",
+              "url": "https://celtics.com/news/game-recap-keys-20261228-clebos"
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "keyword": "ana gabriela amato cause of death",
+          "traffic": "500+",
+          "related_news": [
+            {
+              "title": "Cause of death revealed for Mexican soccer star Julián Quiñones’ wife",
+              "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/cause-death-revealed-mexican-soccer-040003220.html"
+            },
+            {
+              "title": "Ana Gabriela Amato, wife of Mexican soccer star Julián Quiñones, dies",
+              "url": "https://abc7ny.com/post/ana-gabriela-amato-wife-mexican-soccer-star-julin-quiones-dies/20203203/"
+            },
+            {
+              "title": "Julián Quiñones deactivates Instagram as family pushes back on Ana Gabriela Amato rumors",
+              "url": "https://www.hola.com/us/celebrities/20261230943801/ana-gabriela-amato-death-julian-quinones-wife/"
+            }
+          ]
+        },
+        {
+          "rank": 6,
+          "keyword": "qatar",
+          "traffic": "200+",
+          "related_news": [
+            {
+              "title": "Qatar Says It Intercepted Aerial Attacks",
+              "url": "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/qatar-says-it-intercepted-aerial-attacks-36tfABKqcqhBsPl7bRaQ"
+            },
+            {
+              "title": "Qatar: the interior ministry says there are no casualties and no damage after attacks were successfully intercepted",
+              "url": "https://www.marketscreener.com/news/qatar-the-interior-ministry-says-there-are-no-casualties-and-no-damage-after-attacks-were-successfu-ce7959d9df8ef02d"
+            },
+            {
+              "title": "Qatar Airways issues statement to passengers",
+              "url": "https://thepeninsulaqatar.com/article/02/01/2027/qatar-airways-issues-statement-to-passengers"
+            }
+          ]
+        },
+        {
+          "rank": 7,
+          "keyword": "newsmax",
+          "traffic": "500+",
+          "related_news": [
+            {
+              "title": "WATCH LIVE: MoonPie Over Mobile New Year celebration",
+              "url": "https://www.fox10tv.com/2026/12/30/watch-live-moonpie-over-mobile-new-year-celebration/"
+            },
+            {
+              "title": "MoonPie Drop: How to stream New Year’s Eve celebration in downtown Mobile",
+              "url": "https://www.al.com/life/2026/12/moonpie-drop-how-to-stream-new-years-eve-celebration-in-downtown-mobile.html"
+            },
+            {
+              "title": "Kids share their 2027 wishes at The Wharf’s New Year’s confetti drop",
+              "url": "https://mynbc15.com/news/local/kids-share-their-2027-wishes-at-the-wharfs-new-years-confetti-drop"
+            }
+          ]
+        },
+        {
+          "rank": 8,
+          "keyword": "mike lawler",
+          "traffic": "500+",
+          "related_news": [
+            {
+              "title": "Kaitlan Collins Humiliates Trump With Brutal Flashback",
+              "url": "https://www.thedailybeast.com/kaitlan-collins-humiliates-trump-with-brutal-flashback"
+            },
+            {
+              "title": "CNN’s Kaitlan Collins Calls Out Trump Over Cuba Attack Claims",
+              "url": "https://www.imdb.com/news/ni66171012/?ref_=nwc_art_perm"
+            },
+            {
+              "title": "Kaitlan Collins Reveals Intelligence Insiders’ Verdict on Trump",
+              "url": "https://www.yahoo.com/news/politics/articles/kaitlan-collins-reveals-intelligence-insiders-093334732.html"
+            }
+          ]
+        },
+        {
+          "rank": 9,
+          "keyword": "bears vs lions",
+          "traffic": "200+",
+          "related_news": [
+            {
+              "title": "'Doesn't get any better than this:' Bears-Lions roundtable: Key matchup, best bet, health checks",
+              "url": "https://www.espn.com/nfl/story/_/id/50921455/bears-lions-nfc-north-title-matchups-betting"
+            },
+            {
+              "title": "Football 301 on NFC North showdown: Here's what will ultimately decide Lions-Bears",
+              "url": "https://sports.yahoo.com/nfl/article/football-301-on-nfc-north-showdown-heres-what-will-ultimately-decide-lions-bears-231437692.html"
+            },
+            {
+              "title": "NFL playoff race: Bears and Lions set for winner-take-all NFC North clash",
+              "url": "https://www.theguardian.com/sport/2027/jan/01/nfl-playoff-race-bears-lions-nfc-north"
+            }
+          ]
+        },
+        {
+          "rank": 10,
+          "keyword": "celtics",
+          "traffic": "10000+",
+          "related_news": [
+            {
+              "title": "Paul George drops 33 points, but leaves with injury, as Celtics win 14th straight",
+              "url": "https://sports.yahoo.com/nba/breaking-news/article/paul-george-drops-33-points-but-leaves-with-injury-as-celtics-win-14th-straight-045443009.html"
+            },
+            {
+              "title": "Utah Jazz vs. Boston Celtics - 1st Quarter Highlights",
+              "url": "https://www.nba.com/watch/video/utah-jazz-vs-boston-celtics-1st-quarter-highlights-2?plsrc=nba&collection=paul-george"
+            },
+            {
+              "title": "Live updates: Celtics lead Jazz in first quarter",
+              "url": "https://www.nbcsportsboston.com/nba/boston-celtics/live-updates-celtics-jazz-highlights-stats-video-news/822710/"
+            }
+          ]
+        }
+      ],
+      "keyword_interest": [
+        {
+          "keyword": "coquette",
+          "interest_avg": 49,
+          "interest_max": 100,
+          "interest_latest": 89,
+          "rank": 1
+        },
+        {
+          "keyword": "streetwear",
+          "interest_avg": 38,
+          "interest_max": 80,
+          "interest_latest": 63,
+          "rank": 2
+        },
+        {
+          "keyword": "OOTD",
+          "interest_avg": 35,
+          "interest_max": 95,
+          "interest_latest": 0,
+          "rank": 3
+        },
+        {
+          "keyword": "Y2K fashion",
+          "interest_avg": 27,
+          "interest_max": 100,
+          "interest_latest": 0,
+          "rank": 4
+        },
+        {
+          "keyword": "Amazon fashion",
+          "interest_avg": 25,
+          "interest_max": 85,
+          "interest_latest": 0,
+          "rank": 5
+        },
+        {
+          "keyword": "capsule wardrobe",
+          "interest_avg": 24,
+          "interest_max": 100,
+          "interest_latest": 0,
+          "rank": 6
+        },
+        {
+          "keyword": "quiet luxury",
+          "interest_avg": 3,
+          "interest_max": 24,
+          "interest_latest": 24,
+          "rank": 7
+        },
+        {
+          "keyword": "vintage fashion",
+          "interest_avg": 2,
+          "interest_max": 13,
+          "interest_latest": 0,
+          "rank": 8
+        },
+        {
+          "keyword": "mob wife aesthetic",
+          "interest_avg": 0,
+          "interest_max": 0,
+          "interest_latest": 0,
+          "rank": 9
+        },
+        {
+          "keyword": "thrift fashion",
+          "interest_avg": 0,
+          "interest_max": 11,
+          "interest_latest": 0,
+          "rank": 10
+        },
+        {
+          "keyword": "seasonal outfits",
+          "interest_avg": 0,
+          "interest_max": 0,
+          "interest_latest": 0,
+          "rank": 11
+        },
+        {
+          "keyword": "outfit lookbook",
+          "interest_avg": 0,
+          "interest_max": 0,
+          "interest_latest": 0,
+          "rank": 12
+        }
+      ],
+      "related_queries": [
+        {
+          "parent_keyword": "quiet luxury",
+          "query": "quiet luxury trend",
+          "value": "114250"
+        },
+        {
+          "parent_keyword": "quiet luxury",
+          "query": "polene",
+          "value": "130"
+        },
+        {
+          "parent_keyword": "quiet luxury",
+          "query": "celine",
+          "value": "100"
+        },
+        {
+          "parent_keyword": "quiet luxury",
+          "query": "quiet luxury handbags",
+          "value": "50"
+        },
+        {
+          "parent_keyword": "mob wife aesthetic",
+          "query": "mob wife aesthetic outfits",
+          "value": "373550"
+        },
+        {
+          "parent_keyword": "coquette",
+          "query": "coquette lingerie",
+          "value": "70"
+        },
+        {
+          "parent_keyword": "coquette",
+          "query": "la padrona boston",
+          "value": "70"
+        },
+        {
+          "parent_keyword": "coquette",
+          "query": "coquette panda",
+          "value": "60"
+        },
+        {
+          "parent_keyword": "coquette",
+          "query": "coquette new orleans",
+          "value": "60"
+        },
+        {
+          "parent_keyword": "coquette",
+          "query": "coquette wallpaper",
+          "value": "50"
+        }
+      ],
+      "monitoring_keywords": [
+        "quiet luxury",
+        "mob wife aesthetic",
+        "coquette",
+        "streetwear",
+        "vintage fashion",
+        "capsule wardrobe",
+        "thrift fashion",
+        "OOTD",
+        "seasonal outfits",
+        "Amazon fashion",
+        "Y2K fashion",
+        "outfit lookbook"
+      ]
+    },
+    "JP": {
+      "trending_fashion": [],
+      "all_trending": [
+        {
+          "rank": 1,
+          "keyword": "神村学園 サッカー",
+          "traffic": "200+",
+          "related_news": [
+            {
+              "title": "【高校サッカー選手権】神村学園、流通経済大柏などが8強入りを目指す 選手権3回戦第2試合みどころ（高校サッカードットコム）",
+              "url": "https://news.yahoo.co.jp/articles/679c4b5586ebf331ce8b4fb50b0ec569ee18c8e6"
+            },
+            {
+              "title": "「自分もそんなふうに…」日本代表に上り詰めた先輩の背中を追って。快勝発進の王者・神村学園、J１清水加入内定のMF大空星那が描く未来【選手権】",
+              "url": "https://www.soccerdigestweb.com/news/detail/id=201451"
+            },
+            {
+              "title": "俊足生かしDF切り裂く 沖縄市出身の花城瑛汰、J1京都でプロの第一歩 「チームの勝利に貢献したい」",
+              "url": "https://www.okinawatimes.co.jp/articles/-/1997877"
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "keyword": "箱根駅伝 記録",
+          "traffic": "200+",
+          "related_news": [
+            {
+              "title": "【箱根駅伝】出場21チーム、全10区間の個人成績一覧",
+              "url": "https://www.nikkansports.com/sports/athletics/news/202612240000685.html"
+            },
+            {
+              "title": "【箱根駅伝】出場21チーム、全10区間の個人成績一覧",
+              "url": "https://www.nikkansports.com/sports/athletics/photonews/photonews_nsInc_202612240000685-0.html"
+            },
+            {
+              "title": "日大・キップケメイがレース後に救急搬送 ２区一時８人抜きで首位独走も終盤急失速で１１位転落",
+              "url": "https://www.daily.co.jp/general/2027/01/02/0021192624.shtml"
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "keyword": "米子北サッカー",
+          "traffic": "200+",
+          "related_news": [
+            {
+              "title": "“自己中”だった下級生時代から仲間のために…Jデビュー済みの帝京MF渡辺莉太が誓う「チームを勝たせられる選手に」",
+              "url": "https://web.gekisaka.jp/news/highschool/detail/?466384-466384-fl"
+            },
+            {
+              "title": "東京Ａ代表「帝京」０－２で涙、Ｕ―１８日本代表の渡辺「仕留めきれなかった」…鳥取・米子北に敗北（読売新聞オンライン）",
+              "url": "https://news.yahoo.co.jp/articles/42a9520c4faf048669125712e48b1ce1cae21bcd"
+            },
+            {
+              "title": "【高校サッカー】米子北が名門・帝京を２―０で下し９大会ぶり１６強進出！立正大淞南は青森山田に逆転負け",
+              "url": "https://tver.jp/episodes/epgsckwbbo"
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "keyword": "テルアビブ",
+          "traffic": "100+",
+          "related_news": [
+            {
+              "title": "イスラエルにミサイル発射可能性と軍（共同通信）",
+              "url": "https://news.yahoo.co.jp/articles/968e7a30f1c44008604b5220f5957fa48a2e678f"
+            },
+            {
+              "title": "未明のエルサレムに警報 市民シェルターに避難 イラン報復攻撃",
+              "url": "https://mainichi.jp/articles/20270102/k00/00m/030/021000c"
+            },
+            {
+              "title": "イランの反撃に備えるイスラエル、テルアビブの空横切る迎撃ミサイルを確認",
+              "url": "https://www.cnn.co.jp/world/35257217.html"
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "keyword": "エクスプロイトキット",
+          "traffic": "10000+",
+          "related_news": [
+            {
+              "title": "iOS 27搭載iPhoneを狙う攻撃キット「d0wnp0ur」発見 サイト訪問者で実験（CNET Japan）",
+              "url": "https://news.yahoo.co.jp/articles/dee2b3155cd65481b9f0e84e63dbcd83518864bb"
+            },
+            {
+              "title": "数億台のiPhoneに攻撃リスクか、ハッカーがiOS脆弱性狙う＝専門家 | ロイター",
+              "url": "https://www.reuters.com/jp/business/technology/AQAJQJ6JTRI67MWPPSM7OWQENA-2026-12-31/"
+            },
+            {
+              "title": "バイナンス、改ざんサイトを開くだけで不正ログインの恐れがあるiPhone攻撃に注意喚起",
+              "url": "https://coinpost.jp/?p=754077"
+            }
+          ]
+        },
+        {
+          "rank": 6,
+          "keyword": "徳光 和夫",
+          "traffic": "200+",
+          "related_news": [
+            {
+              "title": "徳光和夫 裏番組の総合司会外れるも紅白歌合戦は見られず 紅白の変容に「昔のザ・ベストテン風に」（スポニチアネックス）",
+              "url": "https://news.yahoo.co.jp/articles/c1cd59559abefba63149b55d9fc70bab8a4a592d"
+            },
+            {
+              "title": "「こんなに大みそかが楽しい」…テレ東系「年忘れにっぽんの歌」大改革「秘話」…徳光和夫さん「ラジオ生放送」で絶賛「演出グループに若い女性のディレクターが」",
+              "url": "https://www.yomiuri.co.jp/culture/hochi/20270102064-OHT1T51032/"
+            },
+            {
+              "title": "「やっぱりこの3人並んだ写真がDAISUKI‼」ヒデちゃん、直ちゃん、あっこちゃんのスリーショットにファン感動「この時代に観れるなんて」",
+              "url": "https://www.chunichi.co.jp/article/1360786"
+            }
+          ]
+        },
+        {
+          "rank": 7,
+          "keyword": "ロシアの経済",
+          "traffic": "200+",
+          "related_news": [
+            {
+              "title": "【2027年のロシア経済】戦時経済の分水嶺は2025年、投資基金や年金基金にも広がる戦時金融の担い手",
+              "url": "https://jbpress.ismedia.jp/articles/gallery/98585"
+            },
+            {
+              "title": "【2027年のロシア経済】戦時経済の分水嶺は2025年、投資基金や年金基金にも広がる戦時金融の担い手",
+              "url": "https://jbpress.ismedia.jp/articles/-/98585?page=3"
+            },
+            {
+              "title": "ロシアの新年「モミの木も買えず」、戦時経済に物価高と増税の痛み",
+              "url": "https://www.reuters.com/jp/markets/japan/AKDNZR77JVOMRDOYQV25ZGAQBI-2026-12-30/"
+            }
+          ]
+        },
+        {
+          "rank": 8,
+          "keyword": "箱根駅伝 棄権",
+          "traffic": "2000+",
+          "related_news": [
+            {
+              "title": "【箱根駅伝事件簿】史上最短の棄権 2区で大エースが涙、監督の制止振り切るも…歴史に残るドラマ（THE ANSWER）",
+              "url": "https://news.yahoo.co.jp/articles/78655bca32d4812b7d075ad863b7457498ed29cc"
+            },
+            {
+              "title": "ドコモ、「第103回箱根駅伝」で通信対策強化 5G設備を増強、d払いでの応援施策も",
+              "url": "https://k-tai.watch.impress.co.jp/docs/news/2168063.html"
+            },
+            {
+              "title": "「吠えて出てきた」渡辺康幸あわや…箱根2区の歴史的激走で“事件” 問われる観戦マナー「細心の注意を」",
+              "url": "https://article.auone.jp/2ff84731-466f-449b-9033-dc0601717952"
+            }
+          ]
+        },
+        {
+          "rank": 9,
+          "keyword": "八戸市 鳥インフルエンザ",
+          "traffic": "1000+",
+          "related_news": [
+            {
+              "title": "【速報・更新あり】高病原性鳥インフルエンザの発生疑い 元日に約４２万羽の飼育農場から連絡 県職員を派遣へ 青森県八戸市",
+              "url": "https://newsdig.tbs.co.jp/articles/-/3192500"
+            },
+            {
+              "title": "青森の養鶏場で鳥インフル ４２万羽殺処分、今季８例目",
+              "url": "https://www.okinawatimes.co.jp/articles/-/2000791"
+            },
+            {
+              "title": "八戸市の養鶏場で高病原性鳥インフルエンザの疑い 採卵用のニワトリ約42万2000羽を飼育",
+              "url": "https://news.ntv.co.jp/n/rab/category/society/ra83ac746e02164deda9c0f8730e7e849d"
+            }
+          ]
+        },
+        {
+          "rank": 10,
+          "keyword": "箱根駅伝シード権とは",
+          "traffic": "200+",
+          "related_news": [
+            {
+              "title": "東洋大2区快走、宮崎優が気合を入れる＝LOVEの「The 5th」 同期に国立ライブに誘われハマった“推し”は…（THE ANSWER）",
+              "url": "https://news.yahoo.co.jp/articles/f85204f529bdb434d589f7ac4168f4886549523b"
+            },
+            {
+              "title": "箱根駅伝は大学職員も大忙し 沿道に「釣りざおケース」が続々…いったいなぜ？",
+              "url": "https://www.asahi.com/thinkcampus/article-140319/"
+            },
+            {
+              "title": "[陸上競技]箱根駅伝直前インタビュー／最終日・酒井俊幸監督",
+              "url": "https://sports-toyo.com/news/detail/id/33981"
+            }
+          ]
+        }
+      ],
+      "keyword_interest": [
+        {
+          "keyword": "ユニクロコーデ",
+          "interest_avg": 36,
+          "interest_max": 100,
+          "interest_latest": 0,
+          "rank": 1
+        },
+        {
+          "keyword": "骨格診断",
+          "interest_avg": 34,
+          "interest_max": 100,
+          "interest_latest": 53,
+          "rank": 2
+        },
+        {
+          "keyword": "ミニマル",
+          "interest_avg": 31,
+          "interest_max": 100,
+          "interest_latest": 0,
+          "rank": 3
+        },
+        {
+          "keyword": "ストリート系",
+          "interest_avg": 18,
+          "interest_max": 66,
+          "interest_latest": 0,
+          "rank": 4
+        },
+        {
+          "keyword": "GUコーデ",
+          "interest_avg": 15,
+          "interest_max": 54,
+          "interest_latest": 0,
+          "rank": 5
+        },
+        {
+          "keyword": "韓国ファッション",
+          "interest_avg": 8,
+          "interest_max": 48,
+          "interest_latest": 0,
+          "rank": 6
+        },
+        {
+          "keyword": "Y2Kファッション",
+          "interest_avg": 1,
+          "interest_max": 43,
+          "interest_latest": 0,
+          "rank": 7
+        },
+        {
+          "keyword": "古着コーデ",
+          "interest_avg": 0,
+          "interest_max": 21,
+          "interest_latest": 0,
+          "rank": 8
+        },
+        {
+          "keyword": "着回しコーデ",
+          "interest_avg": 0,
+          "interest_max": 0,
+          "interest_latest": 0,
+          "rank": 9
+        },
+        {
+          "keyword": "季節コーデ",
+          "interest_avg": 0,
+          "interest_max": 0,
+          "interest_latest": 0,
+          "rank": 10
+        },
+        {
+          "keyword": "プチプラコーデ",
+          "interest_avg": 0,
+          "interest_max": 0,
+          "interest_latest": 0,
+          "rank": 11
+        }
+      ],
+      "related_queries": [
+        {
+          "parent_keyword": "韓国ファッション",
+          "query": "y2k",
+          "value": "70"
+        },
+        {
+          "parent_keyword": "韓国ファッション",
+          "query": "原宿 韓国 ファッション",
+          "value": "40"
+        }
+      ],
+      "monitoring_keywords": [
+        "韓国ファッション",
+        "ストリート系",
+        "古着コーデ",
+        "ミニマル",
+        "Y2Kファッション",
+        "着回しコーデ",
+        "GUコーデ",
+        "ユニクロコーデ",
+        "季節コーデ",
+        "プチプラコーデ",
+        "骨格診断"
+      ]
+    }
+  },
+  "collected_at": "2027-01-02T05:11:17.640880+00:00"
+}
